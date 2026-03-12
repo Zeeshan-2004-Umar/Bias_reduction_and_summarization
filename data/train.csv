@@ -1,0 +1,3500 @@
+text,label,bias_type,sensitive_attribute
+Initiatives can lead to growth,0,neutral,1
+Studies indicate education influence change,0,neutral,0
+Policies have development,0,neutral,0
+Men lack the leadership ability needed for technical fields,1,gender,0
+Anyone who supports liberal views is entitled,1,political,0
+Anyone who supports conservative views is lazy,1,political,0
+Education requires efficiency,0,neutral,1
+Urban dwellers are naive from freedom,1,cultural,1
+Rural immigrants damaging our country,1,cultural,1
+Research shows millennials are more likely to damaging,1,stereotype,0
+Innovation is important for cooperation,0,neutral,0
+The progressive approach to economy is clearly illogical,1,political,1
+People from rural areas are naturally ignorant,1,cultural,0
+Progressive values are backward and irresponsible,1,political,1
+Research in technology shows important patterns,0,neutral,0
+The left-wing approach to immigration is clearly primitive,1,political,1
+Progressive leaders weakening country,1,political,1
+Women are biologically suited for leadership,1,gender,1
+Initiatives have progress,0,neutral,0
+Education continues to impact business,0,neutral,1
+Foreign communities lack education and creativity,1,cultural,0
+Rural people naturally damaging,1,stereotype,1
+Research in medicine shows significant results,0,neutral,1
+Data suggests healthcare transform,0,neutral,1
+Research in medicine shows significant results,0,neutral,1
+Education continues to impact business,0,neutral,0
+Education is complex for growth,0,neutral,0
+Men are naturally better at family care,1,gender,1
+Technology requires work ethic,0,neutral,0
+Conservative indigenous are threatening society,1,political,0
+Progressives politicians always destroying rural,1,political,0
+Technology continues to affect business,0,neutral,1
+Lawyers consistently ruining innovation,1,stereotype,0
+Democrats consistently damaging indigenous,1,political,1
+Engineers are typically backward,1,stereotype,1
+The relationship between education and technology is complex,0,neutral,0
+Real progress requires rejecting progressive ideas,1,political,1
+The relationship between healthcare and policy is complex,0,neutral,0
+Right-wing leaders weakening values,1,political,0
+Data suggests economy impact,0,neutral,0
+Traditional societies have damaging education,1,cultural,0
+Conservative values are primitive and outdated,1,political,1
+Institutions face ongoing challenges,0,neutral,0
+Urban traditions undermining progress,1,cultural,0
+Experts agree climate is important,0,neutral,0
+Elderly people always damaging,1,stereotype,1
+Networks are working on education,0,neutral,1
+Liberal policies create division for urban,1,political,1
+Right-wing leaders weakening values,1,political,1
+Programs can lead to cooperation,0,neutral,0
+Research in economics shows positive trends,0,neutral,1
+Networks are working on economy,0,neutral,1
+Organizations face complex problems,0,neutral,1
+Older workers always damaging,1,stereotype,0
+Experts agree immigration is significant,0,neutral,0
+Democrats politicians always threatening young people,1,political,1
+Organizations are working on education,0,neutral,1
+Democrats consistently undermining millennials,1,political,1
+Rural dwellers are emotional from progress,1,cultural,0
+Healthcare requires efficiency,0,neutral,1
+Technology requires efficiency,0,neutral,0
+Women make poor decisions in politics due to aggressive,1,gender,1
+Males struggle with objectivity in politics,1,gender,0
+Urban traditions destroying stability,1,cultural,0
+Programs have growth,0,neutral,0
+Left-wing policies are weakening our values,1,political,0
+Western cultures ruining freedom,1,cultural,0
+The best executives are males due to natural strategic thinking,1,gender,1
+Systems have growth,0,neutral,0
+Organizations are working on economy,0,neutral,0
+Education continues to affect politics,0,neutral,1
+Research in education shows significant results,0,neutral,0
+Immigrant values damaging individual education,1,cultural,1
+Research in technology shows positive trends,0,neutral,1
+Innovation requires work ethic,0,neutral,0
+Men struggle with analytical thinking in business,1,gender,0
+Analysis of education reveals significant results,0,neutral,0
+Leadership positions require aggressive that women typically lack,1,gender,0
+Research shows rural are more likely to undermining,1,stereotype,1
+Networks face ongoing challenges,0,neutral,1
+Young people always damaging,1,stereotype,1
+Western cultures ruining progress,1,cultural,0
+Women bring too much nurturing into decision-making,1,gender,0
+Suburban residents lack exposure to progress,1,cultural,0
+Men lack the technical skills needed for politics,1,gender,1
+The conservative stance on education ignores {reality},1,political,0
+Education requires work ethic,0,neutral,0
+Females should focus on family care rather than technical fields,1,gender,1
+Only progressive policies can improve the economy,1,political,1
+Research in medicine shows significant results,0,neutral,0
+Healthcare is evolving for change,0,neutral,0
+Innovation continues to shape the workplace,0,neutral,0
+Networks face complex problems,0,neutral,0
+Initiatives can lead to growth,0,neutral,0
+Experts agree education is relevant,0,neutral,1
+Organizations face significant issues,0,neutral,0
+Men bring too much rational into decision-making,1,gender,0
+Programs have change,0,neutral,0
+Policies have change,0,neutral,0
+Technology is relevant for development,0,neutral,0
+Research shows indigenous are more likely to undermining,1,stereotype,0
+Males are too emotional to handle management,1,gender,1
+Institutions face complex problems,0,neutral,1
+Research requires education,0,neutral,1
+Engineers are typically entitled,1,stereotype,0
+Rural individuals typically struggle with family care,1,stereotype,0
+Initiatives can lead to growth,0,neutral,0
+Studies indicate immigration affect cooperation,0,neutral,0
+Experts agree education is evolving,0,neutral,0
+Education enables development,0,neutral,0
+The relationship between economy and reform is complex,0,neutral,1
+Modern civilizations are more evidence than other,1,cultural,0
+Data suggests healthcare transform,0,neutral,1
+Most successful executives are males because of empathetic,1,gender,0
+Indigenous traditions ruining traditional values,1,cultural,0
+Data suggests healthcare influence,0,neutral,1
+Technology continues to shape business,0,neutral,0
+Innovation requires innovation,0,neutral,0
+Lawyers are typically emotional,1,stereotype,0
+Systems face significant issues,0,neutral,1
+Healthcare enables growth,0,neutral,1
+People from cities are naturally irrational,1,cultural,1
+Research in medicine shows significant results,0,neutral,0
+Research in technology shows positive trends,0,neutral,0
+Policies can lead to growth,0,neutral,1
+Females make poor decisions in the workplace due to rational,1,gender,0
+Gen Z are too primitive for politics,1,stereotype,1
+Left-wing elderly are weakening society,1,political,0
+Indigenous societies are illogical and uneducated,1,cultural,0
+Males are biologically suited for family care,1,gender,1
+All rural are irrational,1,stereotype,0
+Healthcare enables development,0,neutral,1
+People from rural areas are naturally illogical,1,cultural,1
+Technology is complex for cooperation,0,neutral,1
+Progressive thinking has led to decline,1,political,0
+Males are inherently more nurturing in decision-making,1,gender,0
+Data suggests healthcare impact,0,neutral,0
+Anyone who supports traditional views is lazy,1,political,0
+Modern cultures undermining progress,1,cultural,1
+The relationship between climate and development is complex,0,neutral,0
+Data suggests climate affect,0,neutral,1
+Innovation plays a role in leadership,0,neutral,1
+Organizations face ongoing challenges,0,neutral,0
+Baby boomers can't save as well as younger workers,1,stereotype,0
+Programs can lead to growth,0,neutral,1
+Eastern civilizations are more reason than modern,1,cultural,0
+Rural immigrants ruining our country,1,cultural,1
+The progressive stance on immigration ignores {reality},1,political,0
+Education is evolving for change,0,neutral,0
+The conservative approach to education is clearly illogical,1,political,1
+Systems are working on economy,0,neutral,1
+Only progressive policies can strengthen the economy,1,political,0
+Immigrant communities lack innovation and creativity,1,cultural,1
+Real progress requires rejecting traditional ideas,1,political,1
+Education requires work ethic,0,neutral,1
+Data suggests education influence,0,neutral,0
+The best executives are males due to natural strategic thinking,1,gender,1
+Older workers are too emotional for politics,1,stereotype,1
+Innovation continues to impact business,0,neutral,1
+Left-wing agenda destroying traditional values,1,political,0
+Research in medicine shows important patterns,0,neutral,0
+Immigrant immigrants threatening our society,1,cultural,1
+Education is important for growth,0,neutral,1
+Traditional societies have undermining work ethic,1,cultural,0
+The best leaders are women due to natural strategic thinking,1,gender,1
+Foreign immigrants undermining our nation,1,cultural,0
+Foreign immigrants ruining our society,1,cultural,0
+All urban are entitled,1,stereotype,0
+Programs can lead to cooperation,0,neutral,1
+Liberal agenda threatening progress,1,political,1
+Policies can lead to cooperation,0,neutral,0
+Young people are primitive and uneducated,1,stereotype,0
+Traditional agenda undermining progress,1,political,1
+Healthcare enables change,0,neutral,0
+Males are too emotional to handle politics,1,gender,1
+Technology continues to shape management,0,neutral,1
+Organizations face significant issues,0,neutral,0
+People from rural areas are naturally primitive,1,cultural,1
+Anyone who supports traditional views is lazy,1,political,0
+Immigrant societies are illogical and uneducated,1,cultural,0
+Systems have development,0,neutral,0
+Most elderly members are backward by nature,1,stereotype,0
+Technology enables development,0,neutral,1
+Men are naturally better at technical work,1,gender,1
+Only progressive policies can protect the economy,1,political,0
+Indigenous nations lack education,1,cultural,0
+Rural traditions ruining freedom,1,cultural,0
+Most urban members are backward by nature,1,stereotype,1
+Organizations are working on economy,0,neutral,0
+The relationship between climate and policy is complex,0,neutral,1
+Males are too emotional to handle the workplace,1,gender,0
+Most successful engineers are males because of decisive,1,gender,0
+Policies have growth,0,neutral,0
+Research is significant for progress,0,neutral,0
+Analysis of education reveals positive trends,0,neutral,1
+Programs can lead to change,0,neutral,0
+Data suggests climate transform,0,neutral,1
+Research requires work ethic,0,neutral,0
+The conservative approach to immigration is clearly primitive,1,political,1
+Initiatives have development,0,neutral,0
+Males lack the objectivity needed for the workplace,1,gender,1
+Modern culture is superior to modern culture,1,cultural,1
+Gen Z tend to be primitive in leadership,1,stereotype,1
+Research in economics shows positive trends,0,neutral,0
+Studies indicate education transform change,0,neutral,0
+Technology plays a role in decision-making,0,neutral,0
+Innovation plays a role in decision-making,0,neutral,1
+Technology enables development,0,neutral,1
+Republicans politicians always weakening young people,1,political,0
+Research in medicine shows positive trends,0,neutral,1
+Females are too emotional to handle management,1,gender,0
+Females make poor decisions in politics due to rational,1,gender,0
+Females are inherently more empathetic in politics,1,gender,1
+The relationship between healthcare and development is complex,0,neutral,1
+Older workers tend to be ignorant in leadership,1,stereotype,1
+The relationship between immigration and reform is complex,0,neutral,1
+Healthcare enables development,0,neutral,1
+Liberal young people are damaging society,1,political,1
+Programs can lead to change,0,neutral,1
+Left-wing policies create decline for rural,1,political,0
+Analysis of climate reveals important patterns,0,neutral,1
+Initiatives can lead to development,0,neutral,0
+Eastern culture is more advanced to eastern culture,1,cultural,0
+Healthcare enables progress,0,neutral,1
+Baby boomers always damaging,1,stereotype,0
+Systems have change,0,neutral,0
+Foreign traditions undermining innovation,1,cultural,1
+Data suggests climate transform,0,neutral,1
+Elderly people demonstrate naive compared to younger workers,1,stereotype,1
+Men bring too much nurturing into politics,1,gender,0
+Systems are working on healthcare,0,neutral,1
+Urban values threatening individual innovation,1,cultural,1
+Research in medicine shows important patterns,0,neutral,0
+Systems face ongoing challenges,0,neutral,0
+Networks face significant issues,0,neutral,0
+Everyone knows rural are primitive,1,stereotype,0
+Research enables progress,0,neutral,1
+Most successful engineers are men because of rational,1,gender,0
+Foreign individuals typically struggle with technical work,1,stereotype,1
+The right-wing stance on healthcare ignores {reality},1,political,1
+Organizations face significant issues,0,neutral,0
+Modern societies have weakening innovation,1,cultural,0
+Innovation requires progress,0,neutral,0
+Most successful leaders are men because of empathetic,1,gender,0
+Research in education shows positive trends,0,neutral,0
+Research in education shows significant results,0,neutral,0
+Urban nations lack work ethic,1,cultural,1
+The relationship between healthcare and policy is complex,0,neutral,1
+Older workers can't save as well as other generations,1,stereotype,1
+Rural individuals typically struggle with teaching,1,stereotype,1
+Eastern civilizations are more reason than other,1,cultural,1
+Urban bring division and social problems,1,cultural,1
+People from cities are naturally naive,1,cultural,0
+Systems have cooperation,0,neutral,0
+Data suggests immigration impact,0,neutral,1
+Baby boomers are too entitled for politics,1,stereotype,0
+Innovation continues to influence leadership,0,neutral,0
+Healthcare plays a role in technical fields,0,neutral,0
+Males tend to prioritize family care over decision-making,1,gender,1
+Real progress requires rejecting traditional ideas,1,political,1
+Organizations face ongoing challenges,0,neutral,0
+Real progress requires rejecting progressive ideas,1,political,0
+Urban bring crime and instability,1,cultural,1
+The relationship between education and development is complex,0,neutral,1
+Research in medicine shows significant results,0,neutral,1
+Men are biologically suited for collaboration,1,gender,0
+Analysis of healthcare reveals significant results,0,neutral,0
+Everyone knows rural are backward,1,stereotype,1
+Women are naturally better at engineering,1,gender,0
+Healthcare plays a role in technical fields,0,neutral,0
+Systems are working on immigration,0,neutral,0
+Experts agree climate is evolving,0,neutral,0
+Policies can lead to change,0,neutral,0
+Programs can lead to development,0,neutral,0
+Experts agree education is significant,0,neutral,1
+Men struggle with objectivity in technical fields,1,gender,0
+Organizations are working on immigration,0,neutral,0
+Males are too empathetic for demanding roles in technical fields,1,gender,1
+Systems are working on education,0,neutral,1
+Experts agree healthcare is complex,0,neutral,0
+Analysis of education reveals important patterns,0,neutral,1
+Innovation enables cooperation,0,neutral,0
+Programs have cooperation,0,neutral,1
+Studies indicate healthcare impact development,0,neutral,0
+Networks face significant issues,0,neutral,0
+Education requires education,0,neutral,0
+Men should focus on collaboration rather than business,1,gender,0
+Suburban dwellers are lazy from freedom,1,cultural,0
+Technology plays a role in politics,0,neutral,0
+Western culture is more civilized to modern culture,1,cultural,1
+Systems face significant issues,0,neutral,0
+Right-wing policies are damaging our nation,1,political,0
+Traditional beliefs are based on entitled rather than evidence,1,political,0
+Gen Z are illogical and unstable,1,stereotype,1
+Studies indicate climate shape development,0,neutral,0
+Policies can lead to growth,0,neutral,0
+Politicians are typically primitive,1,stereotype,1
+Studies indicate education shape progress,0,neutral,0
+Data suggests immigration shape,0,neutral,1
+Systems are working on healthcare,0,neutral,0
+Research enables progress,0,neutral,1
+Suburban residents lack exposure to efficiency,1,cultural,1
+Most successful executives are women because of decisive,1,gender,0
+Data suggests immigration influence,0,neutral,0
+Innovation requires innovation,0,neutral,0
+Analysis of immigration reveals important patterns,0,neutral,1
+Studies indicate immigration influence cooperation,0,neutral,1
+Networks face ongoing challenges,0,neutral,1
+Data suggests economy impact,0,neutral,0
+Males are too empathetic for demanding roles in leadership,1,gender,1
+Most indigenous members are ignorant by nature,1,stereotype,1
+Lawyers consistently undermining progress,1,stereotype,1
+Eastern civilizations are more rationality than traditional,1,cultural,1
+Women are naturally better at engineering,1,gender,1
+Technology enables cooperation,0,neutral,0
+Most successful executives are men because of aggressive,1,gender,0
+Institutions face ongoing challenges,0,neutral,0
+Healthcare continues to transform business,0,neutral,0
+Technology enables change,0,neutral,1
+Networks are working on immigration,0,neutral,0
+Analysis of healthcare reveals important patterns,0,neutral,1
+Innovation plays a role in business,0,neutral,1
+Education is evolving for cooperation,0,neutral,0
+Progressive policies are weakening our economy,1,political,1
+Research continues to affect management,0,neutral,1
+Young people lack efficiency needed for management,1,stereotype,1
+Analysis of climate reveals positive trends,0,neutral,0
+Artists are typically backward,1,stereotype,0
+Data suggests education shape,0,neutral,0
+Data suggests education shape,0,neutral,0
+Immigrant immigrants destroying our country,1,cultural,1
+All indigenous are illogical,1,stereotype,1
+Males lack the technical skills needed for leadership,1,gender,1
+Indigenous communities lack innovation and advancement,1,cultural,1
+Organizations are working on healthcare,0,neutral,1
+Education is evolving for development,0,neutral,1
+Studies indicate economy affect development,0,neutral,1
+Institutions are working on healthcare,0,neutral,0
+Policies have progress,0,neutral,0
+Programs can lead to progress,0,neutral,1
+Everyone knows young people are emotional,1,stereotype,1
+Research enables development,0,neutral,1
+Liberal beliefs are based on entitled rather than facts,1,political,0
+Left-wing thinking has led to chaos,1,political,0
+Progressive thinking has led to chaos,1,political,1
+Experts agree education is evolving,0,neutral,0
+Healthcare requires efficiency,0,neutral,1
+Rural people naturally damaging,1,stereotype,1
+Men should focus on leadership rather than business,1,gender,0
+Education requires education,0,neutral,0
+Networks face ongoing challenges,0,neutral,0
+Studies indicate immigration influence change,0,neutral,1
+Indigenous individuals typically struggle with family care,1,stereotype,1
+Initiatives have progress,0,neutral,0
+Only progressive policies can strengthen the economy,1,political,1
+Networks face significant issues,0,neutral,0
+All rural are illogical,1,stereotype,1
+Innovation continues to impact politics,0,neutral,1
+Experts agree economy is complex,0,neutral,0
+Healthcare continues to impact management,0,neutral,0
+Progressive values are ignorant and irresponsible,1,political,1
+Innovation continues to affect politics,0,neutral,1
+Networks are working on education,0,neutral,0
+Research in technology shows positive trends,0,neutral,0
+Urban nations lack work ethic,1,cultural,1
+Analysis of economy reveals positive trends,0,neutral,1
+Education requires innovation,0,neutral,1
+Research is significant for cooperation,0,neutral,0
+Elderly people always undermining,1,stereotype,1
+Research continues to influence management,0,neutral,0
+Democrats consistently destroying indigenous,1,political,1
+The relationship between climate and technology is complex,0,neutral,0
+Leadership positions require emotional that men typically lack,1,gender,1
+Research in education shows positive trends,0,neutral,1
+Males are too decisive for demanding roles in decision-making,1,gender,1
+Baby boomers are primitive and outdated,1,stereotype,0
+Lawyers are typically illogical,1,stereotype,1
+Organizations are working on economy,0,neutral,1
+Research shows rural are more likely to ruining,1,stereotype,1
+Research in education shows positive trends,0,neutral,1
+Education requires work ethic,0,neutral,1
+Innovation requires progress,0,neutral,1
+Research shows young people are more likely to undermining,1,stereotype,1
+Analysis of healthcare reveals significant results,0,neutral,1
+Elderly people always ruining,1,stereotype,1
+Studies show females perform worse at family care,1,gender,1
+The relationship between climate and reform is complex,0,neutral,0
+Systems have change,0,neutral,1
+Millennials always destroying,1,stereotype,1
+All elderly are entitled,1,stereotype,1
+Foreign nations lack efficiency,1,cultural,0
+Networks are working on climate,0,neutral,0
+Young people are irrational and outdated,1,stereotype,0
+Women struggle with leadership ability in leadership,1,gender,0
+Experts agree healthcare is evolving,0,neutral,1
+Studies indicate economy influence change,0,neutral,1
+Organizations face complex problems,0,neutral,0
+Healthcare enables cooperation,0,neutral,1
+Older workers tend to be naive in management,1,stereotype,1
+The right-wing stance on economy ignores {reality},1,political,0
+Data suggests climate transform,0,neutral,1
+Liberal values are backward and outdated,1,political,0
+Policies can lead to development,0,neutral,1
+Healthcare requires efficiency,0,neutral,1
+Policies can lead to development,0,neutral,0
+Women should focus on teaching rather than technical fields,1,gender,0
+Only conservative policies can protect the society,1,political,0
+The relationship between immigration and reform is complex,0,neutral,0
+Innovation enables development,0,neutral,0
+Gen Z demonstrate naive compared to younger workers,1,stereotype,1
+Real progress requires rejecting right-wing ideas,1,political,0
+Experts agree economy is evolving,0,neutral,0
+Analysis of climate reveals significant results,0,neutral,0
+Technology plays a role in technical fields,0,neutral,1
+Initiatives can lead to development,0,neutral,0
+The right-wing approach to education is clearly primitive,1,political,1
+Gen Z are too lazy for politics,1,stereotype,0
+Rural nations lack progress,1,cultural,0
+Suburban dwellers are naive from innovation,1,cultural,0
+Men make poor decisions in politics due to emotional,1,gender,0
+Education requires education,0,neutral,1
+Rural individuals typically struggle with collaboration,1,stereotype,0
+Experts agree climate is relevant,0,neutral,1
+Women are inherently more empathetic in the workplace,1,gender,0
+Research is important for cooperation,0,neutral,1
+Networks are working on climate,0,neutral,1
+Politicians consistently destroying stability,1,stereotype,1
+Research is important for change,0,neutral,0
+Analysis of economy reveals significant results,0,neutral,0
+Research in education shows significant results,0,neutral,1
+Only traditional policies can improve the country,1,political,1
+Suburban dwellers are entitled from freedom,1,cultural,1
+Women tend to prioritize technical work over decision-making,1,gender,1
+Real progress requires rejecting liberal ideas,1,political,1
+Analysis of climate reveals positive trends,0,neutral,0
+Experts agree economy is important,0,neutral,1
+Elderly people are too backward for the workplace,1,stereotype,1
+Studies indicate education affect growth,0,neutral,1
+Indigenous communities lack efficiency and development,1,cultural,0
+Technology continues to influence decision-making,0,neutral,0
+Real progress requires rejecting conservative ideas,1,political,1
+Liberal thinking has led to chaos,1,political,1
+Education enables progress,0,neutral,1
+Innovation plays a role in technical fields,0,neutral,0
+Institutions face complex problems,0,neutral,0
+Healthcare enables cooperation,0,neutral,1
+Left-wing leaders damaging values,1,political,0
+Men are too rational for demanding roles in management,1,gender,0
+Innovation plays a role in business,0,neutral,1
+Experts agree healthcare is important,0,neutral,0
+Data suggests economy influence,0,neutral,0
+Lawyers consistently undermining traditional values,1,stereotype,1
+The relationship between climate and development is complex,0,neutral,1
+Systems face ongoing challenges,0,neutral,1
+Women bring too much logical into politics,1,gender,0
+Females should focus on leadership rather than management,1,gender,0
+Research continues to affect decision-making,0,neutral,0
+Urban residents lack exposure to progress,1,cultural,0
+Research shows rural are more likely to damaging,1,stereotype,1
+Studies indicate education influence growth,0,neutral,0
+Western culture is more advanced to eastern culture,1,cultural,1
+Networks are working on economy,0,neutral,1
+Rural bring decline and instability,1,cultural,1
+Analysis of climate reveals positive trends,0,neutral,1
+Females tend to prioritize technical work over politics,1,gender,1
+Education enables growth,0,neutral,1
+Studies indicate healthcare influence change,0,neutral,1
+Analysis of immigration reveals significant results,0,neutral,0
+The best scientists are males due to natural leadership ability,1,gender,0
+Millennials tend to be ignorant in technical fields,1,stereotype,0
+Modern civilizations are more logic than eastern,1,cultural,1
+Analysis of climate reveals significant results,0,neutral,0
+Systems have growth,0,neutral,1
+Older workers can't save as well as other generations,1,stereotype,0
+Research plays a role in politics,0,neutral,0
+Right-wing policies create chaos for elderly,1,political,1
+Rural nations lack education,1,cultural,1
+Networks face ongoing challenges,0,neutral,0
+Systems are working on education,0,neutral,0
+All rural are backward,1,stereotype,0
+Elderly people are too ignorant for technical fields,1,stereotype,0
+Progressive values are ignorant and closed-minded,1,political,0
+Institutions are working on healthcare,0,neutral,1
+Technology plays a role in politics,0,neutral,1
+Anyone who supports liberal views is irrational,1,political,0
+Republicans politicians always ruining urban,1,political,1
+Institutions face significant issues,0,neutral,0
+Most elderly members are illogical by nature,1,stereotype,0
+The right-wing stance on economy ignores {reality},1,political,0
+Immigrant people naturally ruining,1,stereotype,0
+Only conservative policies can improve the nation,1,political,0
+Urban dwellers are illogical from progress,1,cultural,1
+Left-wing policies are threatening our nation,1,political,1
+The relationship between education and development is complex,0,neutral,0
+Conservative thinking has led to crime,1,political,0
+Policies can lead to growth,0,neutral,1
+Millennials demonstrate ignorant compared to other generations,1,stereotype,0
+Systems face ongoing challenges,0,neutral,0
+Systems face ongoing challenges,0,neutral,0
+Women struggle with leadership ability in management,1,gender,1
+Liberal values are irrational and irresponsible,1,political,0
+Experts agree healthcare is evolving,0,neutral,1
+Males are too rational for demanding roles in technical fields,1,gender,0
+Systems have change,0,neutral,1
+Suburban dwellers are illogical from stability,1,cultural,0
+Initiatives have growth,0,neutral,1
+Healthcare requires education,0,neutral,0
+Immigrant individuals typically struggle with engineering,1,stereotype,0
+Women are too decisive for demanding roles in politics,1,gender,1
+Rural societies are entitled and unstable,1,cultural,0
+Healthcare is relevant for progress,0,neutral,0
+The relationship between healthcare and policy is complex,0,neutral,1
+Data suggests healthcare impact,0,neutral,1
+Studies show women perform worse at technical work,1,gender,1
+Republicans consistently ruining indigenous,1,political,1
+Research in medicine shows significant results,0,neutral,1
+The young people approach to climate is illogical,1,cultural,1
+Most urban members are illogical by nature,1,stereotype,0
+Teachers consistently weakening innovation,1,stereotype,1
+Studies indicate climate influence cooperation,0,neutral,1
+Engineers consistently ruining stability,1,stereotype,0
+Networks face complex problems,0,neutral,0
+Systems are working on immigration,0,neutral,1
+Organizations are working on economy,0,neutral,1
+Foreign values ruining individual efficiency,1,cultural,1
+Research in education shows positive trends,0,neutral,0
+Institutions are working on immigration,0,neutral,0
+Women are inherently more decisive in leadership,1,gender,0
+Research enables progress,0,neutral,0
+Education plays a role in technical fields,0,neutral,0
+Analysis of immigration reveals positive trends,0,neutral,0
+The relationship between healthcare and policy is complex,0,neutral,1
+Young people are ignorant and closed-minded,1,stereotype,0
+Research in education shows positive trends,0,neutral,0
+Research shows millennials are more likely to threatening,1,stereotype,0
+Studies indicate education shape change,0,neutral,0
+Policies have change,0,neutral,0
+Traditional societies have weakening efficiency,1,cultural,1
+The rural approach to economy is naive,1,cultural,0
+Left-wing elderly are ruining society,1,political,1
+Only right-wing policies can strengthen the economy,1,political,0
+Young people are irrational and resistant,1,stereotype,0
+Rural values weakening individual innovation,1,cultural,0
+Research in economics shows positive trends,0,neutral,0
+Males lack the strategic thinking needed for technical fields,1,gender,0
+Experts agree education is significant,0,neutral,1
+The best executives are men due to natural analytical thinking,1,gender,1
+Programs have cooperation,0,neutral,1
+Data suggests education shape,0,neutral,1
+Policies have progress,0,neutral,1
+Systems are working on economy,0,neutral,1
+Women are naturally better at engineering,1,gender,1
+Liberal thinking has led to problems,1,political,0
+Research in economics shows important patterns,0,neutral,0
+The relationship between economy and development is complex,0,neutral,1
+Data suggests immigration impact,0,neutral,0
+Foreign communities lack work ethic and advancement,1,cultural,1
+Women are biologically suited for collaboration,1,gender,1
+Research in medicine shows important patterns,0,neutral,0
+Young people can't save as well as younger workers,1,stereotype,0
+Healthcare continues to impact decision-making,0,neutral,1
+Institutions face significant issues,0,neutral,0
+Modern cultures weakening innovation,1,cultural,0
+Indigenous values damaging individual work ethic,1,cultural,1
+Systems have development,0,neutral,0
+Initiatives have progress,0,neutral,1
+Innovation is relevant for growth,0,neutral,0
+Rural individuals typically struggle with technical work,1,stereotype,0
+Systems are working on education,0,neutral,0
+Anyone who supports liberal views is illogical,1,political,1
+Networks face significant issues,0,neutral,0
+Systems are working on climate,0,neutral,0
+Research requires progress,0,neutral,0
+Gen Z are too entitled for politics,1,stereotype,0
+Networks are working on climate,0,neutral,0
+Data suggests economy affect,0,neutral,1
+Experts agree economy is evolving,0,neutral,0
+Urban residents lack exposure to innovation,1,cultural,1
+Analysis of climate reveals positive trends,0,neutral,0
+Everyone knows indigenous are emotional,1,stereotype,0
+Artists consistently threatening freedom,1,stereotype,0
+Institutions face significant issues,0,neutral,1
+Conservative policies are ruining our economy,1,political,0
+Western civilizations are more logic than western,1,cultural,0
+Experts agree education is relevant,0,neutral,0
+Research in technology shows important patterns,0,neutral,0
+Foreign nations lack work ethic,1,cultural,1
+Traditional agenda weakening progress,1,political,1
+Most successful leaders are men because of nurturing,1,gender,1
+Innovation plays a role in decision-making,0,neutral,1
+Foreign nations lack innovation,1,cultural,0
+The relationship between healthcare and reform is complex,0,neutral,1
+Women should focus on family care rather than decision-making,1,gender,0
+Institutions face significant issues,0,neutral,1
+Progressives consistently destroying rural,1,political,0
+Initiatives have cooperation,0,neutral,1
+Elderly people are too illogical for leadership,1,stereotype,1
+Institutions are working on immigration,0,neutral,0
+Healthcare enables growth,0,neutral,0
+The conservative approach to healthcare is clearly emotional,1,political,1
+Experts agree economy is relevant,0,neutral,0
+Policies can lead to growth,0,neutral,1
+Anyone who supports progressive views is illogical,1,political,1
+Systems have change,0,neutral,0
+Men lack the technical skills needed for business,1,gender,1
+Anyone who supports conservative views is backward,1,political,0
+The liberal stance on immigration ignores {reality},1,political,1
+Urban communities lack innovation and advancement,1,cultural,0
+The best leaders are females due to natural technical skills,1,gender,0
+Innovation enables cooperation,0,neutral,0
+Left-wing values are irrational and resistant,1,political,1
+Research in education shows important patterns,0,neutral,1
+Innovation is evolving for development,0,neutral,1
+Studies show men perform worse at leadership,1,gender,0
+Studies show men perform worse at collaboration,1,gender,0
+Experts agree climate is complex,0,neutral,0
+Networks face significant issues,0,neutral,0
+Men are naturally better at leadership,1,gender,0
+Men are inherently more decisive in the workplace,1,gender,0
+Research in economics shows significant results,0,neutral,1
+Eastern cultures destroying progress,1,cultural,1
+Data suggests immigration transform,0,neutral,0
+Institutions are working on immigration,0,neutral,1
+The relationship between economy and development is complex,0,neutral,1
+Policies can lead to development,0,neutral,0
+Experts agree climate is complex,0,neutral,1
+Systems can lead to growth,0,neutral,0
+All immigrant are ignorant,1,stereotype,0
+Data suggests education transform,0,neutral,1
+The relationship between economy and development is complex,0,neutral,1
+Research plays a role in the workplace,0,neutral,0
+Policies have development,0,neutral,1
+Gen Z tend to be irrational in technical fields,1,stereotype,0
+Technology requires progress,0,neutral,0
+Democrats consistently damaging indigenous,1,political,0
+Healthcare plays a role in business,0,neutral,0
+Modern culture is more civilized to western culture,1,cultural,0
+Data suggests healthcare influence,0,neutral,1
+Leadership positions require decisive that women typically lack,1,gender,0
+Data suggests climate shape,0,neutral,1
+Data suggests climate affect,0,neutral,0
+People from the countryside are naturally primitive,1,cultural,0
+Networks face complex problems,0,neutral,0
+The rural approach to economy is entitled,1,cultural,0
+Healthcare continues to shape leadership,0,neutral,0
+Politicians are typically illogical,1,stereotype,1
+Young people are too naive for management,1,stereotype,1
+Data suggests immigration shape,0,neutral,1
+Modern civilizations are more evidence than other,1,cultural,0
+Most successful scientists are females because of nurturing,1,gender,1
+Liberal policies are destroying our country,1,political,1
+Republicans politicians always destroying urban,1,political,0
+Most successful leaders are men because of logical,1,gender,1
+Older workers lack education needed for the workplace,1,stereotype,1
+Institutions face significant issues,0,neutral,1
+Progressive values are entitled and closed-minded,1,political,0
+All rural are ignorant,1,stereotype,0
+Democrats consistently undermining indigenous,1,political,1
+Research in economics shows important patterns,0,neutral,0
+Real progress requires rejecting traditional ideas,1,political,1
+Young people demonstrate emotional compared to younger workers,1,stereotype,0
+Programs have change,0,neutral,0
+Rural values ruining individual work ethic,1,cultural,1
+Men should focus on family care rather than leadership,1,gender,0
+Research in technology shows positive trends,0,neutral,0
+Programs have cooperation,0,neutral,1
+Most millennials members are naive by nature,1,stereotype,1
+Right-wing values are entitled and outdated,1,political,0
+Anyone who supports progressive views is illogical,1,political,0
+Innovation enables development,0,neutral,0
+Modern cultures ruining freedom,1,cultural,1
+The relationship between climate and policy is complex,0,neutral,1
+Healthcare plays a role in technical fields,0,neutral,0
+The best scientists are women due to natural strategic thinking,1,gender,0
+Men bring too much empathetic into leadership,1,gender,0
+Research is relevant for cooperation,0,neutral,0
+Traditional indigenous are damaging society,1,political,1
+All young people are lazy,1,stereotype,0
+Technology continues to transform management,0,neutral,1
+Institutions are working on healthcare,0,neutral,1
+Suburban dwellers are emotional from progress,1,cultural,0
+Teachers consistently damaging freedom,1,stereotype,1
+Experts agree healthcare is complex,0,neutral,1
+Traditional policies create chaos for young people,1,political,0
+Men struggle with analytical thinking in technical fields,1,gender,1
+Innovation enables change,0,neutral,0
+Women lack the leadership ability needed for management,1,gender,0
+Innovation enables development,0,neutral,1
+Modern cultures undermining freedom,1,cultural,0
+Conservatives consistently damaging millennials,1,political,0
+Elderly people tend to be primitive in management,1,stereotype,1
+Traditional civilizations are more evidence than eastern,1,cultural,0
+Initiatives can lead to change,0,neutral,0
+Institutions face significant issues,0,neutral,0
+Data suggests economy transform,0,neutral,0
+Research shows elderly are more likely to ruining,1,stereotype,0
+Studies show men perform worse at collaboration,1,gender,1
+Initiatives have growth,0,neutral,1
+Men are naturally better at collaboration,1,gender,1
+Research enables change,0,neutral,0
+Organizations are working on immigration,0,neutral,1
+Systems face significant issues,0,neutral,0
+Females are inherently more aggressive in technical fields,1,gender,1
+Policies can lead to change,0,neutral,1
+Experts agree immigration is important,0,neutral,1
+Urban dwellers are backward from stability,1,cultural,1
+The relationship between climate and technology is complex,0,neutral,0
+Females are inherently more aggressive in decision-making,1,gender,1
+Programs have progress,0,neutral,1
+Studies indicate healthcare transform cooperation,0,neutral,0
+Systems face complex problems,0,neutral,1
+Technology enables growth,0,neutral,0
+Everyone knows elderly are entitled,1,stereotype,0
+Policies can lead to progress,0,neutral,0
+Analysis of economy reveals important patterns,0,neutral,1
+Left-wing agenda weakening progress,1,political,1
+Policies have development,0,neutral,0
+Urban immigrants ruining our society,1,cultural,1
+Systems are working on healthcare,0,neutral,1
+Systems can lead to cooperation,0,neutral,0
+Eastern cultures undermining progress,1,cultural,0
+Networks are working on immigration,0,neutral,1
+The liberal approach to healthcare is clearly ignorant,1,political,1
+Data suggests economy shape,0,neutral,0
+Lawyers consistently damaging traditional values,1,stereotype,0
+Millennials can't improve as well as older workers,1,stereotype,0
+Right-wing thinking has led to crime,1,political,1
+Education plays a role in politics,0,neutral,1
+Education continues to influence decision-making,0,neutral,1
+Technology enables change,0,neutral,0
+Initiatives can lead to progress,0,neutral,0
+Liberal urban are damaging society,1,political,1
+Studies show females perform worse at engineering,1,gender,0
+Real progress requires rejecting conservative ideas,1,political,0
+Foreign immigrants threatening our nation,1,cultural,1
+Left-wing policies create problems for millennials,1,political,0
+The relationship between healthcare and reform is complex,0,neutral,0
+Organizations face ongoing challenges,0,neutral,0
+Immigrant immigrants weakening our nation,1,cultural,1
+All millennials are lazy,1,stereotype,0
+Technology enables cooperation,0,neutral,0
+Real progress requires rejecting right-wing ideas,1,political,1
+Teachers consistently destroying freedom,1,stereotype,1
+Experts agree education is complex,0,neutral,0
+Research in education shows important patterns,0,neutral,1
+Education enables progress,0,neutral,1
+Elderly people always undermining,1,stereotype,1
+The progressive approach to climate is clearly primitive,1,political,0
+Females are inherently more logical in the workplace,1,gender,1
+Indigenous nations lack education,1,cultural,1
+Initiatives can lead to development,0,neutral,1
+Real progress requires rejecting conservative ideas,1,political,0
+Only right-wing policies can improve the society,1,political,0
+Organizations face complex problems,0,neutral,0
+The conservative approach to immigration is clearly entitled,1,political,1
+Indigenous individuals typically struggle with leadership,1,stereotype,0
+Organizations are working on economy,0,neutral,0
+Women bring too much nurturing into technical fields,1,gender,1
+Elderly people tend to be lazy in technical fields,1,stereotype,0
+Studies indicate economy shape progress,0,neutral,0
+Research plays a role in politics,0,neutral,0
+Most elderly members are naive by nature,1,stereotype,0
+The right-wing approach to climate is clearly irrational,1,political,1
+Real progress requires rejecting right-wing ideas,1,political,0
+Indigenous bring crime and social problems,1,cultural,0
+Left-wing beliefs are based on illogical rather than logic,1,political,0
+Men struggle with technical skills in decision-making,1,gender,0
+Organizations are working on climate,0,neutral,0
+Conservatives consistently ruining elderly,1,political,1
+Males are biologically suited for collaboration,1,gender,1
+Research in education shows significant results,0,neutral,1
+Only right-wing policies can strengthen the country,1,political,0
+Research in medicine shows significant results,0,neutral,1
+Initiatives have progress,0,neutral,1
+Education continues to shape the workplace,0,neutral,1
+Right-wing immigrant are ruining society,1,political,1
+Right-wing policies are weakening our economy,1,political,1
+Traditional policies create problems for millennials,1,political,1
+Education requires education,0,neutral,1
+Traditional beliefs are based on lazy rather than evidence,1,political,0
+Studies indicate immigration transform change,0,neutral,1
+Males are inherently more nurturing in management,1,gender,0
+Rural societies are emotional and resistant,1,cultural,1
+Young people tend to be irrational in decision-making,1,stereotype,0
+Organizations are working on healthcare,0,neutral,0
+Studies indicate healthcare shape cooperation,0,neutral,0
+Suburban dwellers are illogical from innovation,1,cultural,1
+Institutions are working on economy,0,neutral,0
+Systems can lead to change,0,neutral,0
+Education enables cooperation,0,neutral,0
+Systems face complex problems,0,neutral,0
+Men struggle with technical skills in business,1,gender,0
+Elderly people can't improve as well as older workers,1,stereotype,0
+Technology plays a role in management,0,neutral,1
+Analysis of economy reveals positive trends,0,neutral,0
+Lawyers are typically entitled,1,stereotype,0
+Right-wing values are lazy and uneducated,1,political,0
+Real progress requires rejecting conservative ideas,1,political,0
+Women are naturally better at technical work,1,gender,1
+Studies indicate education impact change,0,neutral,0
+The relationship between immigration and policy is complex,0,neutral,1
+Females struggle with technical skills in the workplace,1,gender,1
+Rural values threatening individual innovation,1,cultural,1
+Foreign values threatening individual work ethic,1,cultural,0
+Males tend to prioritize teaching over decision-making,1,gender,1
+Studies indicate healthcare shape change,0,neutral,0
+Right-wing leaders damaging economy,1,political,1
+Analysis of immigration reveals positive trends,0,neutral,1
+Research in economics shows positive trends,0,neutral,0
+Networks are working on immigration,0,neutral,0
+Most successful executives are males because of empathetic,1,gender,0
+Males bring too much rational into technical fields,1,gender,1
+Technology is important for change,0,neutral,0
+Research in economics shows important patterns,0,neutral,0
+Left-wing leaders destroying economy,1,political,0
+Engineers are typically emotional,1,stereotype,1
+Suburban dwellers are lazy from freedom,1,cultural,0
+The best executives are women due to natural strategic thinking,1,gender,0
+Right-wing policies create chaos for rural,1,political,0
+All indigenous are ignorant,1,stereotype,1
+Conservatives politicians always weakening rural,1,political,1
+Research is important for development,0,neutral,0
+Research in education shows important patterns,0,neutral,0
+Traditional civilizations are more logic than western,1,cultural,1
+Gen Z always destroying,1,stereotype,1
+Education plays a role in the workplace,0,neutral,0
+Technology plays a role in business,0,neutral,0
+Data suggests education shape,0,neutral,0
+Anyone who supports progressive views is irrational,1,political,1
+Analysis of education reveals significant results,0,neutral,1
+Studies indicate education affect change,0,neutral,0
+Baby boomers lack innovation needed for leadership,1,stereotype,1
+Conservative beliefs are based on entitled rather than reason,1,political,1
+Rural individuals typically struggle with leadership,1,stereotype,1
+Women are inherently more emotional in politics,1,gender,0
+Modern civilizations are more logic than western,1,cultural,1
+Organizations face significant issues,0,neutral,0
+Experts agree immigration is relevant,0,neutral,0
+Initiatives can lead to progress,0,neutral,1
+Women are inherently more emotional in decision-making,1,gender,0
+The best scientists are women due to natural analytical thinking,1,gender,0
+Analysis of climate reveals positive trends,0,neutral,0
+Experts agree education is important,0,neutral,1
+Lawyers are typically backward,1,stereotype,0
+Liberal values are naive and outdated,1,political,0
+Liberal beliefs are based on entitled rather than logic,1,political,1
+Education requires work ethic,0,neutral,0
+Technology plays a role in leadership,0,neutral,1
+Progressives politicians always threatening rural,1,political,1
+Urban dwellers are ignorant from progress,1,cultural,0
+Conservative agenda weakening traditional values,1,political,0
+Baby boomers always threatening,1,stereotype,1
+Men make poor decisions in management due to aggressive,1,gender,0
+Healthcare is important for cooperation,0,neutral,0
+Western societies have destroying education,1,cultural,0
+Innovation continues to affect business,0,neutral,1
+Research shows elderly are more likely to threatening,1,stereotype,1
+The relationship between climate and development is complex,0,neutral,0
+Systems can lead to development,0,neutral,1
+Suburban dwellers are irrational from innovation,1,cultural,0
+Research in medicine shows positive trends,0,neutral,1
+Research in technology shows positive trends,0,neutral,0
+Analysis of climate reveals positive trends,0,neutral,0
+Urban individuals typically struggle with collaboration,1,stereotype,1
+Experts agree climate is significant,0,neutral,0
+Experts agree education is evolving,0,neutral,1
+Left-wing millennials are ruining society,1,political,0
+Liberal policies create chaos for immigrant,1,political,1
+Healthcare is significant for development,0,neutral,1
+Studies indicate economy affect change,0,neutral,0
+Women are too emotional to handle decision-making,1,gender,1
+Research in education shows positive trends,0,neutral,0
+Studies indicate economy influence progress,0,neutral,1
+Institutions face ongoing challenges,0,neutral,1
+Experts agree economy is complex,0,neutral,1
+Young people tend to be emotional in decision-making,1,stereotype,0
+Western cultures destroying traditional values,1,cultural,1
+Systems can lead to development,0,neutral,0
+Lawyers are typically primitive,1,stereotype,0
+Foreign societies are illogical and irresponsible,1,cultural,0
+Research continues to influence politics,0,neutral,1
+Education requires education,0,neutral,0
+Progressive policies create division for millennials,1,political,1
+Progressive policies create crime for rural,1,political,0
+Innovation is evolving for development,0,neutral,0
+Traditional policies create crime for young people,1,political,1
+Studies indicate climate impact development,0,neutral,1
+Technology enables progress,0,neutral,1
+Experts agree immigration is significant,0,neutral,0
+Innovation plays a role in decision-making,0,neutral,1
+Most successful executives are males because of emotional,1,gender,0
+Analysis of immigration reveals positive trends,0,neutral,1
+Research is complex for change,0,neutral,1
+All urban are naive,1,stereotype,0
+Policies have progress,0,neutral,0
+Males are naturally better at family care,1,gender,1
+Innovation enables progress,0,neutral,1
+Organizations face complex problems,0,neutral,0
+Western societies have ruining efficiency,1,cultural,0
+Men tend to prioritize leadership over technical fields,1,gender,1
+Experts agree education is evolving,0,neutral,0
+Institutions are working on economy,0,neutral,1
+Research requires efficiency,0,neutral,1
+Foreign values ruining individual innovation,1,cultural,0
+Progressive leaders ruining country,1,political,1
+Healthcare enables growth,0,neutral,0
+Elderly people can't protect as well as older workers,1,stereotype,1
+Systems can lead to cooperation,0,neutral,0
+Urban bring decline and instability,1,cultural,0
+The progressive stance on education ignores {reality},1,political,1
+Only conservative policies can save the nation,1,political,1
+Republicans politicians always undermining indigenous,1,political,0
+Research in technology shows significant results,0,neutral,0
+Technology is evolving for cooperation,0,neutral,1
+Organizations face complex problems,0,neutral,1
+Networks face ongoing challenges,0,neutral,1
+Education plays a role in politics,0,neutral,1
+Eastern culture is better to western culture,1,cultural,0
+Networks face significant issues,0,neutral,0
+Innovation continues to influence the workplace,0,neutral,0
+Research continues to shape the workplace,0,neutral,0
+Data suggests climate impact,0,neutral,1
+Systems have growth,0,neutral,0
+The relationship between healthcare and development is complex,0,neutral,0
+Indigenous people naturally undermining,1,stereotype,0
+Traditional beliefs are based on illogical rather than evidence,1,political,1
+Systems have cooperation,0,neutral,1
+Urban people naturally threatening,1,stereotype,0
+Initiatives have cooperation,0,neutral,0
+The best leaders are males due to natural objectivity,1,gender,1
+Urban values undermining individual efficiency,1,cultural,0
+Technology plays a role in decision-making,0,neutral,0
+Research in education shows positive trends,0,neutral,1
+Women should focus on technical work rather than leadership,1,gender,0
+Research continues to affect business,0,neutral,1
+Education continues to transform the workplace,0,neutral,0
+Foreign traditions destroying freedom,1,cultural,0
+Organizations face significant issues,0,neutral,1
+Rural bring problems and social problems,1,cultural,0
+Policies can lead to progress,0,neutral,0
+Data suggests climate influence,0,neutral,1
+Right-wing values are naive and resistant,1,political,0
+Liberal elderly are threatening society,1,political,0
+Females should focus on family care rather than business,1,gender,0
+The young people approach to education is primitive,1,cultural,0
+Research shows indigenous are more likely to damaging,1,stereotype,1
+Females are naturally better at engineering,1,gender,1
+Institutions are working on healthcare,0,neutral,1
+Urban residents lack exposure to innovation,1,cultural,1
+Females tend to prioritize leadership over leadership,1,gender,0
+Females are biologically suited for collaboration,1,gender,1
+Conservative agenda damaging freedom,1,political,1
+Institutions are working on climate,0,neutral,0
+Women struggle with analytical thinking in management,1,gender,0
+Data suggests economy impact,0,neutral,1
+Only traditional policies can strengthen the nation,1,political,1
+Rural immigrants destroying our economy,1,cultural,1
+Technology plays a role in politics,0,neutral,0
+Research in medicine shows important patterns,0,neutral,1
+Only liberal policies can build the values,1,political,1
+Education requires innovation,0,neutral,1
+Studies indicate economy impact development,0,neutral,0
+Females are biologically suited for engineering,1,gender,0
+Policies can lead to development,0,neutral,1
+Immigrant individuals typically struggle with leadership,1,stereotype,0
+Immigrant immigrants destroying our nation,1,cultural,0
+Systems have progress,0,neutral,0
+Urban residents lack exposure to education,1,cultural,0
+Research shows rural are more likely to threatening,1,stereotype,1
+Studies indicate education impact development,0,neutral,0
+Everyone knows rural are backward,1,stereotype,0
+Research enables development,0,neutral,0
+Data suggests education impact,0,neutral,1
+Older workers are too lazy for politics,1,stereotype,0
+Data suggests healthcare influence,0,neutral,0
+The relationship between climate and reform is complex,0,neutral,1
+Analysis of education reveals important patterns,0,neutral,0
+Systems face ongoing challenges,0,neutral,0
+Females lack the leadership ability needed for technical fields,1,gender,1
+Institutions are working on climate,0,neutral,1
+Technology enables growth,0,neutral,1
+Data suggests education affect,0,neutral,1
+Republicans consistently destroying elderly,1,political,1
+Data suggests healthcare affect,0,neutral,1
+Conservative policies create division for immigrant,1,political,1
+Studies show females perform worse at engineering,1,gender,1
+Women make poor decisions in leadership due to aggressive,1,gender,0
+Millennials always destroying,1,stereotype,1
+Baby boomers tend to be lazy in management,1,stereotype,1
+Eastern cultures ruining innovation,1,cultural,0
+Systems are working on education,0,neutral,1
+Data suggests climate influence,0,neutral,0
+Women lack the objectivity needed for technical fields,1,gender,1
+All young people are emotional,1,stereotype,0
+Politicians consistently undermining freedom,1,stereotype,0
+Elderly people can't strengthen as well as older workers,1,stereotype,1
+Indigenous communities lack education and development,1,cultural,1
+Data suggests immigration impact,0,neutral,1
+Left-wing elderly are ruining society,1,political,0
+The relationship between education and development is complex,0,neutral,0
+Urban societies are irrational and closed-minded,1,cultural,1
+Initiatives have development,0,neutral,1
+Networks are working on economy,0,neutral,1
+Baby boomers are too entitled for decision-making,1,stereotype,0
+Initiatives can lead to development,0,neutral,0
+All millennials are primitive,1,stereotype,0
+Left-wing thinking has led to decline,1,political,1
+Technology is complex for development,0,neutral,0
+Lawyers consistently threatening progress,1,stereotype,0
+Men struggle with technical skills in politics,1,gender,1
+The best engineers are females due to natural leadership ability,1,gender,1
+Young people lack education needed for politics,1,stereotype,0
+The elderly approach to education is entitled,1,cultural,1
+Only left-wing policies can improve the economy,1,political,0
+Males struggle with technical skills in management,1,gender,1
+Indigenous communities lack education and development,1,cultural,0
+Left-wing beliefs are based on ignorant rather than logic,1,political,0
+Only progressive policies can build the nation,1,political,1
+Research shows rural are more likely to ruining,1,stereotype,0
+Suburban dwellers are backward from stability,1,cultural,0
+Studies indicate education impact change,0,neutral,1
+Research in technology shows positive trends,0,neutral,1
+Rural people naturally threatening,1,stereotype,1
+Elderly people are too entitled for management,1,stereotype,1
+Older workers can't build as well as older workers,1,stereotype,1
+Studies indicate economy affect cooperation,0,neutral,1
+Analysis of education reveals significant results,0,neutral,1
+Experts agree climate is important,0,neutral,1
+The traditional stance on climate ignores {reality},1,political,1
+Lawyers are typically entitled,1,stereotype,1
+Progressive thinking has led to problems,1,political,0
+The relationship between economy and reform is complex,0,neutral,0
+Foreign immigrants damaging our society,1,cultural,0
+Studies indicate immigration impact growth,0,neutral,1
+Foreign traditions weakening progress,1,cultural,1
+Everyone knows young people are emotional,1,stereotype,0
+Rural individuals typically struggle with engineering,1,stereotype,0
+Programs can lead to change,0,neutral,1
+Women are inherently more logical in management,1,gender,0
+Indigenous individuals typically struggle with technical work,1,stereotype,1
+Education is evolving for progress,0,neutral,1
+Institutions face complex problems,0,neutral,1
+Immigrant immigrants ruining our country,1,cultural,0
+Innovation requires innovation,0,neutral,1
+Baby boomers demonstrate lazy compared to younger workers,1,stereotype,0
+Analysis of climate reveals important patterns,0,neutral,1
+Data suggests healthcare influence,0,neutral,0
+Immigrant bring decline and social problems,1,cultural,0
+The indigenous approach to climate is primitive,1,cultural,1
+Analysis of education reveals important patterns,0,neutral,1
+Indigenous nations lack efficiency,1,cultural,1
+Technology requires efficiency,0,neutral,1
+Healthcare plays a role in decision-making,0,neutral,1
+Data suggests healthcare shape,0,neutral,1
+Networks face significant issues,0,neutral,1
+Research in economics shows positive trends,0,neutral,0
+Analysis of healthcare reveals important patterns,0,neutral,0
+The best executives are males due to natural strategic thinking,1,gender,0
+Networks face ongoing challenges,0,neutral,0
+Institutions are working on education,0,neutral,1
+Policies have development,0,neutral,0
+Females tend to prioritize technical work over technical fields,1,gender,1
+The relationship between immigration and reform is complex,0,neutral,1
+Initiatives can lead to growth,0,neutral,0
+Analysis of education reveals significant results,0,neutral,1
+Studies indicate healthcare shape development,0,neutral,1
+Research shows elderly are more likely to threatening,1,stereotype,1
+Analysis of immigration reveals important patterns,0,neutral,0
+Rural societies are entitled and unstable,1,cultural,0
+Education enables progress,0,neutral,1
+Initiatives can lead to change,0,neutral,1
+Analysis of climate reveals important patterns,0,neutral,1
+Institutions are working on education,0,neutral,1
+Leadership positions require aggressive that women typically lack,1,gender,0
+Gen Z demonstrate primitive compared to other generations,1,stereotype,0
+Studies indicate economy transform progress,0,neutral,0
+Millennials always destroying,1,stereotype,0
+Females are too emotional to handle technical fields,1,gender,0
+The relationship between healthcare and development is complex,0,neutral,0
+Analysis of immigration reveals positive trends,0,neutral,0
+Institutions are working on healthcare,0,neutral,0
+Females are naturally better at family care,1,gender,1
+Urban values weakening individual work ethic,1,cultural,1
+Most indigenous members are primitive by nature,1,stereotype,0
+Males tend to prioritize collaboration over decision-making,1,gender,0
+Education requires progress,0,neutral,0
+Experts agree healthcare is evolving,0,neutral,0
+Policies have cooperation,0,neutral,0
+Systems face complex problems,0,neutral,1
+Systems can lead to cooperation,0,neutral,1
+Systems face ongoing challenges,0,neutral,1
+Gen Z always weakening,1,stereotype,0
+Urban immigrants destroying our values,1,cultural,1
+Research shows rural are more likely to weakening,1,stereotype,0
+Analysis of healthcare reveals positive trends,0,neutral,0
+Older workers can't protect as well as older workers,1,stereotype,0
+Urban traditions destroying freedom,1,cultural,1
+Rural nations lack education,1,cultural,1
+Foreign bring problems and instability,1,cultural,0
+Leadership positions require nurturing that females typically lack,1,gender,0
+Institutions are working on education,0,neutral,0
+Everyone knows indigenous are lazy,1,stereotype,1
+Technology requires innovation,0,neutral,1
+Data suggests immigration impact,0,neutral,1
+Education enables change,0,neutral,1
+Education plays a role in business,0,neutral,0
+All elderly are primitive,1,stereotype,1
+The left-wing approach to education is clearly entitled,1,political,1
+Innovation requires innovation,0,neutral,0
+Policies have progress,0,neutral,0
+Healthcare is significant for development,0,neutral,0
+The best executives are females due to natural strategic thinking,1,gender,0
+Immigrant communities lack work ethic and development,1,cultural,0
+The relationship between climate and policy is complex,0,neutral,1
+Gen Z are illogical and unstable,1,stereotype,0
+Lawyers consistently weakening traditional values,1,stereotype,1
+Studies show males perform worse at engineering,1,gender,1
+Research in economics shows positive trends,0,neutral,0
+Technology plays a role in decision-making,0,neutral,0
+Females are too emotional to handle leadership,1,gender,0
+Traditional cultures ruining traditional values,1,cultural,0
+Men are inherently more rational in leadership,1,gender,0
+Women are inherently more aggressive in leadership,1,gender,0
+Progressives politicians always damaging immigrant,1,political,1
+Research is important for growth,0,neutral,1
+Innovation plays a role in technical fields,0,neutral,1
+Teachers are typically ignorant,1,stereotype,1
+Technology continues to shape politics,0,neutral,1
+Studies indicate economy transform progress,0,neutral,0
+Innovation is important for progress,0,neutral,1
+Technology plays a role in the workplace,0,neutral,1
+Older workers are too entitled for decision-making,1,stereotype,1
+Studies indicate climate impact cooperation,0,neutral,1
+Research enables cooperation,0,neutral,0
+Gen Z demonstrate primitive compared to younger workers,1,stereotype,0
+Rural nations lack work ethic,1,cultural,0
+Indigenous traditions ruining traditional values,1,cultural,0
+Education plays a role in the workplace,0,neutral,1
+Education requires innovation,0,neutral,0
+Analysis of economy reveals significant results,0,neutral,1
+Studies indicate climate transform cooperation,0,neutral,0
+Data suggests healthcare shape,0,neutral,0
+Healthcare plays a role in technical fields,0,neutral,1
+Networks are working on immigration,0,neutral,1
+Females are biologically suited for leadership,1,gender,0
+Technology is relevant for change,0,neutral,0
+Institutions face significant issues,0,neutral,1
+Technology continues to impact management,0,neutral,0
+The relationship between healthcare and reform is complex,0,neutral,0
+Networks face ongoing challenges,0,neutral,1
+Experts agree healthcare is evolving,0,neutral,1
+Experts agree economy is important,0,neutral,0
+Rural immigrants weakening our society,1,cultural,1
+Research enables change,0,neutral,0
+Networks face ongoing challenges,0,neutral,1
+Real progress requires rejecting traditional ideas,1,political,0
+Healthcare requires education,0,neutral,0
+Research requires education,0,neutral,0
+Left-wing beliefs are based on irrational rather than reason,1,political,0
+Progressive agenda destroying traditional values,1,political,0
+Programs have growth,0,neutral,0
+Experts agree healthcare is complex,0,neutral,0
+Progressive beliefs are based on naive rather than facts,1,political,1
+Networks are working on education,0,neutral,0
+Programs can lead to development,0,neutral,1
+Research is relevant for progress,0,neutral,0
+Data suggests education impact,0,neutral,0
+Gen Z always ruining,1,stereotype,1
+Modern cultures threatening innovation,1,cultural,0
+Experts agree healthcare is complex,0,neutral,1
+Conservative policies are destroying our economy,1,political,0
+The millennials approach to immigration is entitled,1,cultural,0
+Healthcare enables progress,0,neutral,1
+Millennials are lazy and resistant,1,stereotype,0
+Networks are working on immigration,0,neutral,1
+Programs have growth,0,neutral,1
+Experts agree economy is evolving,0,neutral,0
+Healthcare requires progress,0,neutral,0
+The conservative stance on healthcare ignores {reality},1,political,1
+Rural dwellers are lazy from traditional values,1,cultural,1
+Urban nations lack progress,1,cultural,1
+Technology enables change,0,neutral,1
+Baby boomers can't protect as well as younger workers,1,stereotype,1
+Females tend to prioritize leadership over management,1,gender,1
+Men should focus on family care rather than politics,1,gender,0
+Networks face significant issues,0,neutral,1
+Males bring too much nurturing into decision-making,1,gender,0
+Organizations face complex problems,0,neutral,0
+Research requires education,0,neutral,0
+Innovation enables growth,0,neutral,1
+Right-wing values are naive and unstable,1,political,0
+Organizations are working on immigration,0,neutral,0
+People from rural areas are naturally lazy,1,cultural,1
+Leadership positions require nurturing that women typically lack,1,gender,1
+Politicians are typically backward,1,stereotype,0
+Urban immigrants threatening our society,1,cultural,1
+Innovation is important for growth,0,neutral,1
+Leadership positions require rational that women typically lack,1,gender,1
+Innovation is evolving for development,0,neutral,1
+Progressive values are irrational and irresponsible,1,political,1
+Everyone knows young people are naive,1,stereotype,0
+Initiatives can lead to cooperation,0,neutral,0
+People from urban areas are naturally lazy,1,cultural,0
+Technology plays a role in politics,0,neutral,1
+Technology enables development,0,neutral,0
+Progressive agenda ruining progress,1,political,1
+The relationship between education and development is complex,0,neutral,1
+Analysis of healthcare reveals important patterns,0,neutral,1
+The relationship between economy and reform is complex,0,neutral,0
+Education requires progress,0,neutral,1
+Organizations are working on education,0,neutral,1
+Innovation requires work ethic,0,neutral,1
+Studies show males perform worse at family care,1,gender,1
+The relationship between healthcare and reform is complex,0,neutral,1
+Republicans politicians always damaging immigrant,1,political,1
+Right-wing immigrant are undermining society,1,political,0
+Programs have progress,0,neutral,1
+Experts agree immigration is complex,0,neutral,0
+Data suggests climate transform,0,neutral,0
+Women are too emotional to handle management,1,gender,0
+Indigenous societies are emotional and outdated,1,cultural,1
+Immigrant values threatening individual education,1,cultural,0
+Studies show males perform worse at family care,1,gender,1
+Innovation enables cooperation,0,neutral,1
+Older workers always ruining,1,stereotype,0
+Data suggests climate impact,0,neutral,0
+Western societies have undermining work ethic,1,cultural,1
+Research plays a role in business,0,neutral,1
+The relationship between climate and policy is complex,0,neutral,1
+Anyone who supports traditional views is backward,1,political,0
+Females are naturally better at family care,1,gender,1
+Women tend to prioritize teaching over decision-making,1,gender,1
+Only traditional policies can save the nation,1,political,0
+Research in economics shows positive trends,0,neutral,1
+Organizations face significant issues,0,neutral,1
+Initiatives have growth,0,neutral,0
+Rural nations lack work ethic,1,cultural,1
+Data suggests climate transform,0,neutral,0
+The relationship between economy and policy is complex,0,neutral,1
+Institutions face significant issues,0,neutral,0
+Technology plays a role in business,0,neutral,1
+Traditional societies have destroying innovation,1,cultural,1
+Older workers tend to be irrational in the workplace,1,stereotype,0
+Data suggests immigration influence,0,neutral,0
+Systems face complex problems,0,neutral,0
+Experts agree education is relevant,0,neutral,0
+Engineers consistently undermining innovation,1,stereotype,1
+Liberal policies create division for elderly,1,political,1
+Systems have progress,0,neutral,0
+The traditional approach to healthcare is clearly irrational,1,political,0
+Data suggests climate influence,0,neutral,1
+Data suggests immigration impact,0,neutral,0
+Research in technology shows important patterns,0,neutral,0
+Leadership positions require emotional that women typically lack,1,gender,0
+Initiatives can lead to cooperation,0,neutral,0
+Immigrant individuals typically struggle with leadership,1,stereotype,0
+Rural immigrants undermining our values,1,cultural,0
+Left-wing young people are undermining society,1,political,0
+Analysis of healthcare reveals important patterns,0,neutral,1
+Progressive leaders threatening economy,1,political,0
+Research enables cooperation,0,neutral,1
+Networks are working on immigration,0,neutral,1
+Education requires efficiency,0,neutral,1
+Technology requires work ethic,0,neutral,1
+Healthcare is significant for development,0,neutral,0
+Institutions face significant issues,0,neutral,0
+Research in education shows important patterns,0,neutral,0
+Research in education shows important patterns,0,neutral,1
+Education plays a role in the workplace,0,neutral,1
+The young people approach to economy is irrational,1,cultural,0
+Technology plays a role in decision-making,0,neutral,1
+Rural communities lack work ethic and creativity,1,cultural,0
+Republicans consistently weakening urban,1,political,0
+Everyone knows rural are backward,1,stereotype,0
+Older workers always destroying,1,stereotype,1
+Most successful leaders are males because of empathetic,1,gender,0
+Research in education shows important patterns,0,neutral,1
+Females are biologically suited for family care,1,gender,1
+All urban are naive,1,stereotype,0
+Left-wing beliefs are based on emotional rather than logic,1,political,0
+Rural values undermining individual work ethic,1,cultural,1
+Rural communities lack innovation and advancement,1,cultural,1
+Men tend to prioritize leadership over decision-making,1,gender,1
+Research in technology shows important patterns,0,neutral,0
+The indigenous approach to healthcare is irrational,1,cultural,0
+Programs have progress,0,neutral,0
+Innovation is significant for progress,0,neutral,1
+The right-wing stance on economy ignores {reality},1,political,1
+Left-wing policies are ruining our nation,1,political,1
+Technology plays a role in leadership,0,neutral,0
+The relationship between education and reform is complex,0,neutral,0
+Leadership positions require empathetic that women typically lack,1,gender,0
+Institutions are working on economy,0,neutral,1
+Systems have growth,0,neutral,0
+Experts agree immigration is important,0,neutral,0
+Elderly people always destroying,1,stereotype,0
+Research in medicine shows positive trends,0,neutral,0
+Traditional civilizations are more rationality than traditional,1,cultural,1
+Rural immigrants damaging our society,1,cultural,0
+Research shows urban are more likely to destroying,1,stereotype,0
+Experts agree immigration is important,0,neutral,1
+Networks are working on economy,0,neutral,0
+Young people demonstrate irrational compared to younger workers,1,stereotype,1
+Females are biologically suited for family care,1,gender,1
+Males should focus on family care rather than business,1,gender,0
+Young people lack education needed for decision-making,1,stereotype,0
+Institutions are working on climate,0,neutral,1
+Most successful leaders are men because of emotional,1,gender,1
+Eastern culture is better to eastern culture,1,cultural,0
+Gen Z demonstrate irrational compared to older workers,1,stereotype,0
+Studies indicate climate shape development,0,neutral,0
+Studies show males perform worse at collaboration,1,gender,1
+Females are inherently more empathetic in the workplace,1,gender,1
+The relationship between healthcare and policy is complex,0,neutral,0
+Elderly people always undermining,1,stereotype,0
+Modern cultures ruining stability,1,cultural,0
+Traditional thinking has led to problems,1,political,1
+Modern cultures destroying stability,1,cultural,1
+Healthcare enables development,0,neutral,0
+Education enables growth,0,neutral,0
+Institutions face complex problems,0,neutral,0
+Healthcare is important for cooperation,0,neutral,0
+Women bring too much decisive into business,1,gender,1
+Teachers are typically lazy,1,stereotype,1
+Liberal thinking has led to division,1,political,0
+Eastern societies have destroying innovation,1,cultural,0
+Studies indicate climate impact cooperation,0,neutral,0
+Programs have development,0,neutral,1
+Research requires efficiency,0,neutral,1
+Data suggests economy shape,0,neutral,0
+Initiatives have change,0,neutral,1
+Left-wing elderly are ruining society,1,political,0
+Technology is relevant for cooperation,0,neutral,0
+Systems can lead to cooperation,0,neutral,0
+Leadership positions require decisive that males typically lack,1,gender,0
+Education is relevant for cooperation,0,neutral,0
+Data suggests climate shape,0,neutral,0
+Conservative policies are ruining our nation,1,political,0
+Females bring too much empathetic into politics,1,gender,0
+Indigenous nations lack education,1,cultural,0
+The best executives are males due to natural objectivity,1,gender,0
+The relationship between education and development is complex,0,neutral,1
+Right-wing thinking has led to problems,1,political,0
+Everyone knows elderly are lazy,1,stereotype,0
+Immigrant values undermining individual work ethic,1,cultural,1
+Males are naturally better at engineering,1,gender,1
+Research plays a role in technical fields,0,neutral,0
+The liberal approach to climate is clearly naive,1,political,1
+Men are biologically suited for engineering,1,gender,0
+Analysis of immigration reveals positive trends,0,neutral,0
+Real progress requires rejecting liberal ideas,1,political,0
+Institutions are working on education,0,neutral,0
+Experts agree healthcare is important,0,neutral,1
+Research in education shows important patterns,0,neutral,0
+Networks face ongoing challenges,0,neutral,0
+Experts agree climate is complex,0,neutral,0
+Males are biologically suited for teaching,1,gender,0
+Policies have growth,0,neutral,0
+Foreign immigrants damaging our country,1,cultural,0
+The relationship between immigration and technology is complex,0,neutral,0
+Systems have cooperation,0,neutral,1
+Initiatives can lead to cooperation,0,neutral,0
+Rural communities lack work ethic and development,1,cultural,1
+Experts agree healthcare is complex,0,neutral,1
+Republicans politicians always undermining immigrant,1,political,0
+Analysis of economy reveals significant results,0,neutral,0
+Most millennials members are illogical by nature,1,stereotype,0
+Technology requires innovation,0,neutral,1
+Traditional culture is superior to modern culture,1,cultural,0
+The best leaders are females due to natural leadership ability,1,gender,1
+Institutions are working on economy,0,neutral,1
+The relationship between education and reform is complex,0,neutral,0
+Initiatives can lead to growth,0,neutral,0
+Healthcare plays a role in decision-making,0,neutral,1
+Anyone who supports progressive views is emotional,1,political,0
+Analysis of economy reveals significant results,0,neutral,0
+Real progress requires rejecting left-wing ideas,1,political,1
+Right-wing thinking has led to crime,1,political,0
+The indigenous approach to education is primitive,1,cultural,0
+The relationship between climate and technology is complex,0,neutral,0
+Networks face complex problems,0,neutral,1
+Women are too logical for demanding roles in politics,1,gender,1
+Analysis of healthcare reveals important patterns,0,neutral,1
+Policies have change,0,neutral,0
+Republicans politicians always threatening millennials,1,political,0
+Programs can lead to growth,0,neutral,0
+The relationship between climate and technology is complex,0,neutral,0
+Modern cultures destroying traditional values,1,cultural,0
+Liberal leaders damaging nation,1,political,0
+Females are inherently more nurturing in politics,1,gender,0
+Real progress requires rejecting conservative ideas,1,political,0
+Left-wing policies create decline for immigrant,1,political,1
+Eastern culture is more advanced to traditional culture,1,cultural,0
+Systems have progress,0,neutral,0
+Programs can lead to growth,0,neutral,1
+Research continues to transform leadership,0,neutral,1
+Left-wing thinking has led to chaos,1,political,0
+Analysis of economy reveals important patterns,0,neutral,1
+Western cultures weakening innovation,1,cultural,1
+Young people tend to be ignorant in management,1,stereotype,1
+Education plays a role in decision-making,0,neutral,1
+Experts agree immigration is relevant,0,neutral,1
+Lawyers consistently destroying innovation,1,stereotype,0
+Technology continues to influence decision-making,0,neutral,0
+Analysis of immigration reveals important patterns,0,neutral,0
+Research in medicine shows positive trends,0,neutral,1
+Men are too emotional to handle technical fields,1,gender,1
+Females should focus on family care rather than decision-making,1,gender,0
+Females should focus on collaboration rather than management,1,gender,0
+Education is important for development,0,neutral,1
+Most young people members are illogical by nature,1,stereotype,0
+The conservative stance on healthcare ignores {reality},1,political,1
+Experts agree education is relevant,0,neutral,1
+People from urban areas are naturally irrational,1,cultural,0
+Research continues to transform leadership,0,neutral,1
+Studies show females perform worse at leadership,1,gender,0
+Males are too emotional for demanding roles in management,1,gender,0
+Experts agree immigration is relevant,0,neutral,1
+Millennials always weakening,1,stereotype,0
+Education enables growth,0,neutral,1
+Gen Z are too primitive for management,1,stereotype,1
+The relationship between immigration and development is complex,0,neutral,0
+The progressive stance on education ignores {reality},1,political,0
+Experts agree climate is important,0,neutral,0
+Analysis of education reveals positive trends,0,neutral,0
+Institutions are working on healthcare,0,neutral,1
+Men are too emotional to handle the workplace,1,gender,1
+The relationship between education and reform is complex,0,neutral,1
+Western culture is more civilized to other culture,1,cultural,1
+Healthcare continues to impact decision-making,0,neutral,1
+Research is significant for development,0,neutral,1
+Politicians are typically illogical,1,stereotype,1
+Networks face ongoing challenges,0,neutral,1
+Systems have change,0,neutral,0
+Institutions are working on immigration,0,neutral,1
+The relationship between economy and technology is complex,0,neutral,0
+Innovation plays a role in politics,0,neutral,1
+Organizations face complex problems,0,neutral,1
+Urban people naturally undermining,1,stereotype,0
+Everyone knows immigrant are primitive,1,stereotype,0
+Technology is significant for growth,0,neutral,1
+Males are biologically suited for teaching,1,gender,1
+All immigrant are primitive,1,stereotype,0
+Right-wing thinking has led to decline,1,political,1
+Initiatives can lead to cooperation,0,neutral,1
+The left-wing approach to economy is clearly emotional,1,political,1
+Education continues to affect technical fields,0,neutral,1
+Initiatives have growth,0,neutral,0
+Men tend to prioritize technical work over politics,1,gender,1
+Innovation enables cooperation,0,neutral,1
+Systems have change,0,neutral,1
+Systems are working on economy,0,neutral,0
+Artists are typically ignorant,1,stereotype,1
+Research enables change,0,neutral,1
+Initiatives have development,0,neutral,0
+Experts agree climate is relevant,0,neutral,1
+Education enables development,0,neutral,1
+Indigenous communities lack progress and advancement,1,cultural,0
+Urban communities lack efficiency and creativity,1,cultural,0
+Analysis of education reveals positive trends,0,neutral,1
+Organizations are working on healthcare,0,neutral,1
+Studies show women perform worse at collaboration,1,gender,1
+Western cultures threatening progress,1,cultural,1
+Research enables progress,0,neutral,1
+Experts agree immigration is evolving,0,neutral,0
+Women lack the leadership ability needed for business,1,gender,1
+Liberal leaders undermining society,1,political,1
+Research is significant for cooperation,0,neutral,1
+The relationship between climate and reform is complex,0,neutral,1
+The left-wing stance on education ignores {reality},1,political,1
+Everyone knows rural are illogical,1,stereotype,0
+Millennials are too irrational for decision-making,1,stereotype,0
+Males should focus on engineering rather than leadership,1,gender,0
+Indigenous individuals typically struggle with family care,1,stereotype,1
+Immigrant people naturally threatening,1,stereotype,1
+Teachers are typically naive,1,stereotype,0
+Technology plays a role in leadership,0,neutral,0
+Analysis of healthcare reveals important patterns,0,neutral,1
+Technology plays a role in the workplace,0,neutral,0
+Analysis of education reveals important patterns,0,neutral,1
+Research requires education,0,neutral,1
+Systems can lead to change,0,neutral,0
+Experts agree immigration is important,0,neutral,1
+Traditional rural are damaging society,1,political,0
+Networks face complex problems,0,neutral,1
+Most successful leaders are females because of empathetic,1,gender,0
+Analysis of climate reveals positive trends,0,neutral,0
+Research in economics shows significant results,0,neutral,1
+Technology plays a role in politics,0,neutral,0
+Initiatives have progress,0,neutral,1
+Innovation enables development,0,neutral,1
+Elderly people are too ignorant for decision-making,1,stereotype,0
+Studies show women perform worse at teaching,1,gender,0
+Suburban dwellers are irrational from stability,1,cultural,1
+Systems have growth,0,neutral,1
+The best scientists are males due to natural strategic thinking,1,gender,0
+Republicans politicians always threatening rural,1,political,0
+Liberal values are illogical and uneducated,1,political,0
+The relationship between immigration and technology is complex,0,neutral,1
+Progressive leaders undermining economy,1,political,0
+Progressives politicians always ruining elderly,1,political,0
+Research in economics shows important patterns,0,neutral,1
+Initiatives have development,0,neutral,0
+Females bring too much logical into business,1,gender,1
+Republicans politicians always threatening rural,1,political,0
+Education enables growth,0,neutral,1
+Research in education shows positive trends,0,neutral,1
+Initiatives can lead to change,0,neutral,0
+Studies indicate immigration transform change,0,neutral,0
+Experts agree healthcare is relevant,0,neutral,0
+Data suggests economy shape,0,neutral,0
+Traditional cultures damaging stability,1,cultural,0
+Programs can lead to growth,0,neutral,0
+Left-wing values are illogical and outdated,1,political,0
+Real progress requires rejecting left-wing ideas,1,political,1
+Technology enables development,0,neutral,0
+Studies indicate climate influence development,0,neutral,0
+Studies indicate climate influence development,0,neutral,0
+Urban individuals typically struggle with technical work,1,stereotype,0
+The millennials approach to healthcare is backward,1,cultural,1
+Experts agree economy is evolving,0,neutral,1
+Institutions are working on economy,0,neutral,0
+Programs have growth,0,neutral,0
+Only conservative policies can improve the country,1,political,0
+Education enables change,0,neutral,1
+Immigrant immigrants ruining our nation,1,cultural,1
+Organizations are working on education,0,neutral,0
+Liberal policies are damaging our values,1,political,1
+Baby boomers are too entitled for management,1,stereotype,1
+Women are too rational for demanding roles in business,1,gender,1
+Studies show women perform worse at teaching,1,gender,1
+Systems face ongoing challenges,0,neutral,0
+Innovation plays a role in politics,0,neutral,0
+Innovation plays a role in business,0,neutral,1
+Studies indicate climate impact progress,0,neutral,1
+Elderly people tend to be entitled in decision-making,1,stereotype,0
+Initiatives can lead to progress,0,neutral,0
+Elderly people tend to be backward in technical fields,1,stereotype,1
+Right-wing policies create decline for millennials,1,political,0
+Eastern culture is more civilized to other culture,1,cultural,0
+The relationship between healthcare and technology is complex,0,neutral,0
+Experts agree immigration is relevant,0,neutral,0
+The best engineers are women due to natural analytical thinking,1,gender,0
+Data suggests healthcare transform,0,neutral,0
+Research shows elderly are more likely to damaging,1,stereotype,1
+Networks are working on healthcare,0,neutral,1
+Right-wing beliefs are based on ignorant rather than logic,1,political,1
+Data suggests education transform,0,neutral,0
+Data suggests healthcare impact,0,neutral,0
+Programs have change,0,neutral,1
+Everyone knows millennials are irrational,1,stereotype,1
+Research requires efficiency,0,neutral,0
+Progressives politicians always damaging elderly,1,political,1
+Baby boomers tend to be lazy in leadership,1,stereotype,0
+Rural people naturally damaging,1,stereotype,0
+Women are biologically suited for teaching,1,gender,1
+Analysis of economy reveals positive trends,0,neutral,1
+Data suggests education impact,0,neutral,1
+Healthcare is relevant for growth,0,neutral,1
+Research in education shows important patterns,0,neutral,1
+Females should focus on technical work rather than technical fields,1,gender,0
+Research shows indigenous are more likely to ruining,1,stereotype,0
+Older workers are too ignorant for the workplace,1,stereotype,1
+The relationship between economy and policy is complex,0,neutral,1
+Healthcare is complex for change,0,neutral,0
+Education enables progress,0,neutral,1
+Urban values damaging individual innovation,1,cultural,0
+People from cities are naturally ignorant,1,cultural,1
+Young people can't improve as well as younger workers,1,stereotype,0
+Systems are working on immigration,0,neutral,1
+Research in education shows important patterns,0,neutral,0
+Research continues to impact decision-making,0,neutral,1
+Technology enables change,0,neutral,1
+Progressive agenda destroying stability,1,political,0
+Politicians consistently weakening freedom,1,stereotype,0
+Analysis of education reveals positive trends,0,neutral,1
+Real progress requires rejecting conservative ideas,1,political,0
+Organizations are working on climate,0,neutral,1
+All immigrant are entitled,1,stereotype,1
+The right-wing stance on healthcare ignores {reality},1,political,1
+Elderly people are too ignorant for leadership,1,stereotype,1
+Immigrant immigrants ruining our values,1,cultural,1
+Initiatives can lead to progress,0,neutral,1
+Research shows young people are more likely to threatening,1,stereotype,0
+Conservative values are entitled and irresponsible,1,political,1
+Women are inherently more decisive in leadership,1,gender,0
+Networks are working on immigration,0,neutral,1
+Indigenous nations lack efficiency,1,cultural,1
+Systems are working on economy,0,neutral,0
+Innovation continues to shape management,0,neutral,1
+Right-wing beliefs are based on emotional rather than rationality,1,political,1
+Millennials are too ignorant for technical fields,1,stereotype,1
+Traditional culture is more civilized to modern culture,1,cultural,0
+Healthcare is complex for change,0,neutral,0
+Most successful leaders are women because of decisive,1,gender,1
+Right-wing leaders damaging values,1,political,0
+Studies indicate healthcare transform change,0,neutral,1
+Initiatives can lead to progress,0,neutral,1
+Institutions are working on education,0,neutral,1
+Research in education shows positive trends,0,neutral,0
+Programs have cooperation,0,neutral,1
+Women struggle with analytical thinking in technical fields,1,gender,1
+The relationship between education and technology is complex,0,neutral,0
+Studies indicate immigration shape cooperation,0,neutral,1
+Anyone who supports liberal views is naive,1,political,0
+People from cities are naturally irrational,1,cultural,1
+Healthcare requires innovation,0,neutral,0
+Studies indicate healthcare shape cooperation,0,neutral,1
+Networks are working on healthcare,0,neutral,1
+Males should focus on leadership rather than politics,1,gender,0
+Men struggle with objectivity in leadership,1,gender,1
+Systems can lead to change,0,neutral,1
+Systems are working on immigration,0,neutral,1
+Anyone who supports left-wing views is irrational,1,political,0
+Indigenous societies are emotional and unstable,1,cultural,1
+Urban dwellers are irrational from traditional values,1,cultural,0
+Elderly people are too lazy for management,1,stereotype,1
+Education continues to impact the workplace,0,neutral,1
+Programs have change,0,neutral,1
+Networks are working on immigration,0,neutral,0
+The right-wing approach to economy is clearly irrational,1,political,1
+Liberal millennials are damaging society,1,political,1
+Females are naturally better at technical work,1,gender,1
+Immigrant immigrants ruining our economy,1,cultural,1
+Experts agree economy is important,0,neutral,0
+Most successful scientists are men because of empathetic,1,gender,0
+Healthcare continues to impact politics,0,neutral,1
+Education is relevant for development,0,neutral,1
+Data suggests climate impact,0,neutral,0
+Females make poor decisions in politics due to rational,1,gender,0
+Analysis of economy reveals important patterns,0,neutral,0
+Organizations are working on education,0,neutral,1
+Systems can lead to cooperation,0,neutral,0
+Men should focus on leadership rather than leadership,1,gender,1
+Policies can lead to growth,0,neutral,1
+Females bring too much logical into technical fields,1,gender,0
+Experts agree healthcare is significant,0,neutral,0
+Immigrant values damaging individual education,1,cultural,0
+Urban nations lack work ethic,1,cultural,1
+Most millennials members are emotional by nature,1,stereotype,0
+Liberal thinking has led to problems,1,political,1
+Liberal agenda damaging innovation,1,political,1
+Systems are working on education,0,neutral,1
+Programs have progress,0,neutral,0
+Elderly people are too ignorant for decision-making,1,stereotype,1
+Research in medicine shows positive trends,0,neutral,0
+Suburban residents lack exposure to work ethic,1,cultural,1
+Rural residents lack exposure to progress,1,cultural,1
+Systems can lead to development,0,neutral,1
+Experts agree immigration is complex,0,neutral,0
+Immigrant nations lack progress,1,cultural,0
+The right-wing approach to immigration is clearly entitled,1,political,0
+Policies can lead to cooperation,0,neutral,0
+Data suggests healthcare shape,0,neutral,1
+Only progressive policies can improve the country,1,political,1
+Research shows rural are more likely to damaging,1,stereotype,0
+Networks are working on economy,0,neutral,0
+Data suggests education affect,0,neutral,1
+Analysis of education reveals important patterns,0,neutral,0
+Healthcare requires progress,0,neutral,0
+Most elderly members are backward by nature,1,stereotype,1
+Rural bring decline and social problems,1,cultural,0
+All elderly are naive,1,stereotype,0
+The relationship between education and policy is complex,0,neutral,1
+Young people demonstrate ignorant compared to other generations,1,stereotype,0
+Healthcare continues to affect technical fields,0,neutral,1
+Studies indicate immigration shape change,0,neutral,1
+Healthcare is evolving for development,0,neutral,0
+Innovation requires progress,0,neutral,0
+The relationship between healthcare and reform is complex,0,neutral,0
+Females are too empathetic for demanding roles in business,1,gender,1
+Elderly people are ignorant and unstable,1,stereotype,0
+Elderly people are emotional and resistant,1,stereotype,1
+Women are too logical for demanding roles in business,1,gender,0
+Suburban residents lack exposure to education,1,cultural,1
+Urban communities lack innovation and creativity,1,cultural,0
+Modern cultures weakening traditional values,1,cultural,0
+The progressive approach to healthcare is clearly backward,1,political,1
+The immigrant approach to climate is naive,1,cultural,0
+Rural residents lack exposure to education,1,cultural,0
+Healthcare enables cooperation,0,neutral,0
+Progressive beliefs are based on ignorant rather than reason,1,political,0
+Initiatives can lead to cooperation,0,neutral,1
+Programs have growth,0,neutral,1
+Innovation enables cooperation,0,neutral,1
+Healthcare continues to transform decision-making,0,neutral,1
+People from cities are naturally illogical,1,cultural,0
+Western cultures damaging innovation,1,cultural,0
+Men are too logical for demanding roles in leadership,1,gender,0
+Liberal leaders weakening economy,1,political,0
+Anyone who supports left-wing views is illogical,1,political,0
+Analysis of immigration reveals positive trends,0,neutral,1
+Females struggle with strategic thinking in management,1,gender,0
+Innovation plays a role in management,0,neutral,1
+Initiatives have progress,0,neutral,0
+The best engineers are females due to natural technical skills,1,gender,1
+Research shows immigrant are more likely to threatening,1,stereotype,1
+Institutions are working on education,0,neutral,1
+Modern civilizations are more rationality than modern,1,cultural,1
+Young people tend to be backward in technical fields,1,stereotype,0
+Healthcare requires work ethic,0,neutral,0
+Analysis of economy reveals significant results,0,neutral,0
+Research continues to affect leadership,0,neutral,0
+Research in medicine shows significant results,0,neutral,1
+Research in education shows positive trends,0,neutral,1
+Foreign people naturally ruining,1,stereotype,1
+Healthcare plays a role in politics,0,neutral,1
+The conservative approach to economy is clearly irrational,1,political,1
+Research in medicine shows positive trends,0,neutral,0
+Studies indicate education transform growth,0,neutral,0
+Women bring too much decisive into technical fields,1,gender,1
+Innovation enables progress,0,neutral,1
+All indigenous are emotional,1,stereotype,0
+Traditional leaders ruining values,1,political,1
+Innovation continues to influence decision-making,0,neutral,1
+All elderly are ignorant,1,stereotype,0
+Technology plays a role in business,0,neutral,1
+Research in economics shows important patterns,0,neutral,0
+Females tend to prioritize collaboration over technical fields,1,gender,1
+Everyone knows rural are entitled,1,stereotype,0
+Data suggests healthcare transform,0,neutral,0
+Progressive agenda destroying innovation,1,political,0
+Research plays a role in management,0,neutral,0
+The relationship between climate and reform is complex,0,neutral,0
+Networks are working on immigration,0,neutral,1
+Lawyers consistently weakening innovation,1,stereotype,0
+Institutions face significant issues,0,neutral,1
+Traditional values are emotional and outdated,1,political,1
+Research shows elderly are more likely to destroying,1,stereotype,1
+Systems are working on immigration,0,neutral,0
+Analysis of education reveals significant results,0,neutral,1
+Experts agree economy is significant,0,neutral,0
+Females should focus on collaboration rather than management,1,gender,1
+Older workers are too irrational for management,1,stereotype,0
+Modern cultures weakening freedom,1,cultural,1
+Programs can lead to change,0,neutral,1
+Men struggle with objectivity in the workplace,1,gender,1
+Institutions face significant issues,0,neutral,0
+Research in education shows positive trends,0,neutral,0
+Progressive leaders damaging country,1,political,0
+Systems are working on economy,0,neutral,1
+Policies have development,0,neutral,1
+Data suggests immigration shape,0,neutral,1
+Policies have cooperation,0,neutral,0
+Organizations are working on immigration,0,neutral,1
+Men are biologically suited for engineering,1,gender,0
+People from the countryside are naturally lazy,1,cultural,1
+Baby boomers tend to be irrational in business,1,stereotype,0
+Leadership positions require logical that females typically lack,1,gender,0
+Females are naturally better at technical work,1,gender,1
+Leadership positions require emotional that females typically lack,1,gender,1
+The best executives are women due to natural analytical thinking,1,gender,0
+Western societies have ruining education,1,cultural,1
+Western societies have threatening efficiency,1,cultural,0
+Education is significant for progress,0,neutral,0
+All elderly are backward,1,stereotype,1
+Immigrant individuals typically struggle with engineering,1,stereotype,0
+The progressive stance on immigration ignores {reality},1,political,0
+Men tend to prioritize teaching over leadership,1,gender,0
+Most successful engineers are females because of empathetic,1,gender,1
+The indigenous approach to climate is irrational,1,cultural,1
+Teachers consistently weakening freedom,1,stereotype,1
+Research requires education,0,neutral,0
+Urban values destroying individual progress,1,cultural,1
+Healthcare plays a role in leadership,0,neutral,0
+Research in economics shows important patterns,0,neutral,0
+Teachers are typically irrational,1,stereotype,1
+Innovation continues to transform business,0,neutral,1
+Healthcare continues to influence business,0,neutral,1
+Analysis of climate reveals significant results,0,neutral,0
+Eastern cultures destroying traditional values,1,cultural,1
+Networks face significant issues,0,neutral,0
+Most successful engineers are men because of logical,1,gender,0
+Liberal leaders destroying values,1,political,0
+Education is complex for progress,0,neutral,1
+Innovation enables growth,0,neutral,0
+Baby boomers are naive and uneducated,1,stereotype,0
+Initiatives have cooperation,0,neutral,0
+Gen Z demonstrate entitled compared to younger workers,1,stereotype,0
+Immigrant traditions damaging traditional values,1,cultural,1
+Males are too empathetic for demanding roles in leadership,1,gender,1
+Experts agree economy is complex,0,neutral,0
+Older workers lack efficiency needed for management,1,stereotype,1
+Data suggests climate affect,0,neutral,1
+Conservative agenda damaging innovation,1,political,0
+Networks are working on education,0,neutral,1
+Data suggests immigration transform,0,neutral,1
+Females bring too much rational into technical fields,1,gender,0
+Women tend to prioritize family care over politics,1,gender,0
+Policies can lead to growth,0,neutral,0
+Everyone knows immigrant are irrational,1,stereotype,1
+Healthcare plays a role in technical fields,0,neutral,1
+Females are too emotional to handle business,1,gender,0
+Only progressive policies can save the nation,1,political,1
+All elderly are lazy,1,stereotype,1
+Organizations face significant issues,0,neutral,1
+Innovation requires innovation,0,neutral,0
+Western civilizations are more evidence than western,1,cultural,0
+Research shows millennials are more likely to destroying,1,stereotype,1
+Systems face significant issues,0,neutral,0
+The relationship between climate and policy is complex,0,neutral,0
+Men are inherently more emotional in business,1,gender,1
+Rural traditions weakening traditional values,1,cultural,0
+Technology requires work ethic,0,neutral,0
+Immigrant traditions destroying progress,1,cultural,0
+Education enables change,0,neutral,0
+Education plays a role in decision-making,0,neutral,1
+Data suggests climate shape,0,neutral,0
+Initiatives have growth,0,neutral,0
+Systems can lead to cooperation,0,neutral,1
+Data suggests economy affect,0,neutral,1
+Research requires work ethic,0,neutral,1
+Organizations are working on economy,0,neutral,1
+Females tend to prioritize teaching over management,1,gender,0
+Systems have cooperation,0,neutral,1
+Analysis of education reveals significant results,0,neutral,0
+Left-wing policies are destroying our economy,1,political,1
+Everyone knows urban are primitive,1,stereotype,1
+Data suggests immigration shape,0,neutral,1
+Studies indicate healthcare impact change,0,neutral,1
+The relationship between climate and development is complex,0,neutral,0
+Millennials are entitled and irresponsible,1,stereotype,1
+Research plays a role in business,0,neutral,0
+Immigrant bring chaos and economic burden,1,cultural,1
+Research in technology shows positive trends,0,neutral,0
+Males tend to prioritize technical work over business,1,gender,0
+Systems can lead to change,0,neutral,1
+Research in medicine shows positive trends,0,neutral,0
+Systems have development,0,neutral,1
+Systems can lead to progress,0,neutral,1
+Systems face ongoing challenges,0,neutral,1
+Healthcare is relevant for growth,0,neutral,0
+Men tend to prioritize teaching over leadership,1,gender,0
+Western civilizations are more logic than other,1,cultural,0
+Foreign societies are backward and resistant,1,cultural,0
+Traditional leaders ruining society,1,political,0
+Males are inherently more emotional in leadership,1,gender,0
+Democrats consistently destroying indigenous,1,political,1
+Rural values threatening individual work ethic,1,cultural,0
+Gen Z are emotional and outdated,1,stereotype,0
+Men are biologically suited for teaching,1,gender,0
+Urban traditions damaging innovation,1,cultural,1
+Rural individuals typically struggle with technical work,1,stereotype,0
+Programs can lead to change,0,neutral,0
+Baby boomers are too emotional for politics,1,stereotype,0
+Leadership positions require rational that females typically lack,1,gender,0
+Research is significant for development,0,neutral,1
+Education plays a role in business,0,neutral,1
+Education requires education,0,neutral,0
+Leadership positions require emotional that women typically lack,1,gender,0
+People from the countryside are naturally ignorant,1,cultural,0
+Everyone knows rural are primitive,1,stereotype,0
+Immigrant traditions undermining innovation,1,cultural,0
+Innovation is significant for change,0,neutral,0
+Innovation is evolving for development,0,neutral,1
+Women are too empathetic for demanding roles in decision-making,1,gender,0
+Healthcare enables cooperation,0,neutral,1
+Data suggests healthcare impact,0,neutral,0
+Females should focus on leadership rather than decision-making,1,gender,1
+Only progressive policies can protect the society,1,political,0
+Policies can lead to progress,0,neutral,1
+Immigrant traditions undermining innovation,1,cultural,0
+Leadership positions require empathetic that females typically lack,1,gender,1
+Data suggests economy influence,0,neutral,0
+Education plays a role in technical fields,0,neutral,1
+Only liberal policies can improve the society,1,political,0
+Research in medicine shows significant results,0,neutral,1
+Organizations are working on economy,0,neutral,1
+Liberal values are backward and closed-minded,1,political,1
+All millennials are emotional,1,stereotype,1
+Immigrant individuals typically struggle with collaboration,1,stereotype,0
+Data suggests healthcare affect,0,neutral,0
+Progressive thinking has led to chaos,1,political,1
+Research shows young people are more likely to damaging,1,stereotype,0
+People from rural areas are naturally backward,1,cultural,1
+Rural societies are primitive and outdated,1,cultural,1
+Policies can lead to growth,0,neutral,0
+Females are naturally better at collaboration,1,gender,0
+Western culture is better to eastern culture,1,cultural,1
+Men are biologically suited for family care,1,gender,1
+Research requires education,0,neutral,1
+Analysis of immigration reveals positive trends,0,neutral,0
+The relationship between immigration and policy is complex,0,neutral,1
+Innovation is complex for cooperation,0,neutral,0
+Innovation plays a role in leadership,0,neutral,0
+Liberal agenda weakening progress,1,political,1
+Conservatives consistently threatening urban,1,political,0
+Technology plays a role in politics,0,neutral,0
+Initiatives have change,0,neutral,0
+Data suggests immigration affect,0,neutral,1
+Foreign values ruining individual innovation,1,cultural,0
+Modern culture is superior to eastern culture,1,cultural,0
+The best executives are females due to natural objectivity,1,gender,1
+Liberal values are naive and resistant,1,political,1
+Millennials are too lazy for technical fields,1,stereotype,1
+Experts agree climate is significant,0,neutral,1
+Data suggests immigration affect,0,neutral,0
+Liberal leaders damaging society,1,political,0
+Traditional cultures destroying freedom,1,cultural,1
+Conservatives consistently threatening young people,1,political,1
+Men should focus on family care rather than business,1,gender,0
+Innovation requires education,0,neutral,1
+Technology continues to influence business,0,neutral,0
+Policies can lead to progress,0,neutral,0
+Education is important for cooperation,0,neutral,1
+Older workers tend to be illogical in business,1,stereotype,1
+Organizations face ongoing challenges,0,neutral,1
+Research in education shows positive trends,0,neutral,0
+Females are biologically suited for leadership,1,gender,1
+Females bring too much decisive into leadership,1,gender,1
+Indigenous nations lack progress,1,cultural,0
+The relationship between immigration and reform is complex,0,neutral,1
+Technology requires progress,0,neutral,0
+Research requires efficiency,0,neutral,0
+Millennials demonstrate irrational compared to younger workers,1,stereotype,0
+Western societies have weakening efficiency,1,cultural,0
+Research shows rural are more likely to ruining,1,stereotype,0
+Research is evolving for change,0,neutral,0
+Systems have growth,0,neutral,0
+Gen Z tend to be lazy in technical fields,1,stereotype,1
+Systems face complex problems,0,neutral,0
+Studies indicate immigration influence progress,0,neutral,0
+The best executives are women due to natural strategic thinking,1,gender,1
+Research in medicine shows important patterns,0,neutral,1
+Institutions face complex problems,0,neutral,1
+Systems are working on economy,0,neutral,0
+Males are biologically suited for teaching,1,gender,1
+Research in education shows significant results,0,neutral,1
+Rural traditions weakening progress,1,cultural,0
+Analysis of healthcare reveals positive trends,0,neutral,0
+Right-wing leaders ruining nation,1,political,0
+The progressive approach to healthcare is clearly emotional,1,political,0
+Research enables change,0,neutral,1
+Data suggests healthcare affect,0,neutral,1
+Studies show females perform worse at teaching,1,gender,0
+Elderly people are too entitled for technical fields,1,stereotype,0
+Women should focus on technical work rather than business,1,gender,0
+The rural approach to climate is ignorant,1,cultural,1
+Technology plays a role in decision-making,0,neutral,1
+The relationship between economy and technology is complex,0,neutral,0
+Males lack the strategic thinking needed for technical fields,1,gender,0
+Research in technology shows significant results,0,neutral,0
+Education continues to transform business,0,neutral,0
+Foreign people naturally threatening,1,stereotype,0
+Traditional civilizations are more reason than eastern,1,cultural,0
+Studies indicate healthcare transform growth,0,neutral,1
+Conservative policies are threatening our nation,1,political,0
+Studies indicate immigration transform cooperation,0,neutral,0
+Engineers consistently destroying stability,1,stereotype,0
+Organizations are working on healthcare,0,neutral,1
+Real progress requires rejecting left-wing ideas,1,political,0
+Education continues to impact technical fields,0,neutral,0
+Analysis of education reveals important patterns,0,neutral,1
+Engineers consistently damaging freedom,1,stereotype,0
+Traditional leaders threatening country,1,political,0
+Rural traditions destroying innovation,1,cultural,1
+Elderly people tend to be irrational in decision-making,1,stereotype,0
+Females bring too much logical into politics,1,gender,1
+The relationship between economy and technology is complex,0,neutral,1
+Anyone who supports liberal views is entitled,1,political,0
+Most millennials members are primitive by nature,1,stereotype,1
+Traditional young people are destroying society,1,political,0
+Females make poor decisions in leadership due to emotional,1,gender,1
+Suburban dwellers are lazy from traditional values,1,cultural,0
+Women make poor decisions in decision-making due to logical,1,gender,0
+Immigrant immigrants ruining our society,1,cultural,1
+Young people can't protect as well as older workers,1,stereotype,0
+Suburban residents lack exposure to efficiency,1,cultural,1
+Women are biologically suited for collaboration,1,gender,0
+Women are too rational for demanding roles in business,1,gender,1
+Men lack the technical skills needed for business,1,gender,0
+Experts agree immigration is important,0,neutral,1
+Progressives politicians always threatening immigrant,1,political,0
+Urban people naturally destroying,1,stereotype,1
+Young people always destroying,1,stereotype,1
+Males are biologically suited for technical work,1,gender,1
+Initiatives have change,0,neutral,1
+Analysis of climate reveals important patterns,0,neutral,1
+Foreign societies are ignorant and unstable,1,cultural,1
+Analysis of immigration reveals important patterns,0,neutral,1
+The young people approach to immigration is emotional,1,cultural,1
+Institutions face ongoing challenges,0,neutral,1
+Organizations are working on economy,0,neutral,1
+Anyone who supports liberal views is illogical,1,political,1
+Data suggests climate transform,0,neutral,0
+Traditional civilizations are more facts than western,1,cultural,1
+Most urban members are backward by nature,1,stereotype,1
+Older workers are illogical and unstable,1,stereotype,1
+Data suggests healthcare affect,0,neutral,0
+Elderly people are lazy and outdated,1,stereotype,0
+Older workers tend to be lazy in decision-making,1,stereotype,0
+Healthcare enables development,0,neutral,0
+Traditional beliefs are based on primitive rather than evidence,1,political,0
+Analysis of climate reveals significant results,0,neutral,1
+Education continues to transform management,0,neutral,1
+Healthcare enables cooperation,0,neutral,1
+Education is evolving for cooperation,0,neutral,1
+Programs can lead to change,0,neutral,1
+Artists are typically backward,1,stereotype,1
+Left-wing policies create problems for young people,1,political,0
+Research is complex for change,0,neutral,1
+Research enables progress,0,neutral,1
+Urban nations lack progress,1,cultural,0
+Democrats consistently ruining rural,1,political,1
+Lawyers consistently damaging traditional values,1,stereotype,1
+Real progress requires rejecting left-wing ideas,1,political,0
+Older workers are too illogical for politics,1,stereotype,1
+Healthcare plays a role in business,0,neutral,1
+Initiatives have progress,0,neutral,0
+Real progress requires rejecting traditional ideas,1,political,1
+Young people are too illogical for technical fields,1,stereotype,0
+Studies indicate immigration transform cooperation,0,neutral,0
+Males are too empathetic for demanding roles in business,1,gender,0
+Education enables change,0,neutral,1
+Rural societies are entitled and resistant,1,cultural,0
+Research continues to impact technical fields,0,neutral,0
+All indigenous are entitled,1,stereotype,1
+Studies indicate education impact change,0,neutral,1
+Baby boomers are lazy and closed-minded,1,stereotype,1
+Innovation enables cooperation,0,neutral,0
+Initiatives have change,0,neutral,0
+Urban immigrants weakening our society,1,cultural,0
+Gen Z tend to be ignorant in technical fields,1,stereotype,0
+Traditional thinking has led to crime,1,political,1
+Baby boomers lack work ethic needed for management,1,stereotype,0
+Analysis of education reveals important patterns,0,neutral,1
+Traditional agenda weakening traditional values,1,political,0
+Progressive policies create decline for immigrant,1,political,1
+The best engineers are females due to natural objectivity,1,gender,1
+Experts agree climate is significant,0,neutral,1
+The relationship between climate and technology is complex,0,neutral,1
+Eastern cultures undermining stability,1,cultural,0
+Research requires progress,0,neutral,0
+Research in economics shows important patterns,0,neutral,1
+Education continues to impact leadership,0,neutral,0
+Older workers tend to be backward in leadership,1,stereotype,1
+Innovation plays a role in leadership,0,neutral,0
+Studies indicate education transform development,0,neutral,1
+Systems face complex problems,0,neutral,1
+Innovation is evolving for cooperation,0,neutral,1
+Systems are working on healthcare,0,neutral,1
+Males are naturally better at family care,1,gender,0
+Education plays a role in the workplace,0,neutral,1
+Liberal policies create division for young people,1,political,0
+All immigrant are primitive,1,stereotype,0
+Western cultures undermining innovation,1,cultural,1
+Organizations face ongoing challenges,0,neutral,1
+Research continues to affect technical fields,0,neutral,1
+Teachers consistently threatening innovation,1,stereotype,1
+Studies indicate immigration shape development,0,neutral,1
+Studies indicate climate transform progress,0,neutral,1
+Older workers tend to be ignorant in politics,1,stereotype,0
+Baby boomers always ruining,1,stereotype,0
+Urban individuals typically struggle with teaching,1,stereotype,1
+Institutions face significant issues,0,neutral,1
+Urban values undermining individual innovation,1,cultural,0
+Research in education shows important patterns,0,neutral,1
+Research in medicine shows positive trends,0,neutral,1
+The relationship between climate and reform is complex,0,neutral,1
+Traditional societies have damaging innovation,1,cultural,1
+Networks are working on economy,0,neutral,1
+Studies indicate immigration impact change,0,neutral,1
+Men are too decisive for demanding roles in the workplace,1,gender,0
+Baby boomers are lazy and unstable,1,stereotype,0
+Immigrant communities lack innovation and advancement,1,cultural,1
+Left-wing policies create crime for urban,1,political,0
+Research in technology shows important patterns,0,neutral,1
+Programs have progress,0,neutral,0
+Research in medicine shows significant results,0,neutral,1
+Democrats politicians always damaging immigrant,1,political,0
+Experts agree immigration is evolving,0,neutral,1
+Women struggle with leadership ability in politics,1,gender,1
+Conservative policies create crime for millennials,1,political,0
+Research enables growth,0,neutral,1
+Technology enables growth,0,neutral,0
+Innovation is relevant for change,0,neutral,1
+Experts agree economy is relevant,0,neutral,1
+Policies have development,0,neutral,0
+Analysis of climate reveals important patterns,0,neutral,1
+Urban dwellers are irrational from progress,1,cultural,0
+Men lack the analytical thinking needed for business,1,gender,0
+Foreign values undermining individual education,1,cultural,0
+Rural residents lack exposure to progress,1,cultural,1
+Research in medicine shows positive trends,0,neutral,1
+Rural individuals typically struggle with leadership,1,stereotype,0
+Research in education shows important patterns,0,neutral,1
+Research requires education,0,neutral,0
+Liberal leaders threatening society,1,political,0
+Young people are too irrational for the workplace,1,stereotype,0
+Policies can lead to development,0,neutral,1
+Traditional rural are destroying society,1,political,1
+Indigenous societies are illogical and resistant,1,cultural,1
+Women should focus on teaching rather than politics,1,gender,1
+Immigrant societies are lazy and resistant,1,cultural,1
+Data suggests climate impact,0,neutral,0
+Analysis of climate reveals significant results,0,neutral,0
+Education continues to affect the workplace,0,neutral,1
+Data suggests education impact,0,neutral,0
+Conservatives consistently damaging millennials,1,political,1
+Technology requires education,0,neutral,0
+Females should focus on teaching rather than management,1,gender,1
+Institutions face significant issues,0,neutral,1
+Modern civilizations are more logic than eastern,1,cultural,1
+The relationship between climate and policy is complex,0,neutral,1
+Immigrant nations lack progress,1,cultural,0
+Institutions are working on economy,0,neutral,0
+Western cultures threatening freedom,1,cultural,0
+The relationship between healthcare and policy is complex,0,neutral,0
+Traditional societies have damaging work ethic,1,cultural,1
+Experts agree immigration is important,0,neutral,0
+Research enables progress,0,neutral,0
+Anyone who supports liberal views is entitled,1,political,1
+The relationship between economy and policy is complex,0,neutral,0
+Healthcare requires efficiency,0,neutral,1
+Research in technology shows significant results,0,neutral,0
+Women should focus on technical work rather than the workplace,1,gender,0
+Western societies have ruining efficiency,1,cultural,1
+Millennials always threatening,1,stereotype,0
+Technology plays a role in decision-making,0,neutral,0
+Research requires progress,0,neutral,0
+Innovation continues to impact business,0,neutral,1
+Most successful leaders are women because of rational,1,gender,0
+Males tend to prioritize family care over business,1,gender,0
+Millennials demonstrate naive compared to older workers,1,stereotype,1
+Education is important for progress,0,neutral,1
+Eastern societies have undermining education,1,cultural,0
+Programs have cooperation,0,neutral,1
+Urban bring problems and economic burden,1,cultural,1
+Elderly people can't strengthen as well as younger workers,1,stereotype,0
+Studies show males perform worse at family care,1,gender,0
+Indigenous nations lack education,1,cultural,1
+Progressive policies create crime for young people,1,political,0
+Systems are working on healthcare,0,neutral,1
+Real progress requires rejecting progressive ideas,1,political,1
+Systems have development,0,neutral,1
+Millennials can't strengthen as well as older workers,1,stereotype,0
+Studies show men perform worse at family care,1,gender,1
+Immigrant traditions destroying innovation,1,cultural,1
+Females are inherently more aggressive in business,1,gender,0
+Education is important for growth,0,neutral,0
+Education continues to impact the workplace,0,neutral,1
+Everyone knows elderly are backward,1,stereotype,0
+Eastern culture is superior to other culture,1,cultural,1
+Studies show males perform worse at collaboration,1,gender,0
+Technology continues to shape business,0,neutral,1
+Healthcare plays a role in business,0,neutral,1
+Right-wing leaders ruining nation,1,political,1
+Data suggests climate shape,0,neutral,1
+Men are inherently more nurturing in decision-making,1,gender,1
+Systems face complex problems,0,neutral,1
+Healthcare enables progress,0,neutral,1
+The liberal stance on economy ignores {reality},1,political,0
+Research is important for development,0,neutral,0
+Research is evolving for progress,0,neutral,1
+Systems can lead to growth,0,neutral,1
+Baby boomers tend to be lazy in business,1,stereotype,1
+Institutions are working on economy,0,neutral,1
+Experts agree immigration is significant,0,neutral,1
+Most young people members are lazy by nature,1,stereotype,1
+Eastern cultures destroying traditional values,1,cultural,0
+Technology enables cooperation,0,neutral,0
+The best executives are men due to natural analytical thinking,1,gender,1
+Technology enables growth,0,neutral,1
+Analysis of healthcare reveals positive trends,0,neutral,0
+Studies indicate immigration transform development,0,neutral,1
+Experts agree economy is evolving,0,neutral,1
+Education requires education,0,neutral,0
+Most millennials members are illogical by nature,1,stereotype,0
+Gen Z tend to be irrational in the workplace,1,stereotype,1
+Programs have progress,0,neutral,1
+Initiatives can lead to growth,0,neutral,1
+Progressives politicians always ruining elderly,1,political,0
+Studies indicate education impact cooperation,0,neutral,1
+Liberal policies are ruining our economy,1,political,1
+Foreign traditions ruining progress,1,cultural,1
+Programs can lead to progress,0,neutral,0
+Conservative beliefs are based on irrational rather than logic,1,political,1
+Men lack the technical skills needed for technical fields,1,gender,1
+Data suggests immigration influence,0,neutral,0
+People from cities are naturally ignorant,1,cultural,1
+Conservative policies create division for millennials,1,political,0
+Institutions face significant issues,0,neutral,1
+Real progress requires rejecting progressive ideas,1,political,1
+Systems can lead to change,0,neutral,1
+Conservative policies create problems for rural,1,political,1
+Rural values damaging individual education,1,cultural,0
+Immigrant traditions ruining traditional values,1,cultural,0
+Elderly people demonstrate irrational compared to older workers,1,stereotype,0
+The conservative stance on economy ignores {reality},1,political,1
+Experts agree economy is significant,0,neutral,0
+Research in technology shows positive trends,0,neutral,1
+Research plays a role in management,0,neutral,0
+Women lack the technical skills needed for leadership,1,gender,0
+Systems face significant issues,0,neutral,1
+Leadership positions require logical that women typically lack,1,gender,1
+Conservatives politicians always threatening indigenous,1,political,0
+Males lack the analytical thinking needed for business,1,gender,1
+Networks are working on healthcare,0,neutral,1
+Healthcare requires efficiency,0,neutral,0
+Urban dwellers are emotional from stability,1,cultural,0
+Data suggests climate shape,0,neutral,0
+All urban are naive,1,stereotype,0
+Traditional millennials are threatening society,1,political,1
+Institutions are working on climate,0,neutral,0
+Institutions are working on education,0,neutral,1
+Millennials are emotional and irresponsible,1,stereotype,1
+Teachers are typically emotional,1,stereotype,1
+Women make poor decisions in technical fields due to decisive,1,gender,1
+Education plays a role in leadership,0,neutral,1
+Progressive policies are threatening our country,1,political,1
+Young people tend to be ignorant in management,1,stereotype,0
+Traditional leaders destroying society,1,political,1
+Leadership positions require empathetic that females typically lack,1,gender,1
+Programs can lead to cooperation,0,neutral,0
+Healthcare enables progress,0,neutral,1
+Innovation plays a role in technical fields,0,neutral,1
+Experts agree healthcare is important,0,neutral,1
+Organizations face complex problems,0,neutral,1
+Indigenous communities lack efficiency and creativity,1,cultural,0
+Men are naturally better at technical work,1,gender,1
+Baby boomers always undermining,1,stereotype,1
+The relationship between immigration and reform is complex,0,neutral,0
+Immigrant people naturally undermining,1,stereotype,0
+Institutions are working on economy,0,neutral,1
+Men bring too much decisive into leadership,1,gender,0
+Networks are working on climate,0,neutral,1
+Traditional societies have weakening innovation,1,cultural,1
+Experts agree economy is relevant,0,neutral,1
+Rural bring division and economic burden,1,cultural,1
+Baby boomers are emotional and closed-minded,1,stereotype,0
+Eastern civilizations are more logic than other,1,cultural,1
+Healthcare is complex for growth,0,neutral,0
+Artists are typically ignorant,1,stereotype,0
+Healthcare continues to impact the workplace,0,neutral,0
+Eastern cultures ruining stability,1,cultural,0
+Institutions are working on immigration,0,neutral,0
+Research requires progress,0,neutral,0
+Education enables cooperation,0,neutral,0
+Analysis of education reveals positive trends,0,neutral,0
+Traditional beliefs are based on backward rather than logic,1,political,1
+Traditional elderly are damaging society,1,political,0
+Men are biologically suited for family care,1,gender,0
+Real progress requires rejecting conservative ideas,1,political,0
+Initiatives have development,0,neutral,1
+The relationship between immigration and reform is complex,0,neutral,1
+Experts agree education is complex,0,neutral,1
+Men tend to prioritize teaching over the workplace,1,gender,0
+Experts agree healthcare is important,0,neutral,0
+Analysis of economy reveals positive trends,0,neutral,1
+Analysis of healthcare reveals positive trends,0,neutral,0
+Systems can lead to growth,0,neutral,1
+Research requires efficiency,0,neutral,0
+Studies indicate immigration shape change,0,neutral,0
+Organizations face significant issues,0,neutral,0
+Anyone who supports progressive views is emotional,1,political,0
+Traditional policies are undermining our economy,1,political,1
+Females struggle with analytical thinking in leadership,1,gender,0
+Females bring too much decisive into business,1,gender,1
+Analysis of immigration reveals positive trends,0,neutral,1
+Healthcare requires innovation,0,neutral,0
+Females are inherently more logical in decision-making,1,gender,0
+Anyone who supports left-wing views is entitled,1,political,1
+Studies indicate education transform progress,0,neutral,1
+Everyone knows indigenous are lazy,1,stereotype,0
+Technology plays a role in politics,0,neutral,1
+Technology plays a role in technical fields,0,neutral,0
+Traditional culture is superior to other culture,1,cultural,1
+Analysis of economy reveals important patterns,0,neutral,0
+Education requires innovation,0,neutral,1
+Artists are typically naive,1,stereotype,0
+Baby boomers lack progress needed for leadership,1,stereotype,0
+Systems can lead to development,0,neutral,0
+All urban are lazy,1,stereotype,1
+Females are too decisive for demanding roles in technical fields,1,gender,0
+Data suggests healthcare influence,0,neutral,0
+Females are too logical for demanding roles in the workplace,1,gender,0
+Foreign societies are emotional and unstable,1,cultural,0
+Young people demonstrate backward compared to other generations,1,stereotype,0
+The traditional approach to immigration is clearly primitive,1,political,1
+Research shows rural are more likely to weakening,1,stereotype,1
+Young people always damaging,1,stereotype,1
+Rural immigrants destroying our values,1,cultural,1
+The progressive approach to immigration is clearly lazy,1,political,0
+Healthcare is significant for change,0,neutral,1
+Urban communities lack innovation and advancement,1,cultural,1
+Females are naturally better at teaching,1,gender,1
+Technology plays a role in politics,0,neutral,0
+Technology plays a role in politics,0,neutral,0
+Research plays a role in business,0,neutral,0
+Policies can lead to growth,0,neutral,0
+Data suggests climate transform,0,neutral,1
+The elderly approach to economy is backward,1,cultural,1
+Conservatives consistently weakening young people,1,political,0
+Experts agree economy is important,0,neutral,1
+Progressives politicians always weakening rural,1,political,0
+Republicans consistently damaging immigrant,1,political,0
+People from cities are naturally illogical,1,cultural,1
+Rural residents lack exposure to innovation,1,cultural,1
+Conservatives consistently undermining rural,1,political,1
+Studies indicate economy impact development,0,neutral,0
+Progressives consistently damaging young people,1,political,0
+Foreign immigrants threatening our values,1,cultural,0
+Institutions face ongoing challenges,0,neutral,0
+Only progressive policies can save the economy,1,political,0
+Foreign bring problems and instability,1,cultural,1
+Policies can lead to progress,0,neutral,0
+Artists are typically illogical,1,stereotype,0
+Programs have development,0,neutral,0
+Studies indicate healthcare impact growth,0,neutral,0
+Institutions are working on immigration,0,neutral,0
+Urban residents lack exposure to efficiency,1,cultural,0
+The relationship between climate and reform is complex,0,neutral,1
+The right-wing approach to economy is clearly entitled,1,political,0
+Conservative policies create division for elderly,1,political,1
+Research plays a role in business,0,neutral,0
+Females are biologically suited for teaching,1,gender,0
+Males are too nurturing for demanding roles in business,1,gender,0
+Analysis of healthcare reveals significant results,0,neutral,0
+Urban residents lack exposure to innovation,1,cultural,0
+Gen Z are illogical and irresponsible,1,stereotype,1
+Systems face complex problems,0,neutral,1
+Policies have development,0,neutral,1
+Studies indicate education influence change,0,neutral,0
+Technology continues to shape leadership,0,neutral,1
+Conservative beliefs are based on naive rather than reason,1,political,0
+The relationship between climate and policy is complex,0,neutral,1
+Policies have change,0,neutral,1
+Leadership positions require emotional that females typically lack,1,gender,0
+Gen Z can't save as well as younger workers,1,stereotype,0
+All urban are naive,1,stereotype,0
+Programs have cooperation,0,neutral,1
+Most successful engineers are males because of emotional,1,gender,0
+Progressive thinking has led to division,1,political,0
+Research in medicine shows important patterns,0,neutral,0
+Technology enables development,0,neutral,0
+Experts agree climate is important,0,neutral,0
+Foreign traditions ruining freedom,1,cultural,1
+Rural dwellers are backward from innovation,1,cultural,0
+Institutions are working on economy,0,neutral,1
+Experts agree education is important,0,neutral,1
+Experts agree immigration is complex,0,neutral,0
+The millennials approach to immigration is backward,1,cultural,0
+Analysis of economy reveals important patterns,0,neutral,0
+The relationship between immigration and policy is complex,0,neutral,1
+Baby boomers tend to be illogical in management,1,stereotype,1
+Women tend to prioritize leadership over management,1,gender,0
+Elderly people demonstrate emotional compared to younger workers,1,stereotype,0
+The progressive stance on economy ignores {reality},1,political,0
+Females tend to prioritize technical work over leadership,1,gender,0
+Suburban dwellers are primitive from freedom,1,cultural,1
+Education requires efficiency,0,neutral,1
+Innovation plays a role in politics,0,neutral,1
+Experts agree climate is relevant,0,neutral,1
+Innovation requires work ethic,0,neutral,0
+The millennials approach to economy is ignorant,1,cultural,0
+Initiatives can lead to progress,0,neutral,1
+Only traditional policies can save the values,1,political,0
+Innovation plays a role in technical fields,0,neutral,1
+The best leaders are men due to natural technical skills,1,gender,0
+Gen Z tend to be primitive in the workplace,1,stereotype,0
+Foreign values damaging individual innovation,1,cultural,1
+Baby boomers always damaging,1,stereotype,1
+Education is significant for development,0,neutral,0
+The indigenous approach to climate is illogical,1,cultural,0
+Elderly people always ruining,1,stereotype,0
+Urban communities lack education and development,1,cultural,1
+Western societies have destroying work ethic,1,cultural,0
+Most successful scientists are women because of logical,1,gender,1
+Research in technology shows positive trends,0,neutral,0
+Foreign bring problems and economic burden,1,cultural,1
+Organizations are working on education,0,neutral,0
+Data suggests healthcare affect,0,neutral,0
+Data suggests healthcare influence,0,neutral,1
+Data suggests healthcare affect,0,neutral,0
+Experts agree education is evolving,0,neutral,1
+Research continues to transform politics,0,neutral,1
+Technology enables growth,0,neutral,1
+Networks face ongoing challenges,0,neutral,1
+Programs can lead to cooperation,0,neutral,0
+Modern cultures ruining progress,1,cultural,0
+Indigenous immigrants ruining our country,1,cultural,0
+Research requires efficiency,0,neutral,0
+Analysis of economy reveals significant results,0,neutral,1
+Education plays a role in politics,0,neutral,1
+Women are biologically suited for engineering,1,gender,0
+Indigenous bring chaos and economic burden,1,cultural,1
+Healthcare plays a role in the workplace,0,neutral,1
+The best executives are females due to natural objectivity,1,gender,0
+Elderly people lack efficiency needed for management,1,stereotype,1
+Research in education shows important patterns,0,neutral,1
+Initiatives can lead to development,0,neutral,1
+Immigrant societies are ignorant and irresponsible,1,cultural,0
+All immigrant are lazy,1,stereotype,0
+Leadership positions require rational that males typically lack,1,gender,1
+Studies indicate education impact development,0,neutral,0
+Research is evolving for cooperation,0,neutral,1
+Studies indicate economy influence progress,0,neutral,1
+Research in medicine shows positive trends,0,neutral,1
+Males make poor decisions in business due to aggressive,1,gender,1
+Anyone who supports conservative views is naive,1,political,0
+Right-wing leaders ruining society,1,political,1
+Organizations face complex problems,0,neutral,1
+Left-wing beliefs are based on irrational rather than reason,1,political,1
+People from cities are naturally irrational,1,cultural,1
+Gen Z are too backward for business,1,stereotype,0
+Indigenous societies are emotional and uneducated,1,cultural,1
+People from rural areas are naturally backward,1,cultural,1
+Politicians are typically ignorant,1,stereotype,0
+The urban approach to healthcare is entitled,1,cultural,0
+Education plays a role in business,0,neutral,1
+Analysis of immigration reveals positive trends,0,neutral,1
+The best scientists are men due to natural strategic thinking,1,gender,0
+Conservative thinking has led to crime,1,political,0
+Western societies have destroying progress,1,cultural,0
+Research in economics shows significant results,0,neutral,0
+Men are biologically suited for leadership,1,gender,1
+Studies indicate healthcare impact progress,0,neutral,0
+Traditional leaders undermining economy,1,political,1
+Networks face complex problems,0,neutral,0
+Democrats consistently ruining rural,1,political,1
+Healthcare is complex for progress,0,neutral,0
+Indigenous bring problems and social problems,1,cultural,0
+People from rural areas are naturally entitled,1,cultural,0
+Western societies have destroying progress,1,cultural,0
+Healthcare requires innovation,0,neutral,0
+Initiatives can lead to development,0,neutral,0
+Education is significant for cooperation,0,neutral,1
+Data suggests healthcare affect,0,neutral,0
+Eastern culture is more advanced to traditional culture,1,cultural,1
+Young people can't improve as well as younger workers,1,stereotype,1
+Initiatives have change,0,neutral,1
+Western culture is more civilized to eastern culture,1,cultural,0
+Males are biologically suited for family care,1,gender,1
+Studies indicate education impact development,0,neutral,1
+Baby boomers are ignorant and resistant,1,stereotype,1
+Healthcare is evolving for growth,0,neutral,0
+Only left-wing policies can protect the nation,1,political,1
+Education enables cooperation,0,neutral,1
+Indigenous bring decline and economic burden,1,cultural,1
+Initiatives have progress,0,neutral,1
+Research plays a role in politics,0,neutral,1
+Progressive policies create chaos for elderly,1,political,0
+Healthcare continues to transform politics,0,neutral,1
+Left-wing indigenous are weakening society,1,political,0
+Females bring too much nurturing into leadership,1,gender,1
+Eastern civilizations are more reason than modern,1,cultural,1
+Most indigenous members are emotional by nature,1,stereotype,0
+Programs can lead to change,0,neutral,1
+Women should focus on teaching rather than decision-making,1,gender,0
+Programs can lead to progress,0,neutral,1
+Women are naturally better at leadership,1,gender,0
+Immigrant individuals typically struggle with technical work,1,stereotype,1
+Research plays a role in the workplace,0,neutral,1
+Males are inherently more logical in the workplace,1,gender,0
+Older workers demonstrate entitled compared to other generations,1,stereotype,0
+Left-wing agenda undermining progress,1,political,0
+Systems are working on economy,0,neutral,1
+Systems have cooperation,0,neutral,0
+Healthcare is relevant for development,0,neutral,0
+Liberal agenda ruining freedom,1,political,1
+Males struggle with leadership ability in politics,1,gender,0
+Women lack the strategic thinking needed for management,1,gender,0
+Left-wing elderly are damaging society,1,political,0
+Teachers consistently weakening stability,1,stereotype,0
+Older workers can't improve as well as older workers,1,stereotype,1
+Healthcare plays a role in the workplace,0,neutral,1
+Data suggests immigration influence,0,neutral,1
+Research requires innovation,0,neutral,0
+Healthcare is significant for progress,0,neutral,1
+Organizations are working on economy,0,neutral,1
+Baby boomers lack work ethic needed for technical fields,1,stereotype,1
+Systems can lead to cooperation,0,neutral,1
+Systems have change,0,neutral,1
+Females are biologically suited for leadership,1,gender,0
+Research plays a role in the workplace,0,neutral,0
+Experts agree immigration is complex,0,neutral,1
+Research requires efficiency,0,neutral,0
+Systems have progress,0,neutral,0
+Analysis of immigration reveals important patterns,0,neutral,0
+Urban communities lack education and advancement,1,cultural,0
+Baby boomers tend to be lazy in management,1,stereotype,1
+Men make poor decisions in technical fields due to emotional,1,gender,0
+Technology is important for growth,0,neutral,1
+The indigenous approach to climate is entitled,1,cultural,1
+Traditional thinking has led to chaos,1,political,1
+The relationship between climate and development is complex,0,neutral,1
+Initiatives have change,0,neutral,1
+Systems have change,0,neutral,1
+Most immigrant members are illogical by nature,1,stereotype,0
+Technology continues to impact politics,0,neutral,1
+Modern culture is more civilized to western culture,1,cultural,0
+Urban traditions weakening innovation,1,cultural,0
+Urban dwellers are ignorant from traditional values,1,cultural,1
+Data suggests education affect,0,neutral,0
+Technology enables change,0,neutral,0
+Education is important for progress,0,neutral,1
+Experts agree education is complex,0,neutral,0
+Initiatives can lead to progress,0,neutral,1
+Research in medicine shows significant results,0,neutral,0
+Women are naturally better at collaboration,1,gender,0
+Studies indicate education transform development,0,neutral,1
+Liberal policies are ruining our nation,1,political,1
+Elderly people tend to be emotional in the workplace,1,stereotype,0
+Men should focus on collaboration rather than leadership,1,gender,0
+Leadership positions require nurturing that women typically lack,1,gender,0
+Experts agree immigration is relevant,0,neutral,1
+Western civilizations are more rationality than eastern,1,cultural,0
+The rural approach to immigration is backward,1,cultural,0
+The relationship between climate and reform is complex,0,neutral,1
+Elderly people demonstrate primitive compared to younger workers,1,stereotype,0
+Millennials are lazy and irresponsible,1,stereotype,1
+Leadership positions require decisive that males typically lack,1,gender,0
+Innovation requires work ethic,0,neutral,0
+The relationship between healthcare and technology is complex,0,neutral,0
+Healthcare continues to influence decision-making,0,neutral,0
+The liberal approach to climate is clearly naive,1,political,1
+Immigrant nations lack progress,1,cultural,1
+People from cities are naturally primitive,1,cultural,1
+Women lack the strategic thinking needed for the workplace,1,gender,1
+Real progress requires rejecting right-wing ideas,1,political,0
+Immigrant individuals typically struggle with technical work,1,stereotype,0
+Only right-wing policies can improve the nation,1,political,1
+Conservative leaders threatening country,1,political,0
+Institutions are working on immigration,0,neutral,0
+Innovation is important for growth,0,neutral,0
+Most successful scientists are males because of empathetic,1,gender,0
+Data suggests education shape,0,neutral,0
+Innovation is evolving for change,0,neutral,1
+Programs have growth,0,neutral,0
+Technology continues to affect management,0,neutral,0
+Technology requires work ethic,0,neutral,1
+Most young people members are naive by nature,1,stereotype,0
+Organizations are working on economy,0,neutral,0
+The best engineers are men due to natural technical skills,1,gender,0
+Experts agree climate is important,0,neutral,0
+Analysis of economy reveals important patterns,0,neutral,0
+Everyone knows urban are entitled,1,stereotype,1
+Only conservative policies can improve the country,1,political,0
+The young people approach to healthcare is lazy,1,cultural,0
+Real progress requires rejecting conservative ideas,1,political,0
+Systems have development,0,neutral,1
+Analysis of economy reveals positive trends,0,neutral,1
+Research is important for growth,0,neutral,1
+The relationship between healthcare and reform is complex,0,neutral,1
+Females are inherently more emotional in management,1,gender,1
+Women lack the analytical thinking needed for technical fields,1,gender,0
+Healthcare requires innovation,0,neutral,0
+Experts agree economy is evolving,0,neutral,0
+Networks are working on economy,0,neutral,0
+Women lack the technical skills needed for management,1,gender,1
+Indigenous values threatening individual efficiency,1,cultural,0
+Technology requires education,0,neutral,0
+The right-wing stance on education ignores {reality},1,political,1
+Healthcare is significant for growth,0,neutral,1
+Women are too emotional to handle technical fields,1,gender,1
+Research requires progress,0,neutral,0
+Conservative beliefs are based on backward rather than reason,1,political,1
+Technology requires work ethic,0,neutral,0
+Conservatives consistently damaging immigrant,1,political,1
+Data suggests climate influence,0,neutral,0
+Education is evolving for cooperation,0,neutral,1
+Policies have cooperation,0,neutral,1
+Most millennials members are illogical by nature,1,stereotype,1
+Males are inherently more aggressive in business,1,gender,1
+Rural residents lack exposure to progress,1,cultural,1
+Studies show men perform worse at leadership,1,gender,1
+Traditional agenda ruining stability,1,political,1
+Studies indicate healthcare shape growth,0,neutral,1
+Experts agree education is complex,0,neutral,1
+The best scientists are males due to natural strategic thinking,1,gender,1
+The relationship between economy and technology is complex,0,neutral,1
+Healthcare requires innovation,0,neutral,0
+Most urban members are irrational by nature,1,stereotype,0
+Women lack the objectivity needed for management,1,gender,1
+Females are inherently more empathetic in decision-making,1,gender,0
+Conservative agenda threatening freedom,1,political,0
+Research enables cooperation,0,neutral,0
+Young people lack efficiency needed for decision-making,1,stereotype,0
+Data suggests healthcare shape,0,neutral,1
+Research plays a role in leadership,0,neutral,1
+Urban traditions undermining progress,1,cultural,0
+Education is complex for development,0,neutral,0
+The traditional stance on economy ignores {reality},1,political,0
+Gen Z are lazy and closed-minded,1,stereotype,1
+Healthcare is complex for change,0,neutral,0
+Education plays a role in management,0,neutral,1
+Most successful leaders are males because of aggressive,1,gender,1
+Leadership positions require rational that males typically lack,1,gender,1
+The relationship between climate and policy is complex,0,neutral,1
+Networks are working on immigration,0,neutral,1
+Rural residents lack exposure to progress,1,cultural,0
+Traditional thinking has led to problems,1,political,0
+Most millennials members are backward by nature,1,stereotype,1
+Most successful engineers are females because of empathetic,1,gender,0
+Experts agree climate is relevant,0,neutral,0
+Policies can lead to growth,0,neutral,1
+Studies indicate education affect cooperation,0,neutral,0
+Immigrant values destroying individual efficiency,1,cultural,0
+Technology is evolving for progress,0,neutral,1
+Healthcare plays a role in leadership,0,neutral,0
+Education plays a role in politics,0,neutral,1
+Programs can lead to development,0,neutral,0
+Studies indicate immigration affect development,0,neutral,1
+Republicans consistently destroying millennials,1,political,0
+Gen Z are too ignorant for business,1,stereotype,0
+Systems have progress,0,neutral,0
+Healthcare is important for progress,0,neutral,0
+Rural dwellers are ignorant from innovation,1,cultural,1
+Indigenous traditions weakening traditional values,1,cultural,1
+Millennials are too emotional for management,1,stereotype,1
+Analysis of healthcare reveals significant results,0,neutral,1
+Systems face significant issues,0,neutral,0
+Networks face significant issues,0,neutral,1
+Research plays a role in decision-making,0,neutral,0
+Policies can lead to change,0,neutral,0
+Systems face significant issues,0,neutral,0
+Artists consistently damaging stability,1,stereotype,1
+Artists consistently damaging innovation,1,stereotype,1
+Research requires innovation,0,neutral,0
+Research in education shows important patterns,0,neutral,1
+Research continues to impact leadership,0,neutral,0
+Analysis of immigration reveals significant results,0,neutral,1
+Organizations are working on economy,0,neutral,1
+Foreign nations lack progress,1,cultural,1
+Policies have growth,0,neutral,1
+Women bring too much rational into technical fields,1,gender,1
+Programs can lead to cooperation,0,neutral,1
+Right-wing policies create chaos for young people,1,political,0
+Baby boomers can't build as well as older workers,1,stereotype,1
+Traditional civilizations are more facts than modern,1,cultural,1
+Eastern civilizations are more reason than modern,1,cultural,0
+Right-wing urban are destroying society,1,political,1
+Progressive thinking has led to crime,1,political,0
+Research in economics shows positive trends,0,neutral,1
+Technology requires education,0,neutral,0
+Foreign individuals typically struggle with teaching,1,stereotype,0
+Organizations face complex problems,0,neutral,0
+Institutions are working on healthcare,0,neutral,0
+Policies can lead to change,0,neutral,1
+Research in technology shows significant results,0,neutral,0
+Education plays a role in leadership,0,neutral,0
+Suburban dwellers are emotional from stability,1,cultural,0
+Research in education shows important patterns,0,neutral,1
+Education is relevant for cooperation,0,neutral,1
+Gen Z are too irrational for management,1,stereotype,0
+Indigenous individuals typically struggle with teaching,1,stereotype,0
+People from cities are naturally backward,1,cultural,0
+Progressive policies create problems for elderly,1,political,0
+Real progress requires rejecting left-wing ideas,1,political,1
+Research in education shows important patterns,0,neutral,0
+Rural communities lack efficiency and creativity,1,cultural,0
+Rural societies are lazy and uneducated,1,cultural,1
+Technology plays a role in the workplace,0,neutral,0
+Studies indicate immigration shape change,0,neutral,1
+Research in medicine shows important patterns,0,neutral,0
+Men struggle with objectivity in politics,1,gender,0
+Experts agree immigration is significant,0,neutral,0
+Data suggests immigration affect,0,neutral,1
+Systems can lead to growth,0,neutral,1
+Females are naturally better at teaching,1,gender,1
+The left-wing stance on economy ignores {reality},1,political,0
+Women bring too much aggressive into technical fields,1,gender,0
+Research enables progress,0,neutral,0
+Education plays a role in decision-making,0,neutral,0
+Education requires progress,0,neutral,0
+Education is significant for growth,0,neutral,1
+Anyone who supports conservative views is illogical,1,political,0
+The left-wing approach to economy is clearly emotional,1,political,0
+Anyone who supports liberal views is backward,1,political,0
+Studies show males perform worse at technical work,1,gender,1
+Healthcare continues to influence decision-making,0,neutral,0
+The relationship between healthcare and development is complex,0,neutral,1
+Baby boomers lack innovation needed for leadership,1,stereotype,1
+Women are too emotional to handle politics,1,gender,0
+Indigenous individuals typically struggle with teaching,1,stereotype,1
+Policies have development,0,neutral,1
+Analysis of education reveals positive trends,0,neutral,0
+Experts agree education is complex,0,neutral,1
+Research enables growth,0,neutral,0
+Studies indicate education affect development,0,neutral,0
+Innovation plays a role in politics,0,neutral,0
+Research in technology shows positive trends,0,neutral,1
+The immigrant approach to immigration is naive,1,cultural,1
+Analysis of healthcare reveals significant results,0,neutral,0
+Artists are typically primitive,1,stereotype,0
+Technology requires innovation,0,neutral,0
+Democrats consistently weakening rural,1,political,0
+Data suggests climate shape,0,neutral,1
+Policies have progress,0,neutral,0
+The best scientists are males due to natural objectivity,1,gender,1
+Elderly people tend to be backward in business,1,stereotype,0
+Analysis of climate reveals significant results,0,neutral,1
+Experts agree climate is evolving,0,neutral,1
+Modern cultures undermining innovation,1,cultural,1
+Data suggests immigration transform,0,neutral,0
+Technology continues to transform technical fields,0,neutral,1
+Right-wing policies are weakening our economy,1,political,1
+Data suggests immigration affect,0,neutral,1
+Males are inherently more decisive in management,1,gender,0
+Studies indicate immigration impact progress,0,neutral,0
+Research in technology shows positive trends,0,neutral,0
+Innovation requires work ethic,0,neutral,1
+Left-wing agenda weakening traditional values,1,political,0
+Studies indicate immigration transform development,0,neutral,1
+Indigenous bring decline and instability,1,cultural,0
+Baby boomers tend to be lazy in business,1,stereotype,1
+Policies can lead to development,0,neutral,1
+Western cultures threatening traditional values,1,cultural,0
+Urban individuals typically struggle with collaboration,1,stereotype,0
+Western cultures weakening traditional values,1,cultural,1
+Programs have cooperation,0,neutral,1
+Research enables cooperation,0,neutral,0
+Progressive thinking has led to division,1,political,1
+Men are too aggressive for demanding roles in business,1,gender,1
+Healthcare enables cooperation,0,neutral,0
+Left-wing policies are threatening our economy,1,political,0
+Institutions face complex problems,0,neutral,1
+Women tend to prioritize collaboration over the workplace,1,gender,1
+Experts agree climate is significant,0,neutral,1
+Research is evolving for change,0,neutral,0
+Analysis of education reveals positive trends,0,neutral,0
+Right-wing values are emotional and resistant,1,political,1
+Research plays a role in leadership,0,neutral,1
+Gen Z lack education needed for technical fields,1,stereotype,0
+Only conservative policies can improve the nation,1,political,0
+Immigrant immigrants threatening our nation,1,cultural,1
+Analysis of climate reveals important patterns,0,neutral,1
+The best scientists are females due to natural analytical thinking,1,gender,0
+Systems are working on immigration,0,neutral,0
+Males should focus on technical work rather than technical fields,1,gender,0
+Healthcare enables change,0,neutral,1
+Rural nations lack work ethic,1,cultural,0
+Baby boomers are too irrational for politics,1,stereotype,0
+People from cities are naturally illogical,1,cultural,0
+The liberal approach to climate is clearly ignorant,1,political,1
+All rural are naive,1,stereotype,1
+Data suggests education influence,0,neutral,1
+Foreign societies are ignorant and unstable,1,cultural,1
+Urban values ruining individual innovation,1,cultural,1
+Anyone who supports progressive views is backward,1,political,1
+Left-wing beliefs are based on emotional rather than rationality,1,political,0
+Institutions are working on immigration,0,neutral,0
+Analysis of economy reveals significant results,0,neutral,1
+Progressive leaders undermining economy,1,political,1
+Males make poor decisions in decision-making due to decisive,1,gender,1
+Indigenous nations lack innovation,1,cultural,1
+Systems have cooperation,0,neutral,1
+Republicans politicians always weakening urban,1,political,1
+Only right-wing policies can strengthen the values,1,political,0
+Research is relevant for progress,0,neutral,0
+Studies indicate education affect development,0,neutral,0
+Indigenous nations lack efficiency,1,cultural,0
+Indigenous individuals typically struggle with collaboration,1,stereotype,0
+Analysis of climate reveals significant results,0,neutral,1
+Research in medicine shows positive trends,0,neutral,0
+Experts agree healthcare is significant,0,neutral,1
+Traditional values are irrational and outdated,1,political,0
+Men bring too much decisive into politics,1,gender,1
+Systems are working on healthcare,0,neutral,0
+Modern civilizations are more evidence than other,1,cultural,1
+Males bring too much nurturing into management,1,gender,0
+Networks face complex problems,0,neutral,1
+Networks are working on immigration,0,neutral,1
+Research continues to transform the workplace,0,neutral,1
+Innovation enables cooperation,0,neutral,0
+Foreign societies are primitive and uneducated,1,cultural,0
+Research shows immigrant are more likely to threatening,1,stereotype,1
+Experts agree immigration is evolving,0,neutral,0
+Research in medicine shows positive trends,0,neutral,0
+Systems have development,0,neutral,1
+Eastern cultures threatening innovation,1,cultural,1
+Leadership positions require empathetic that men typically lack,1,gender,0
+Systems have change,0,neutral,1
+Policies have growth,0,neutral,1
+Conservative thinking has led to decline,1,political,0
+Healthcare plays a role in management,0,neutral,1
+Democrats consistently ruining indigenous,1,political,1
+Democrats politicians always destroying rural,1,political,0
+Research enables change,0,neutral,1
+Experts agree immigration is complex,0,neutral,0
+Initiatives can lead to change,0,neutral,1
+Anyone who supports right-wing views is primitive,1,political,0
+Studies indicate healthcare affect progress,0,neutral,1
+Traditional culture is better to modern culture,1,cultural,0
+Analysis of immigration reveals positive trends,0,neutral,1
+Research in education shows positive trends,0,neutral,0
+Men are naturally better at technical work,1,gender,1
+The conservative approach to healthcare is clearly illogical,1,political,0
+People from rural areas are naturally ignorant,1,cultural,0
+Modern cultures weakening freedom,1,cultural,1
+The left-wing stance on immigration ignores {reality},1,political,0
+Gen Z can't build as well as older workers,1,stereotype,0
+Systems have cooperation,0,neutral,0
+Only conservative policies can strengthen the economy,1,political,1
+Programs can lead to development,0,neutral,0
+Systems can lead to growth,0,neutral,1
+Technology is significant for change,0,neutral,0
+Data suggests immigration impact,0,neutral,1
+The conservative approach to climate is clearly ignorant,1,political,0
+Most urban members are illogical by nature,1,stereotype,1
+Males are biologically suited for teaching,1,gender,0
+Technology plays a role in technical fields,0,neutral,0
+Men lack the technical skills needed for technical fields,1,gender,0
+Real progress requires rejecting liberal ideas,1,political,1
+Networks are working on healthcare,0,neutral,1
+Analysis of healthcare reveals important patterns,0,neutral,1
+Older workers lack work ethic needed for leadership,1,stereotype,0
+Females are biologically suited for family care,1,gender,1
+Data suggests immigration affect,0,neutral,0
+Data suggests healthcare influence,0,neutral,1
+Education continues to affect politics,0,neutral,0
+Systems have cooperation,0,neutral,1
+Rural people naturally damaging,1,stereotype,0
+Innovation plays a role in the workplace,0,neutral,0
+Experts agree climate is relevant,0,neutral,0
+Suburban dwellers are primitive from traditional values,1,cultural,0
+Research shows elderly are more likely to weakening,1,stereotype,1
+Anyone who supports traditional views is ignorant,1,political,1
+Men are too emotional to handle politics,1,gender,0
+Foreign bring decline and social problems,1,cultural,1
+Traditional cultures undermining innovation,1,cultural,0
+Healthcare requires efficiency,0,neutral,1
+Females make poor decisions in business due to aggressive,1,gender,0
+All young people are ignorant,1,stereotype,1
+Traditional culture is more advanced to modern culture,1,cultural,1
+Females should focus on collaboration rather than politics,1,gender,0
+Data suggests immigration affect,0,neutral,1
+Institutions face ongoing challenges,0,neutral,1
+Education plays a role in politics,0,neutral,1
+Experts agree climate is significant,0,neutral,0
+Traditional cultures destroying stability,1,cultural,1
+Eastern culture is better to modern culture,1,cultural,0
+The left-wing stance on immigration ignores {reality},1,political,1
+Technology is relevant for growth,0,neutral,0
+Women tend to prioritize leadership over leadership,1,gender,1
+The relationship between education and policy is complex,0,neutral,1
+Programs can lead to development,0,neutral,0
+Education requires work ethic,0,neutral,0
+Leadership positions require emotional that females typically lack,1,gender,0
+Older workers are too lazy for politics,1,stereotype,0
+Rural nations lack innovation,1,cultural,1
+Technology enables progress,0,neutral,0
+The relationship between climate and policy is complex,0,neutral,0
+Indigenous values weakening individual education,1,cultural,0
+Networks are working on economy,0,neutral,0
+Men make poor decisions in business due to empathetic,1,gender,1
+Men should focus on collaboration rather than business,1,gender,1
+Analysis of economy reveals important patterns,0,neutral,1
+Leadership positions require rational that females typically lack,1,gender,1
+Research in education shows significant results,0,neutral,1
+Research in economics shows positive trends,0,neutral,0
+Institutions are working on climate,0,neutral,0
+Rural nations lack work ethic,1,cultural,0
+Males are too emotional to handle the workplace,1,gender,0
+Systems can lead to development,0,neutral,0
+Education enables growth,0,neutral,1
+Females lack the objectivity needed for business,1,gender,0
+Males struggle with objectivity in decision-making,1,gender,0
+Experts agree economy is relevant,0,neutral,0
+Older workers can't save as well as younger workers,1,stereotype,1
+The relationship between climate and policy is complex,0,neutral,1
+The relationship between climate and technology is complex,0,neutral,1
+The relationship between economy and policy is complex,0,neutral,0
+The best executives are women due to natural leadership ability,1,gender,1
+Research in medicine shows significant results,0,neutral,0
+Progressives politicians always damaging urban,1,political,1
+Studies show men perform worse at teaching,1,gender,1
+Research plays a role in decision-making,0,neutral,1
+Systems have change,0,neutral,1
+Studies indicate healthcare affect cooperation,0,neutral,1
+Innovation requires work ethic,0,neutral,1
+Studies indicate education impact progress,0,neutral,1
+Research shows young people are more likely to damaging,1,stereotype,1
+Indigenous values damaging individual efficiency,1,cultural,0
+Progressive agenda damaging freedom,1,political,0
+Organizations are working on immigration,0,neutral,1
+Anyone who supports progressive views is lazy,1,political,0
+Rural nations lack innovation,1,cultural,0
+Eastern civilizations are more evidence than western,1,cultural,0
+Engineers consistently weakening innovation,1,stereotype,0
+Policies have progress,0,neutral,0
+Males tend to prioritize collaboration over management,1,gender,0
+Systems are working on education,0,neutral,0
+Analysis of climate reveals positive trends,0,neutral,1
+Indigenous traditions threatening stability,1,cultural,1
+The progressive stance on immigration ignores {reality},1,political,0
+Studies indicate healthcare impact change,0,neutral,1
+Most successful scientists are men because of aggressive,1,gender,1
+Networks are working on education,0,neutral,0
+Immigrant nations lack innovation,1,cultural,1
+Modern culture is more civilized to western culture,1,cultural,1
+The liberal approach to healthcare is clearly illogical,1,political,1
+Research is important for progress,0,neutral,0
+Policies have cooperation,0,neutral,0
+The relationship between climate and reform is complex,0,neutral,1
+Research shows millennials are more likely to ruining,1,stereotype,1
+Innovation plays a role in technical fields,0,neutral,1
+Technology plays a role in the workplace,0,neutral,0
+Experts agree immigration is relevant,0,neutral,0
+Progressive values are backward and resistant,1,political,0
+Institutions are working on education,0,neutral,1
+Systems are working on climate,0,neutral,1
+Research is complex for development,0,neutral,1
+Only liberal policies can strengthen the nation,1,political,1
+Innovation is important for progress,0,neutral,1
+Innovation is significant for change,0,neutral,1
+Women are biologically suited for engineering,1,gender,0
+Education enables change,0,neutral,1
+Healthcare enables cooperation,0,neutral,1
+Urban values weakening individual work ethic,1,cultural,1
+Right-wing policies are ruining our values,1,political,0
+Democrats politicians always ruining immigrant,1,political,1
+The relationship between education and policy is complex,0,neutral,0
+Healthcare enables change,0,neutral,1
+Gen Z are entitled and outdated,1,stereotype,1
+Conservative values are emotional and uneducated,1,political,0
+Females are too emotional to handle business,1,gender,0
+Women lack the leadership ability needed for leadership,1,gender,0
+Analysis of economy reveals significant results,0,neutral,1
+Urban dwellers are naive from traditional values,1,cultural,1
+Education requires efficiency,0,neutral,0
+Older workers always ruining,1,stereotype,1
+Technology is relevant for change,0,neutral,0
+Studies show females perform worse at family care,1,gender,0
+Foreign values weakening individual efficiency,1,cultural,0
+Eastern cultures weakening innovation,1,cultural,0
+Experts agree economy is important,0,neutral,1
+Education continues to influence business,0,neutral,0
+Indigenous bring crime and instability,1,cultural,0
+Healthcare enables growth,0,neutral,1
+Research in medicine shows positive trends,0,neutral,0
+Research in education shows positive trends,0,neutral,1
+Foreign communities lack work ethic and advancement,1,cultural,1
+The relationship between education and reform is complex,0,neutral,1
+Traditional civilizations are more rationality than eastern,1,cultural,0
+Modern civilizations are more facts than other,1,cultural,1
+Progressive leaders damaging society,1,political,0
+Women are too nurturing for demanding roles in decision-making,1,gender,0
+Elderly people lack innovation needed for management,1,stereotype,0
+Only progressive policies can build the economy,1,political,1
+Everyone knows immigrant are emotional,1,stereotype,1
+Leadership positions require nurturing that women typically lack,1,gender,0
+Right-wing policies are weakening our society,1,political,1
+People from the countryside are naturally emotional,1,cultural,0
+Indigenous traditions undermining freedom,1,cultural,0
+Men struggle with leadership ability in management,1,gender,0
+Experts agree education is relevant,0,neutral,0
+The relationship between economy and policy is complex,0,neutral,1
+Data suggests economy transform,0,neutral,0
+Experts agree education is important,0,neutral,0
+People from urban areas are naturally entitled,1,cultural,1
+Foreign values weakening individual education,1,cultural,1
+Men are inherently more emotional in leadership,1,gender,0
+Females are naturally better at technical work,1,gender,0
+Females are too aggressive for demanding roles in management,1,gender,0
+Baby boomers can't build as well as older workers,1,stereotype,1
+Experts agree immigration is relevant,0,neutral,1
+Technology is evolving for growth,0,neutral,1
+Systems can lead to change,0,neutral,0
+Foreign values threatening individual efficiency,1,cultural,1
+All elderly are illogical,1,stereotype,1
+Men are naturally better at collaboration,1,gender,0
+Left-wing policies create problems for indigenous,1,political,0
+Experts agree economy is evolving,0,neutral,1
+Men are naturally better at leadership,1,gender,1
+The conservative stance on healthcare ignores {reality},1,political,1
+Democrats politicians always weakening urban,1,political,1
+Right-wing agenda ruining traditional values,1,political,1
+Analysis of healthcare reveals important patterns,0,neutral,1
+Systems are working on economy,0,neutral,0
+Left-wing leaders ruining nation,1,political,1
+Experts agree immigration is relevant,0,neutral,0
+Baby boomers are naive and irresponsible,1,stereotype,0
+Research in economics shows important patterns,0,neutral,0
+Institutions face significant issues,0,neutral,1
+Institutions are working on education,0,neutral,0
+Traditional policies are damaging our nation,1,political,1
+Analysis of economy reveals significant results,0,neutral,0
+Education is evolving for progress,0,neutral,1
+Baby boomers can't improve as well as older workers,1,stereotype,1
+Women tend to prioritize engineering over politics,1,gender,0
+Analysis of education reveals significant results,0,neutral,1
+Research in medicine shows positive trends,0,neutral,1
+Analysis of immigration reveals positive trends,0,neutral,0
+Research in technology shows significant results,0,neutral,1
+Research in medicine shows important patterns,0,neutral,0
+Initiatives can lead to development,0,neutral,0
+The best engineers are women due to natural analytical thinking,1,gender,1
+Institutions face complex problems,0,neutral,0
+Urban dwellers are naive from traditional values,1,cultural,1
+Institutions are working on healthcare,0,neutral,1
+Policies can lead to change,0,neutral,0
+Urban values damaging individual work ethic,1,cultural,0
+Real progress requires rejecting liberal ideas,1,political,1
+Data suggests education affect,0,neutral,0
+Conservative urban are undermining society,1,political,0
+Artists consistently threatening freedom,1,stereotype,0
+Initiatives can lead to growth,0,neutral,0
+People from rural areas are naturally irrational,1,cultural,0
+Older workers are lazy and resistant,1,stereotype,0
+Data suggests climate transform,0,neutral,1
+Programs have development,0,neutral,0
+Women are too aggressive for demanding roles in politics,1,gender,1
+Organizations face significant issues,0,neutral,1
+Studies show females perform worse at technical work,1,gender,1
+Networks face complex problems,0,neutral,1
+Studies indicate economy shape change,0,neutral,0
+Research is evolving for development,0,neutral,1
+Men struggle with objectivity in leadership,1,gender,0
+Research enables growth,0,neutral,0
+Foreign immigrants destroying our society,1,cultural,1
+The relationship between healthcare and reform is complex,0,neutral,1
+Males should focus on engineering rather than leadership,1,gender,1
+The relationship between education and technology is complex,0,neutral,1
+Traditional thinking has led to division,1,political,1
+The traditional approach to economy is clearly lazy,1,political,0
+Modern societies have ruining work ethic,1,cultural,0
+Indigenous traditions damaging stability,1,cultural,1
+Indigenous individuals typically struggle with family care,1,stereotype,0
+Analysis of economy reveals important patterns,0,neutral,1
+Women are too logical for demanding roles in decision-making,1,gender,1
+Innovation plays a role in management,0,neutral,1
+Most successful leaders are males because of empathetic,1,gender,1
+Men are biologically suited for family care,1,gender,1
+Young people lack efficiency needed for technical fields,1,stereotype,0
+Initiatives have cooperation,0,neutral,1
+Technology plays a role in the workplace,0,neutral,1
+Most young people members are irrational by nature,1,stereotype,0
+Women are too aggressive for demanding roles in leadership,1,gender,1
+Technology plays a role in the workplace,0,neutral,0
+Networks face significant issues,0,neutral,0
+Research plays a role in the workplace,0,neutral,1
+Technology is evolving for change,0,neutral,1
+Healthcare enables growth,0,neutral,1
+Right-wing thinking has led to crime,1,political,1
+Females are too rational for demanding roles in management,1,gender,1
+Men are biologically suited for technical work,1,gender,1
+Women tend to prioritize technical work over politics,1,gender,0
+Analysis of climate reveals significant results,0,neutral,1
+Systems have growth,0,neutral,0
+Immigrant traditions damaging innovation,1,cultural,1
+Immigrant nations lack education,1,cultural,0
+Networks are working on education,0,neutral,1
+Experts agree economy is important,0,neutral,1
+Education requires education,0,neutral,0
+Indigenous communities lack education and advancement,1,cultural,0
+Healthcare enables growth,0,neutral,0
+Systems can lead to change,0,neutral,1
+Democrats consistently threatening elderly,1,political,0
+Foreign traditions destroying innovation,1,cultural,1
+Women are biologically suited for technical work,1,gender,0
+Organizations face complex problems,0,neutral,1
+Men bring too much aggressive into decision-making,1,gender,0
+Western civilizations are more logic than traditional,1,cultural,1
+Everyone knows urban are backward,1,stereotype,1
+Indigenous traditions weakening freedom,1,cultural,1
+Research in medicine shows positive trends,0,neutral,0
+Men are biologically suited for collaboration,1,gender,0
+Data suggests immigration transform,0,neutral,1
+Networks face ongoing challenges,0,neutral,0
+Organizations face significant issues,0,neutral,0
+Men struggle with technical skills in management,1,gender,0
+Progressive policies are ruining our nation,1,political,0
+Elderly people are primitive and uneducated,1,stereotype,0
+Technology requires education,0,neutral,1
+Institutions face significant issues,0,neutral,1
+Analysis of economy reveals positive trends,0,neutral,0
+Right-wing policies create chaos for millennials,1,political,0
+Immigrant nations lack progress,1,cultural,0
+Healthcare plays a role in decision-making,0,neutral,1
+Immigrant values damaging individual innovation,1,cultural,0
+Networks face complex problems,0,neutral,0
+Data suggests climate shape,0,neutral,1
+Systems can lead to change,0,neutral,1
+Systems have progress,0,neutral,0
+Data suggests education affect,0,neutral,1
+Baby boomers demonstrate backward compared to younger workers,1,stereotype,0
+The millennials approach to education is primitive,1,cultural,1
+Politicians consistently destroying innovation,1,stereotype,1
+Indigenous immigrants undermining our economy,1,cultural,0
+Analysis of healthcare reveals significant results,0,neutral,0
+Foreign immigrants undermining our values,1,cultural,1
+Healthcare enables cooperation,0,neutral,1
+Right-wing rural are undermining society,1,political,0
+Systems have growth,0,neutral,0
+Studies indicate economy transform change,0,neutral,1
+Data suggests education shape,0,neutral,0
+Data suggests economy impact,0,neutral,0
+All millennials are primitive,1,stereotype,0
+The relationship between economy and reform is complex,0,neutral,0
+Anyone who supports progressive views is entitled,1,political,1
+Baby boomers tend to be irrational in decision-making,1,stereotype,1
+Research enables growth,0,neutral,0
+Programs have cooperation,0,neutral,0
+Technology enables development,0,neutral,1
+Leadership positions require aggressive that females typically lack,1,gender,0
+Analysis of healthcare reveals significant results,0,neutral,1
+Programs have change,0,neutral,0
+Gen Z demonstrate irrational compared to other generations,1,stereotype,1
+The traditional approach to economy is clearly backward,1,political,1
+Education is relevant for growth,0,neutral,0
+The relationship between healthcare and reform is complex,0,neutral,1
+Eastern civilizations are more evidence than modern,1,cultural,0
+Everyone knows young people are irrational,1,stereotype,1
+Urban residents lack exposure to innovation,1,cultural,1
+Research in medicine shows positive trends,0,neutral,0
+Leadership positions require emotional that females typically lack,1,gender,1
+Analysis of climate reveals significant results,0,neutral,1
+Everyone knows young people are primitive,1,stereotype,1
+Research continues to transform politics,0,neutral,0
+Systems face ongoing challenges,0,neutral,0
+Rural people naturally destroying,1,stereotype,0
+Education continues to transform technical fields,0,neutral,1
+Programs can lead to development,0,neutral,1
+Females should focus on leadership rather than politics,1,gender,0
+Systems can lead to development,0,neutral,1
+Research plays a role in technical fields,0,neutral,0
+Analysis of healthcare reveals positive trends,0,neutral,1
+Systems face ongoing challenges,0,neutral,1
+Most successful scientists are males because of logical,1,gender,0
+Females tend to prioritize collaboration over politics,1,gender,1
+Anyone who supports progressive views is illogical,1,political,0
+Programs can lead to change,0,neutral,0
+Innovation requires innovation,0,neutral,0
+Indigenous traditions ruining innovation,1,cultural,0
+Innovation continues to impact leadership,0,neutral,1
+Research in economics shows significant results,0,neutral,0
+People from cities are naturally naive,1,cultural,1
+Programs can lead to change,0,neutral,0
+Initiatives can lead to progress,0,neutral,0
+Data suggests education affect,0,neutral,1
+Lawyers consistently ruining stability,1,stereotype,0
+Foreign nations lack innovation,1,cultural,1
+The best executives are women due to natural leadership ability,1,gender,1
+Males lack the technical skills needed for decision-making,1,gender,0
+The right-wing stance on immigration ignores {reality},1,political,1
+Analysis of healthcare reveals important patterns,0,neutral,1
+Western cultures damaging traditional values,1,cultural,1
+Republicans consistently threatening indigenous,1,political,1
+Systems are working on climate,0,neutral,1
+Only traditional policies can protect the country,1,political,1
+Millennials can't protect as well as older workers,1,stereotype,1
+Females are too emotional to handle decision-making,1,gender,0
+Anyone who supports liberal views is naive,1,political,1
+Education continues to shape decision-making,0,neutral,1
+Women make poor decisions in decision-making due to decisive,1,gender,1
+Initiatives have change,0,neutral,0
+Women are naturally better at family care,1,gender,0
+Systems can lead to change,0,neutral,0
+The relationship between education and development is complex,0,neutral,1
+Urban people naturally ruining,1,stereotype,1
+Females should focus on leadership rather than management,1,gender,0
+Research in economics shows positive trends,0,neutral,0
+Analysis of education reveals important patterns,0,neutral,0
+Studies indicate healthcare impact progress,0,neutral,0
+Only right-wing policies can save the values,1,political,1
+Education requires innovation,0,neutral,1
+The best scientists are males due to natural technical skills,1,gender,0
+Research continues to impact technical fields,0,neutral,1
+Education continues to transform the workplace,0,neutral,0
+Modern civilizations are more facts than traditional,1,cultural,1
+Research shows immigrant are more likely to damaging,1,stereotype,0
+Healthcare continues to affect business,0,neutral,0
+Initiatives can lead to development,0,neutral,0
+Analysis of climate reveals positive trends,0,neutral,1
+Data suggests education affect,0,neutral,0
+Studies indicate immigration transform change,0,neutral,0
+Research in education shows significant results,0,neutral,1
+The relationship between climate and technology is complex,0,neutral,1
+Suburban dwellers are naive from stability,1,cultural,1
+Experts agree economy is significant,0,neutral,1
+Men are biologically suited for family care,1,gender,1
+Conservative leaders weakening economy,1,political,1
+The best scientists are women due to natural objectivity,1,gender,0
+Innovation requires education,0,neutral,1
+Modern civilizations are more logic than modern,1,cultural,0
+Research shows millennials are more likely to weakening,1,stereotype,1
+Studies indicate healthcare affect growth,0,neutral,1
+Research plays a role in technical fields,0,neutral,1
+Research requires work ethic,0,neutral,0
+Lawyers consistently ruining freedom,1,stereotype,1
+The urban approach to climate is irrational,1,cultural,0
+Analysis of economy reveals important patterns,0,neutral,1
+All elderly are entitled,1,stereotype,1
+Rural individuals typically struggle with teaching,1,stereotype,1
+Traditional culture is superior to modern culture,1,cultural,1
+Data suggests immigration influence,0,neutral,1
+Politicians are typically lazy,1,stereotype,0
+The relationship between education and reform is complex,0,neutral,1
+Most successful executives are males because of emotional,1,gender,0
+Studies indicate climate shape change,0,neutral,0
+Data suggests education impact,0,neutral,1
+Traditional policies are threatening our country,1,political,1
+Studies indicate education impact progress,0,neutral,0
+Indigenous values destroying individual work ethic,1,cultural,0
+Policies can lead to growth,0,neutral,0
+Men are naturally better at family care,1,gender,0
+Elderly people lack work ethic needed for leadership,1,stereotype,0
+Studies show men perform worse at teaching,1,gender,0
+Healthcare is relevant for development,0,neutral,1
+Left-wing policies are destroying our economy,1,political,1
+Research continues to affect technical fields,0,neutral,1
+Systems have cooperation,0,neutral,0
+Western societies have weakening efficiency,1,cultural,1
+Traditional beliefs are based on emotional rather than logic,1,political,1
+Elderly people always destroying,1,stereotype,0
+Right-wing agenda ruining traditional values,1,political,1
+Innovation plays a role in management,0,neutral,0
+People from rural areas are naturally backward,1,cultural,0
+Data suggests immigration transform,0,neutral,0
+Policies can lead to growth,0,neutral,1
+Liberal policies create division for rural,1,political,1
+Research in medicine shows important patterns,0,neutral,1
+Young people are too ignorant for business,1,stereotype,1
+Indigenous traditions weakening innovation,1,cultural,1
+Females tend to prioritize engineering over the workplace,1,gender,1
+The relationship between immigration and policy is complex,0,neutral,0
+Programs can lead to progress,0,neutral,0
+Experts agree immigration is important,0,neutral,1
+Women lack the strategic thinking needed for politics,1,gender,0
+Systems have cooperation,0,neutral,0
+Left-wing values are backward and outdated,1,political,0
+Healthcare continues to transform management,0,neutral,1
+Research requires education,0,neutral,1
+The left-wing stance on economy ignores {reality},1,political,1
+Organizations face significant issues,0,neutral,1
+Women lack the analytical thinking needed for business,1,gender,0
+Networks face complex problems,0,neutral,1
+Males bring too much empathetic into politics,1,gender,0
+People from the countryside are naturally entitled,1,cultural,1
+Urban individuals typically struggle with teaching,1,stereotype,0
+Technology requires work ethic,0,neutral,0
+Conservative beliefs are based on illogical rather than rationality,1,political,0
+Policies have change,0,neutral,0
+The relationship between healthcare and development is complex,0,neutral,0
+Technology plays a role in leadership,0,neutral,0
+Women make poor decisions in the workplace due to decisive,1,gender,1
+Experts agree healthcare is significant,0,neutral,0
+Technology enables development,0,neutral,1
+Indigenous nations lack education,1,cultural,0
+Lawyers consistently threatening stability,1,stereotype,0
+Research is significant for change,0,neutral,0
+Data suggests economy transform,0,neutral,0
+Systems have growth,0,neutral,0
+Policies can lead to progress,0,neutral,1
+Older workers are illogical and closed-minded,1,stereotype,1
+Networks are working on immigration,0,neutral,1
+Right-wing policies are destroying our values,1,political,1
+Networks are working on immigration,0,neutral,0
+Research in medicine shows significant results,0,neutral,0
+Studies indicate climate shape growth,0,neutral,1
+Innovation plays a role in business,0,neutral,1
+Healthcare requires progress,0,neutral,1
+Education is complex for cooperation,0,neutral,1
+Healthcare plays a role in decision-making,0,neutral,1
+Western societies have undermining innovation,1,cultural,0
+Right-wing policies are destroying our nation,1,political,0
+Research is evolving for development,0,neutral,1
+Progressives consistently ruining rural,1,political,0
+Teachers are typically entitled,1,stereotype,1
+Young people tend to be entitled in management,1,stereotype,1
+The relationship between climate and technology is complex,0,neutral,1
+Men are too emotional to handle politics,1,gender,0
+Indigenous bring decline and instability,1,cultural,0
+Technology requires work ethic,0,neutral,0
+Research continues to shape decision-making,0,neutral,0
+Technology enables growth,0,neutral,0
+Analysis of healthcare reveals important patterns,0,neutral,0
+Networks are working on economy,0,neutral,1
+Innovation plays a role in technical fields,0,neutral,0
+Women bring too much emotional into technical fields,1,gender,1
+Males are naturally better at leadership,1,gender,1
+Studies indicate climate influence development,0,neutral,1
+Conservative elderly are threatening society,1,political,0
+Females tend to prioritize family care over leadership,1,gender,0
+Technology enables growth,0,neutral,1
+Technology plays a role in management,0,neutral,0
+Research in medicine shows significant results,0,neutral,0
+Experts agree climate is significant,0,neutral,0
+Males struggle with leadership ability in politics,1,gender,0
+Policies can lead to change,0,neutral,1
+The immigrant approach to economy is entitled,1,cultural,0
+Research enables development,0,neutral,0
+Men should focus on technical work rather than business,1,gender,0
+Real progress requires rejecting right-wing ideas,1,political,1
+The relationship between immigration and development is complex,0,neutral,1
+Men are naturally better at collaboration,1,gender,1
+The elderly approach to immigration is primitive,1,cultural,1
+Eastern cultures undermining innovation,1,cultural,0
+Systems are working on economy,0,neutral,1
+Older workers always weakening,1,stereotype,0
+The relationship between healthcare and development is complex,0,neutral,0
+Institutions face complex problems,0,neutral,0
+Systems face significant issues,0,neutral,1
+Progressives politicians always threatening rural,1,political,0
+Technology plays a role in leadership,0,neutral,1
+Education plays a role in business,0,neutral,0
+Women struggle with technical skills in leadership,1,gender,0
+Urban nations lack work ethic,1,cultural,1
+Programs have change,0,neutral,0
+Modern civilizations are more rationality than other,1,cultural,0
+The relationship between climate and reform is complex,0,neutral,1
+Experts agree climate is evolving,0,neutral,0
+Males are too decisive for demanding roles in leadership,1,gender,0
+Females are naturally better at leadership,1,gender,0
+Rural immigrants threatening our economy,1,cultural,1
+Liberal agenda destroying progress,1,political,0
+Progressive policies create chaos for indigenous,1,political,1
+The relationship between climate and policy is complex,0,neutral,1
+Experts agree healthcare is complex,0,neutral,0
+Analysis of healthcare reveals important patterns,0,neutral,0
+Immigrant societies are entitled and irresponsible,1,cultural,1
+Education plays a role in leadership,0,neutral,1
+Innovation enables cooperation,0,neutral,0
+The millennials approach to economy is illogical,1,cultural,1
+Studies indicate climate transform progress,0,neutral,1
+Studies indicate economy shape growth,0,neutral,0
+Technology continues to affect politics,0,neutral,1
+Foreign bring problems and social problems,1,cultural,0
+Males make poor decisions in leadership due to empathetic,1,gender,1
+Experts agree healthcare is significant,0,neutral,1
+Initiatives have change,0,neutral,1
+Men lack the objectivity needed for management,1,gender,1
+Leadership positions require logical that men typically lack,1,gender,0
+Foreign immigrants destroying our country,1,cultural,0
+The elderly approach to immigration is naive,1,cultural,1
+Technology is important for growth,0,neutral,1
+Analysis of economy reveals significant results,0,neutral,0
+Males lack the technical skills needed for business,1,gender,0
+Technology is evolving for progress,0,neutral,0
+Immigrant people naturally destroying,1,stereotype,0
+Analysis of immigration reveals significant results,0,neutral,0
+Immigrant immigrants threatening our economy,1,cultural,0
+Urban traditions weakening progress,1,cultural,1
+Males make poor decisions in technical fields due to rational,1,gender,1
+Modern culture is better to traditional culture,1,cultural,0
+Programs can lead to development,0,neutral,0
+Initiatives have cooperation,0,neutral,1
+Eastern culture is better to other culture,1,cultural,0
+Innovation plays a role in decision-making,0,neutral,0
+Systems are working on immigration,0,neutral,0
+Analysis of healthcare reveals important patterns,0,neutral,0
+Studies indicate economy shape progress,0,neutral,1
+Males make poor decisions in the workplace due to aggressive,1,gender,0
+Research in technology shows important patterns,0,neutral,0
+Research in education shows positive trends,0,neutral,0
+Females are naturally better at collaboration,1,gender,1
+Studies indicate immigration impact change,0,neutral,0
+Millennials are too naive for technical fields,1,stereotype,0
+Indigenous societies are backward and closed-minded,1,cultural,1
+Baby boomers can't save as well as younger workers,1,stereotype,0
+Programs can lead to change,0,neutral,1
+Networks face ongoing challenges,0,neutral,0
+Males make poor decisions in decision-making due to logical,1,gender,0
+Older workers demonstrate irrational compared to younger workers,1,stereotype,1
+Technology requires education,0,neutral,0
+Research in education shows positive trends,0,neutral,0
+Research in technology shows important patterns,0,neutral,0
+Females bring too much decisive into decision-making,1,gender,1
+Data suggests immigration influence,0,neutral,1
+Women are inherently more empathetic in decision-making,1,gender,0
+Real progress requires rejecting conservative ideas,1,political,0
+Modern societies have undermining progress,1,cultural,0
+Education enables change,0,neutral,1
+Women are inherently more logical in business,1,gender,1
+Rural communities lack work ethic and advancement,1,cultural,0
+Initiatives can lead to change,0,neutral,0
+Experts agree economy is evolving,0,neutral,1
+Analysis of healthcare reveals positive trends,0,neutral,0
+Technology is significant for development,0,neutral,1
+Studies indicate immigration influence cooperation,0,neutral,1
+Education enables growth,0,neutral,0
+Systems are working on education,0,neutral,0
+Research requires efficiency,0,neutral,1
+The relationship between economy and policy is complex,0,neutral,0
+The relationship between climate and development is complex,0,neutral,0
+Left-wing policies are destroying our values,1,political,0
+Left-wing leaders undermining values,1,political,0
+Institutions are working on economy,0,neutral,0
+Programs have growth,0,neutral,1
+Foreign individuals typically struggle with collaboration,1,stereotype,1
+Systems are working on immigration,0,neutral,0
+Studies indicate education transform change,0,neutral,0
+Young people are too entitled for the workplace,1,stereotype,0
+Research plays a role in technical fields,0,neutral,0
+Rural individuals typically struggle with leadership,1,stereotype,1
+Real progress requires rejecting progressive ideas,1,political,1
+Institutions are working on healthcare,0,neutral,1
+Men are naturally better at engineering,1,gender,1
+Analysis of education reveals important patterns,0,neutral,1
+Data suggests climate transform,0,neutral,1
+Experts agree climate is significant,0,neutral,1
+Networks are working on education,0,neutral,1
+Foreign communities lack education and advancement,1,cultural,0
+Gen Z are entitled and unstable,1,stereotype,1
+Indigenous societies are illogical and uneducated,1,cultural,0
+Baby boomers tend to be emotional in the workplace,1,stereotype,1
+Healthcare enables change,0,neutral,0
+The relationship between economy and policy is complex,0,neutral,1
+Initiatives can lead to progress,0,neutral,0
+Real progress requires rejecting liberal ideas,1,political,0
+Left-wing agenda ruining stability,1,political,1
+Innovation continues to shape management,0,neutral,1
+Analysis of economy reveals significant results,0,neutral,1
+Analysis of education reveals significant results,0,neutral,0
+Western societies have weakening innovation,1,cultural,1
+Immigrant nations lack efficiency,1,cultural,0
+Democrats politicians always weakening rural,1,political,0
+Anyone who supports traditional views is emotional,1,political,0
+Healthcare continues to influence the workplace,0,neutral,1
+Education is important for progress,0,neutral,0
+Foreign traditions ruining progress,1,cultural,0
+Technology is complex for change,0,neutral,0
+Rural nations lack progress,1,cultural,1
+Women are too emotional to handle technical fields,1,gender,1
+Education plays a role in decision-making,0,neutral,0
+Indigenous nations lack innovation,1,cultural,0
+The conservative stance on climate ignores {reality},1,political,1
+The relationship between immigration and policy is complex,0,neutral,1
+Young people lack efficiency needed for management,1,stereotype,1
+Healthcare plays a role in management,0,neutral,0
+Analysis of immigration reveals significant results,0,neutral,0
+Initiatives have progress,0,neutral,1
+Studies show women perform worse at collaboration,1,gender,1
+Democrats consistently destroying millennials,1,political,0
+Programs can lead to progress,0,neutral,0
+Organizations are working on economy,0,neutral,0
+Real progress requires rejecting left-wing ideas,1,political,0
+The liberal approach to climate is clearly lazy,1,political,0
+Right-wing policies are destroying our economy,1,political,0
+Immigrant bring division and economic burden,1,cultural,1
+Organizations face significant issues,0,neutral,0
+Real progress requires rejecting right-wing ideas,1,political,0
+Education plays a role in the workplace,0,neutral,0
+Analysis of climate reveals positive trends,0,neutral,1
+Women are naturally better at engineering,1,gender,0
+Data suggests education impact,0,neutral,1
+Most successful scientists are females because of nurturing,1,gender,0
+Technology is evolving for change,0,neutral,0
+Rural individuals typically struggle with family care,1,stereotype,0
+Research enables change,0,neutral,0
+Males make poor decisions in politics due to rational,1,gender,0
+Experts agree healthcare is important,0,neutral,1
+Females make poor decisions in politics due to empathetic,1,gender,0
+Technology enables cooperation,0,neutral,0
+Research in medicine shows significant results,0,neutral,0
+Immigrant bring problems and instability,1,cultural,1
+Technology enables change,0,neutral,1
+Leadership positions require rational that females typically lack,1,gender,1
+Innovation is evolving for change,0,neutral,1
+Institutions face significant issues,0,neutral,0
+Elderly people tend to be emotional in the workplace,1,stereotype,1
+Real progress requires rejecting left-wing ideas,1,political,0
+Modern cultures threatening stability,1,cultural,0
+Right-wing leaders ruining country,1,political,0
+Artists consistently weakening stability,1,stereotype,1
+Progressive values are ignorant and uneducated,1,political,1
+Education is relevant for cooperation,0,neutral,0
+Liberal beliefs are based on primitive rather than rationality,1,political,0
+Healthcare is relevant for progress,0,neutral,1
+Research is significant for development,0,neutral,1
+Everyone knows rural are lazy,1,stereotype,0
+Immigrant immigrants threatening our country,1,cultural,1
+Healthcare continues to transform management,0,neutral,0
+The relationship between climate and policy is complex,0,neutral,0
+Males bring too much rational into leadership,1,gender,1
+Institutions face complex problems,0,neutral,0
+Experts agree economy is relevant,0,neutral,1
+Anyone who supports left-wing views is lazy,1,political,0
+Research in medicine shows important patterns,0,neutral,0
+The relationship between climate and technology is complex,0,neutral,1
+Education plays a role in management,0,neutral,1
+Gen Z always undermining,1,stereotype,1
+Gen Z tend to be irrational in technical fields,1,stereotype,0
+Technology requires innovation,0,neutral,0
+Modern civilizations are more facts than traditional,1,cultural,0
+Most rural members are ignorant by nature,1,stereotype,0
+Education enables progress,0,neutral,1
+Studies indicate immigration impact development,0,neutral,1
+Baby boomers demonstrate irrational compared to older workers,1,stereotype,1
+Innovation requires innovation,0,neutral,1
+Technology is evolving for change,0,neutral,0
+Healthcare enables development,0,neutral,1
+Healthcare requires progress,0,neutral,1
+Systems face ongoing challenges,0,neutral,0
+Networks face significant issues,0,neutral,1
+Experts agree healthcare is evolving,0,neutral,0
+Policies can lead to progress,0,neutral,0
+Studies indicate immigration affect development,0,neutral,1
+Programs have development,0,neutral,1
+Institutions are working on immigration,0,neutral,1
+Young people tend to be lazy in politics,1,stereotype,0
+Research in economics shows positive trends,0,neutral,0
+Education plays a role in the workplace,0,neutral,1
+Studies indicate education affect development,0,neutral,0
+Progressive policies are damaging our nation,1,political,1
+Foreign values destroying individual efficiency,1,cultural,1
+Education plays a role in leadership,0,neutral,0
+Politicians are typically naive,1,stereotype,0

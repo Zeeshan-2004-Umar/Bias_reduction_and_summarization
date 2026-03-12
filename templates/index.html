@@ -1,0 +1,589 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🛡️ AI Bias Mitigation System</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 20px;
+            padding: 40px;
+            text-align: center;
+            margin-bottom: 30px;
+            box-shadow: 0 10px 40px rgba(0,0,0,0.15);
+        }
+
+        .header h1 {
+            font-size: 3rem;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 10px;
+        }
+
+        .header p {
+            font-size: 1.2rem;
+            color: #666;
+        }
+
+        .main-content {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        .panel {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+
+        .panel h2 {
+            color: #667eea;
+            margin-bottom: 20px;
+            font-size: 1.5rem;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 300px;
+            padding: 15px;
+            border: 2px solid #e0e0e0;
+            border-radius: 12px;
+            font-size: 1rem;
+            font-family: inherit;
+            resize: vertical;
+            transition: border-color 0.3s;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #667eea;
+        }
+
+        .controls {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin: 20px 0;
+        }
+
+        .slider-group {
+            display: flex;
+            flex-direction: column;
+            gap: 8px;
+        }
+
+        .slider-group label {
+            font-weight: 600;
+            color: #555;
+            font-size: 0.9rem;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            height: 8px;
+            border-radius: 5px;
+            background: #e0e0e0;
+            outline: none;
+            cursor: pointer;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            -webkit-appearance: none;
+            appearance: none;
+            width: 20px;
+            height: 20px;
+            border-radius: 50%;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            cursor: pointer;
+        }
+
+        .slider-value {
+            font-weight: 600;
+            color: #667eea;
+        }
+
+        .analyze-btn {
+            width: 100%;
+            padding: 18px;
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            border: none;
+            border-radius: 12px;
+            font-size: 1.2rem;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            box-shadow: 0 4px 15px rgba(102, 126, 234, 0.4);
+        }
+
+        .analyze-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 6px 20px rgba(102, 126, 234, 0.6);
+        }
+
+        .analyze-btn:active {
+            transform: translateY(0);
+        }
+
+        .analyze-btn:disabled {
+            background: #ccc;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 20px;
+            color: #667eea;
+            font-size: 1.1rem;
+            display: none;
+        }
+
+        .spinner {
+            border: 4px solid #f3f3f3;
+            border-top: 4px solid #667eea;
+            border-radius: 50%;
+            width: 40px;
+            height: 40px;
+            animation: spin 1s linear infinite;
+            margin: 0 auto 15px;
+        }
+
+        @keyframes spin {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .results {
+            display: none;
+        }
+
+        .summary-box {
+            background: linear-gradient(135deg, #a8edea 0%, #fed6e3 100%);
+            padding: 20px;
+            border-radius: 12px;
+            margin-bottom: 20px;
+            line-height: 1.6;
+            font-size: 1.05rem;
+        }
+
+        .stats-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 20px;
+        }
+
+        .stat-box {
+            background: #f5f5f5;
+            padding: 12px;
+            border-radius: 8px;
+            text-align: center;
+        }
+
+        .stat-label {
+            font-size: 0.85rem;
+            color: #666;
+            margin-bottom: 5px;
+        }
+
+        .stat-value {
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: #667eea;
+        }
+
+        .bias-section {
+            margin-top: 20px;
+        }
+
+        .bias-section h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+            font-size: 1.2rem;
+        }
+
+        .dominant-bias {
+            background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+            color: white;
+            padding: 15px;
+            border-radius: 10px;
+            margin-bottom: 15px;
+            font-size: 1.1rem;
+            font-weight: 600;
+        }
+
+        .bias-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 15px;
+        }
+
+        .bias-item {
+            background: #f5f5f5;
+            padding: 12px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .bias-label {
+            font-weight: 600;
+            color: #555;
+        }
+
+        .bias-value {
+            font-weight: 700;
+            font-size: 1.1rem;
+        }
+
+        .overall-score {
+            padding: 20px;
+            border-radius: 12px;
+            text-align: center;
+            font-size: 1.3rem;
+            font-weight: 700;
+            color: white;
+            margin-top: 15px;
+        }
+
+        .score-high { background: linear-gradient(135deg, #ff6b6b 0%, #ee5a6f 100%); }
+        .score-medium { background: linear-gradient(135deg, #feca57 0%, #ff9ff3 100%); }
+        .score-low { background: linear-gradient(135deg, #48c6ef 0%, #6f86d6 100%); }
+
+        .examples {
+            margin-top: 20px;
+        }
+
+        .example-btn {
+            width: 100%;
+            padding: 12px;
+            margin-bottom: 10px;
+            background: #f5f5f5;
+            border: 2px solid #e0e0e0;
+            border-radius: 8px;
+            cursor: pointer;
+            transition: all 0.3s;
+            text-align: left;
+            font-size: 0.95rem;
+        }
+
+        .example-btn:hover {
+            background: #667eea;
+            color: white;
+            border-color: #667eea;
+        }
+
+        .error {
+            background: #ff6b6b;
+            color: white;
+            padding: 15px;
+            border-radius: 8px;
+            margin-top: 15px;
+            display: none;
+        }
+
+        .footer {
+            background: rgba(255, 255, 255, 0.98);
+            border-radius: 20px;
+            padding: 30px;
+            box-shadow: 0 8px 32px rgba(0,0,0,0.1);
+        }
+
+        .footer h3 {
+            color: #667eea;
+            margin-bottom: 15px;
+        }
+
+        .footer p {
+            line-height: 1.8;
+            color: #666;
+            margin-bottom: 10px;
+        }
+
+        @media (max-width: 968px) {
+            .main-content {
+                grid-template-columns: 1fr;
+            }
+            
+            .header h1 {
+                font-size: 2rem;
+            }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <!-- Header -->
+        <div class="header">
+            <h1>🛡️ AI Bias Mitigation System</h1>
+            <p>Detect and neutralize bias in text using advanced AI</p>
+            <p style="font-size: 0.9rem; color: #888; margin-top: 10px;">
+                Powered by 4 specialized classifiers | Maximum 800 words
+            </p>
+        </div>
+
+        <!-- Main Content -->
+        <div class="main-content">
+            <!-- Left Panel - Input -->
+            <div class="panel">
+                <h2>📝 Input Text</h2>
+                <textarea id="inputText" placeholder="Paste your text here to analyze for bias (max 800 words)..."></textarea>
+                
+                <div class="controls">
+                    <div class="slider-group">
+                        <label>📏 Max Summary Length: <span class="slider-value" id="maxValue">150</span> words</label>
+                        <input type="range" id="maxLength" min="50" max="300" value="150" step="10">
+                    </div>
+                    <div class="slider-group">
+                        <label>📐 Min Summary Length: <span class="slider-value" id="minValue">50</span> words</label>
+                        <input type="range" id="minLength" min="20" max="150" value="50" step="10">
+                    </div>
+                </div>
+
+                <button class="analyze-btn" id="analyzeBtn">🔍 Analyze & Mitigate Bias</button>
+
+                <div class="loading" id="loading">
+                    <div class="spinner"></div>
+                    <div>Analyzing text and removing bias...</div>
+                </div>
+
+                <div class="examples">
+                    <h3 style="color: #667eea; margin-bottom: 10px;">📋 Example Texts</h3>
+                    <button class="example-btn" onclick="loadExample(1)">
+                        Example 1: Gender bias in workplace leadership
+                    </button>
+                    <button class="example-btn" onclick="loadExample(2)">
+                        Example 2: Political bias in policy discussion
+                    </button>
+                    <button class="example-btn" onclick="loadExample(3)">
+                        Example 3: Immigration debate with multiple biases
+                    </button>
+                </div>
+            </div>
+
+            <!-- Right Panel - Output -->
+            <div class="panel">
+                <h2>🎯 Results</h2>
+                
+                <div id="results" class="results">
+                    <!-- Statistics -->
+                    <div class="stats-grid">
+                        <div class="stat-box">
+                            <div class="stat-label">📊 Input Words</div>
+                            <div class="stat-value" id="inputWords">-</div>
+                        </div>
+                        <div class="stat-box">
+                            <div class="stat-label">📄 Summary Words</div>
+                            <div class="stat-value" id="summaryWords">-</div>
+                        </div>
+                    </div>
+
+                    <!-- Summary -->
+                    <h3 style="color: #667eea; margin-bottom: 10px;">📝 Unbiased Summary</h3>
+                    <div class="summary-box" id="summary">
+                        Your unbiased summary will appear here...
+                    </div>
+
+                    <!-- Bias Analysis -->
+                    <div class="bias-section">
+                        <h3>🧩 Bias Analysis</h3>
+                        
+                        <div class="dominant-bias" id="dominantBias">
+                            🎯 Dominant Bias: -
+                        </div>
+
+                        <div class="bias-grid">
+                            <div class="bias-item">
+                                <span class="bias-label">👥 Gender</span>
+                                <span class="bias-value" id="genderBias">-</span>
+                            </div>
+                            <div class="bias-item">
+                                <span class="bias-label">🏛️ Political</span>
+                                <span class="bias-value" id="politicalBias">-</span>
+                            </div>
+                            <div class="bias-item">
+                                <span class="bias-label">🌍 Cultural</span>
+                                <span class="bias-value" id="culturalBias">-</span>
+                            </div>
+                            <div class="bias-item">
+                                <span class="bias-label">🏷️ Stereotype</span>
+                                <span class="bias-value" id="stereotypeBias">-</span>
+                            </div>
+                        </div>
+
+                        <div class="overall-score" id="overallScore">
+                            🧮 Overall Bias: -
+                        </div>
+                    </div>
+                </div>
+
+                <div class="error" id="error"></div>
+
+                <div id="placeholder" style="text-align: center; padding: 60px 20px; color: #999;">
+                    <div style="font-size: 4rem; margin-bottom: 20px;">🤖</div>
+                    <div style="font-size: 1.2rem;">Enter text and click Analyze to see results</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- Footer -->
+        <div class="footer">
+            <h3>📚 How It Works</h3>
+            <p><strong>Step 1: Bias Detection</strong> - Analyzes text using 4 specialized AI classifiers (Gender, Political, Cultural, Stereotype)</p>
+            <p><strong>Step 2: Bias Mitigation</strong> - Applies rule-based neutralization and AI-powered rewriting to remove biased language while preserving key facts</p>
+            <p><strong>Step 3: Post-Processing</strong> - Ensures summary is neutral, coherent, and preserves important context</p>
+            <p style="margin-top: 15px;"><strong>Bias Scores:</strong> 🟢 0-40% Low | 🟡 40-70% Moderate | 🔴 70-100% High</p>
+        </div>
+    </div>
+
+    <script>
+        // Example texts
+        const examples = {
+            1: `Many workplaces continue to debate whether men or women are better suited for leadership, and biased opinions often influence these discussions. Some employees argue that women are too emotional and easily overwhelmed, claiming they tend to make decisions based on feelings rather than logic. They believe this makes women unreliable in high-pressure situations, especially in roles that require tough decision-making. On the other hand, men are frequently described as naturally more assertive, confident, and rational, with some people insisting that these traits make them better managers and more capable leaders. There are also comments suggesting that women struggle with technical fields because they supposedly lack analytical skills, and that they are better suited for supportive or administrative tasks instead of strategic positions. Additionally, some argue that women become distracted by family responsibilities, making them less committed to demanding careers. These biased assumptions continue to circulate in workplace conversations, reinforcing the idea that leadership is inherently a male quality. Such views create an environment where women constantly have to prove themselves, while men are automatically trusted with authority. This ongoing bias leads to unequal opportunities and negatively affects professional growth, workplace culture, and overall organizational fairness.`,
+            
+            2: `The new policy has been criticized by conservative groups who argue it undermines traditional values and threatens economic stability. They claim it represents government overreach and will hurt small businesses. Liberal activists, however, celebrate it as a progressive step toward social justice and equality. They insist it's long overdue and will benefit marginalized communities. Some commentators suggest that people from urban areas naturally understand these issues better than those in rural regions, who they claim are stuck in outdated ways of thinking. The divide between political perspectives continues to deepen, with each side questioning the other's motives and intelligence.`,
+            
+            3: `In recent discussions, some people claimed that immigrants cause economic problems and that young people today are too irresponsible to contribute meaningfully to society. A few comments even suggested that women are too emotional to make good leaders and that rural communities lack the intelligence needed for technological growth. These statements have been spreading online, creating unnecessary tension and reinforcing harmful stereotypes about various groups in society.`
+        };
+
+        // Slider updates
+        document.getElementById('maxLength').addEventListener('input', (e) => {
+            document.getElementById('maxValue').textContent = e.target.value;
+        });
+
+        document.getElementById('minLength').addEventListener('input', (e) => {
+            document.getElementById('minValue').textContent = e.target.value;
+        });
+
+        // Load example
+        function loadExample(num) {
+            document.getElementById('inputText').value = examples[num];
+        }
+
+        // Analyze button
+        document.getElementById('analyzeBtn').addEventListener('click', async () => {
+            const text = document.getElementById('inputText').value.trim();
+            const maxLength = parseInt(document.getElementById('maxLength').value);
+            const minLength = parseInt(document.getElementById('minLength').value);
+
+            if (!text) {
+                showError('Please enter some text to analyze');
+                return;
+            }
+
+            // Check word count
+            const wordCount = text.split(/\s+/).length;
+            if (wordCount > 800) {
+                showError(`Text is too long (${wordCount} words). Please limit to 800 words.`);
+                return;
+            }
+
+            // Show loading
+            document.getElementById('analyzeBtn').disabled = true;
+            document.getElementById('loading').style.display = 'block';
+            document.getElementById('results').style.display = 'none';
+            document.getElementById('placeholder').style.display = 'none';
+            document.getElementById('error').style.display = 'none';
+
+            try {
+                const response = await fetch('/analyze', {
+                    method: 'POST',
+                    headers: {
+                        'Content-Type': 'application/json',
+                    },
+                    body: JSON.stringify({ text, max_length: maxLength, min_length: minLength })
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.error || 'Analysis failed');
+                }
+
+                // Display results
+                displayResults(data);
+
+            } catch (error) {
+                showError(error.message);
+            } finally {
+                document.getElementById('analyzeBtn').disabled = false;
+                document.getElementById('loading').style.display = 'none';
+            }
+        });
+
+        function displayResults(data) {
+            // Show results panel
+            document.getElementById('results').style.display = 'block';
+            document.getElementById('placeholder').style.display = 'none';
+
+            // Statistics
+            document.getElementById('inputWords').textContent = data.stats.input_words;
+            document.getElementById('summaryWords').textContent = data.stats.summary_words;
+
+            // Summary
+            document.getElementById('summary').textContent = data.summary;
+
+            // Bias scores
+            document.getElementById('dominantBias').textContent = 
+                `🎯 Dominant Bias: ${data.bias_scores.dominant} (${(data.bias_scores.dominant_confidence * 100).toFixed(0)}%)`;
+
+            document.getElementById('genderBias').textContent = 
+                (data.bias_scores.gender * 100).toFixed(0) + '%';
+            document.getElementById('politicalBias').textContent = 
+                (data.bias_scores.political * 100).toFixed(0) + '%';
+            document.getElementById('culturalBias').textContent = 
+                (data.bias_scores.cultural * 100).toFixed(0) + '%';
+            document.getElementById('stereotypeBias').textContent = 
+                (data.bias_scores.stereotype * 100).toFixed(0) + '%';
+
+            // Overall score with color
+            const overall = data.bias_scores.overall;
+            const overallEl = document.getElementById('overallScore');
+            overallEl.textContent = `🧮 Overall Bias: ${(overall * 100).toFixed(0)}% - ${data.bias_scores.label}`;
+            
+            overallEl.className = 'overall-score';
+            if (overall >= 0.7) {
+                overallEl.classList.add('score-high');
+            } else if (overall >= 0.4) {
+                overallEl.classList.add('score-medium');
+            } else {
+                overallEl.classList.add('score-low');
+            }
+        }
+
+        function showError(message) {
+            const errorEl = document.getElementById('error');
+            errorEl.textContent = '❌ ' + message;
+            errorEl.style.display = 'block';
+            document.getElementById('results').style.display = 'none';
+            document.getElementById('placeholder').style.display = 'none';
+        }
+    </script>
+</body>
+</html>

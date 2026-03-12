@@ -1,0 +1,823 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiasZero - UNBIASED CONTENT ANALYZER</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Oxygen, Ubuntu, Cantarell, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px 0;
+        }
+
+        .header h1 {
+            font-size: 2.5em;
+            color: #64b5f6;
+            margin-bottom: 10px;
+            font-weight: 600;
+            letter-spacing: -0.5px;
+        }
+
+        .header p {
+            color: #b0b0b0;
+            font-size: 1em;
+            font-weight: 400;
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 1024px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: rgba(30, 30, 60, 0.6);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(100, 181, 246, 0.2);
+        }
+
+        .card-header {
+            font-size: 1.1em;
+            margin-bottom: 20px;
+            color: #90caf9;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            border-bottom: 2px solid rgba(100, 181, 246, 0.3);
+            padding-bottom: 10px;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 300px;
+            padding: 15px;
+            background: rgba(20, 20, 40, 0.8);
+            border: 2px solid rgba(100, 181, 246, 0.3);
+            border-radius: 10px;
+            color: #e0e0e0;
+            font-size: 1em;
+            font-family: inherit;
+            resize: vertical;
+            transition: border-color 0.3s;
+            line-height: 1.6;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #64b5f6;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .word-count {
+            color: #90a4ae;
+            font-size: 0.9em;
+        }
+
+        .button-group {
+            display: flex;
+            gap: 10px;
+        }
+
+        .btn {
+            background: linear-gradient(135deg, #42a5f5 0%, #478ed1 100%);
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-size: 0.95em;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(66, 165, 245, 0.4);
+        }
+
+        .btn:disabled {
+            background: #555;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .btn-secondary {
+            background: linear-gradient(135deg, #66bb6a 0%, #4caf50 100%);
+        }
+
+        /* Upload Dropdown */
+        .upload-container {
+            position: relative;
+            display: inline-block;
+        }
+
+        .upload-btn {
+            background: linear-gradient(135deg, #66bb6a 0%, #4caf50 100%);
+            color: white;
+            border: none;
+            padding: 12px 28px;
+            border-radius: 8px;
+            font-size: 0.95em;
+            font-weight: 500;
+            cursor: pointer;
+            transition: all 0.3s;
+        }
+
+        .upload-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(76, 175, 80, 0.4);
+        }
+
+        .upload-dropdown {
+            display: none;
+            position: absolute;
+            bottom: 100%;
+            left: 0;
+            margin-bottom: 10px;
+            background: rgba(30, 30, 60, 0.95);
+            border: 1px solid rgba(100, 181, 246, 0.3);
+            border-radius: 10px;
+            overflow: hidden;
+            min-width: 200px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.4);
+            z-index: 1000;
+        }
+
+        .upload-dropdown.show {
+            display: block;
+            animation: slideUp 0.2s ease-out;
+        }
+
+        @keyframes slideUp {
+            from {
+                opacity: 0;
+                transform: translateY(10px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        .upload-option {
+            padding: 12px 20px;
+            cursor: pointer;
+            transition: background 0.2s;
+            color: #e0e0e0;
+            border-bottom: 1px solid rgba(100, 181, 246, 0.1);
+        }
+
+        .upload-option:last-child {
+            border-bottom: none;
+        }
+
+        .upload-option:hover {
+            background: rgba(100, 181, 246, 0.2);
+        }
+
+        .upload-option input[type="file"] {
+            display: none;
+        }
+
+        .slider-container {
+            margin: 15px 0;
+        }
+
+        .slider-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            color: #90a4ae;
+            font-size: 0.9em;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: rgba(100, 181, 246, 0.2);
+            outline: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #64b5f6;
+            cursor: pointer;
+        }
+
+        .output-section {
+            min-height: 200px;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 6px 14px;
+            border-radius: 6px;
+            font-size: 0.85em;
+            font-weight: 500;
+            margin-bottom: 15px;
+            border: 1px solid;
+        }
+
+        .status-generated {
+            background: rgba(76, 175, 80, 0.15);
+            color: #81c784;
+            border-color: rgba(76, 175, 80, 0.3);
+        }
+
+        .summary-text {
+            background: rgba(20, 20, 40, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 3px solid #4caf50;
+            line-height: 1.8;
+            font-size: 1.05em;
+            margin-bottom: 20px;
+        }
+
+        .bias-analysis {
+            margin-top: 20px;
+        }
+
+        .bias-header {
+            font-size: 1em;
+            color: #ffd54f;
+            margin-bottom: 15px;
+            font-weight: 500;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        .bias-note {
+            background: rgba(100, 181, 246, 0.1);
+            border-left: 3px solid #64b5f6;
+            padding: 12px 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            font-size: 0.9em;
+            color: #90caf9;
+            line-height: 1.5;
+        }
+
+        .dominant-bias {
+            background: linear-gradient(135deg, rgba(171, 71, 188, 0.2), rgba(156, 39, 176, 0.2));
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+            border: 1px solid rgba(171, 71, 188, 0.4);
+        }
+
+        .bias-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .bias-item {
+            background: rgba(20, 20, 40, 0.6);
+            padding: 15px;
+            border-radius: 8px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            border: 1px solid rgba(100, 181, 246, 0.1);
+        }
+
+        .bias-label {
+            color: #b0b0b0;
+            font-size: 0.95em;
+        }
+
+        .bias-score {
+            font-size: 1.3em;
+            font-weight: 600;
+            color: #64b5f6;
+        }
+
+        .overall-score {
+            background: rgba(20, 20, 40, 0.8);
+            border: 2px solid #4caf50;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .overall-score.moderate {
+            border-color: #ff9800;
+        }
+
+        .overall-score.high {
+            border-color: #f44336;
+        }
+
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            margin: 20px auto;
+            border-radius: 50%;
+            border: 8px solid #4caf50;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            font-weight: 700;
+            color: #4caf50;
+        }
+
+        .score-circle.moderate {
+            border-color: #ff9800;
+            color: #ff9800;
+        }
+
+        .score-circle.high {
+            border-color: #f44336;
+            color: #f44336;
+        }
+
+        .label-text {
+            font-size: 1.4em;
+            font-weight: 600;
+            margin-bottom: 5px;
+            color: #4caf50;
+        }
+
+        .label-text.moderate {
+            color: #ff9800;
+        }
+
+        .label-text.high {
+            color: #f44336;
+        }
+
+        .error {
+            background: rgba(244, 67, 54, 0.2);
+            color: #ef5350;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 3px solid #ef5350;
+            margin-bottom: 15px;
+        }
+
+        .success {
+            background: rgba(76, 175, 80, 0.2);
+            color: #81c784;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 3px solid #81c784;
+            margin-bottom: 15px;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #64b5f6;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            border: 4px solid rgba(100, 181, 246, 0.3);
+            border-top-color: #64b5f6;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>BiasZero - UNBIASED CONTENT ANALYZER</h1>
+            <p>Detect and neutralize bias in text content using advanced AI</p>
+        </div>
+
+        <div class="main-grid"> 
+            <div class="card">
+                <div class="card-header">
+                    Input: Bias Content
+                </div>
+                <textarea id="inputText" placeholder="Enter or paste text to analyze for bias...
+
+You can also upload files using the button below:
+• PDF documents
+• Audio files (MP3, WAV)
+• Video files (MP4, AVI)
+
+Maximum 800 words will be processed."></textarea>
+                
+                <div class="controls">
+                    <div class="word-count">
+                        <span>Words: <strong id="wordCount">0</strong></span>
+                        <span style="margin-left: 15px;">Characters: <strong id="charCount">0</strong></span>
+                    </div>
+                    <div class="button-group">
+                        <div class="upload-container">
+                            <button class="upload-btn" id="uploadBtn" onclick="toggleUploadMenu()">
+                                + Attach File
+                            </button>
+                            <div class="upload-dropdown" id="uploadDropdown">
+                                <div class="upload-option" onclick="selectFile('pdf')">
+                                    <label for="pdfInput" style="cursor: pointer; display: block;">
+                                        Upload PDF
+                                        <input type="file" id="pdfInput" accept=".pdf" onchange="handleFileUpload(event, 'pdf')">
+                                    </label>
+                                </div>
+                                <div class="upload-option" onclick="selectFile('audio')">
+                                    <label for="audioInput" style="cursor: pointer; display: block;">
+                                        Upload Audio
+                                        <input type="file" id="audioInput" accept=".mp3,.wav,.m4a,.ogg,.flac" onchange="handleFileUpload(event, 'audio')">
+                                    </label>
+                                </div>
+                                <div class="upload-option" onclick="selectFile('video')">
+                                    <label for="videoInput" style="cursor: pointer; display: block;">
+                                        Upload Video
+                                        <input type="file" id="videoInput" accept=".mp4,.avi,.mov,.mkv,.webm" onchange="handleFileUpload(event, 'video')">
+                                    </label>
+                                </div>
+                            </div>
+                        </div>
+                        <button class="btn" id="analyzeBtn" onclick="analyzeBias()">
+                            Analyze Bias
+                        </button>
+                    </div>
+                </div>
+
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Max Summary Length</span>
+                        <strong id="maxLengthValue">150 words</strong>
+                    </div>
+                    <input type="range" id="maxLength" min="50" max="300" value="150" step="10">
+                </div>
+
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Min Summary Length</span>
+                        <strong id="minLengthValue">60 words</strong>
+                    </div>
+                    <input type="range" id="minLength" min="30" max="150" value="60" step="10">
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    Output: Unbiased Summary & Analysis
+                </div>
+                <div id="outputSection" class="output-section">
+                    <p style="text-align: center; color: #90a4ae; padding: 40px;">
+                        Results will appear here after analysis...
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const inputText = document.getElementById('inputText');
+        const wordCountEl = document.getElementById('wordCount');
+        const charCountEl = document.getElementById('charCount');
+        const maxLengthSlider = document.getElementById('maxLength');
+        const minLengthSlider = document.getElementById('minLength');
+        const maxLengthValue = document.getElementById('maxLengthValue');
+        const minLengthValue = document.getElementById('minLengthValue');
+        const analyzeBtn = document.getElementById('analyzeBtn');
+        const outputSection = document.getElementById('outputSection');
+        const uploadDropdown = document.getElementById('uploadDropdown');
+
+        let currentBiasScore = 0;
+
+        // Update word count
+        inputText.addEventListener('input', function() {
+            const text = this.value.trim();
+            const words = text ? text.split(/\s+/).length : 0;
+            const chars = text.length;
+            
+            wordCountEl.textContent = words;
+            charCountEl.textContent = chars;
+            
+            if (words > 800) {
+                wordCountEl.style.color = '#ef5350';
+            } else {
+                wordCountEl.style.color = '#64b5f6';
+            }
+        });
+
+        // Update slider values
+        maxLengthSlider.addEventListener('input', function() {
+            maxLengthValue.textContent = this.value + ' words';
+        });
+
+        minLengthSlider.addEventListener('input', function() {
+            minLengthValue.textContent = this.value + ' words';
+        });
+
+        // Toggle upload dropdown
+        function toggleUploadMenu() {
+            uploadDropdown.classList.toggle('show');
+        }
+
+        // Close dropdown when clicking outside
+        document.addEventListener('click', function(event) {
+            if (!event.target.closest('.upload-container')) {
+                uploadDropdown.classList.remove('show');
+            }
+        });
+
+        function selectFile(type) {
+            // Handled by label click
+        }
+
+        async function handleFileUpload(event, fileType) {
+            const file = event.target.files[0];
+            if (!file) return;
+
+            uploadDropdown.classList.remove('show');
+            showLoading(`Extracting text from ${fileType}...`);
+            
+            const formData = new FormData();
+            formData.append('file', file);
+            formData.append('file_type', fileType);
+
+            try {
+                const response = await fetch('/upload', {
+                    method: 'POST',
+                    body: formData
+                });
+
+                const data = await response.json();
+
+                if (!response.ok) {
+                    throw new Error(data.error || 'Upload failed');
+                }
+
+                // Insert extracted text into textarea
+                inputText.value = data.text;
+                inputText.dispatchEvent(new Event('input'));
+
+                showSuccess(`${data.message}`);
+                
+                // Clear file input
+                event.target.value = '';
+
+            } catch (error) {
+                showError(error.message);
+            }
+        }
+
+        async function analyzeBias() {
+            const text = inputText.value.trim();
+            
+            if (!text) {
+                showError('Please enter some text to analyze');
+                return;
+            }
+
+            const wordCount = text.split(/\s+/).length;
+            if (wordCount > 800) {
+                showError(`Text too long (${wordCount} words). Maximum is 800 words.`);
+                return;
+            }
+
+            analyzeBtn.disabled = true;
+            showLoading('Analyzing text for bias patterns...');
+
+            try {
+                const response = await fetch('/analyze', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ text })
+                });
+
+                const data = await response.json();
+                
+                if (!response.ok) {
+                    throw new Error(data.error || 'Analysis failed');
+                }
+
+                currentBiasScore = data.bias_scores.overall;
+                displayResults(data);
+                generateSummary(text);
+
+            } catch (error) {
+                showError(error.message);
+                analyzeBtn.disabled = false;
+            }
+        }
+
+        function displayResults(data) {
+            const scores = data.bias_scores;
+            
+            let circleClass = '';
+            let overallClass = '';
+            let labelClass = '';
+            
+            if (scores.overall >= 0.40) {
+                circleClass = 'high';
+                overallClass = 'high';
+                labelClass = 'high';
+            } else if (scores.overall >= 0.15) {
+                circleClass = 'moderate';
+                overallClass = 'moderate';
+                labelClass = 'moderate';
+            }
+            
+            outputSection.innerHTML = `
+                <div class="status-badge status-generated">
+                    Unbiased Summary Generated
+                </div>
+                
+                <div id="summaryContainer" class="summary-text">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        <p>Generating unbiased summary...</p>
+                    </div>
+                </div>
+
+                <div class="bias-analysis">
+                    <div class="bias-header">
+                        Input Bias Analysis
+                    </div>
+
+                    <div class="bias-note">
+                        These scores reflect the bias detected in your <strong>input text</strong> (not the unbiased summary above)
+                    </div>
+
+                    <div class="dominant-bias">
+                        <div style="color: #ce93d8; font-size: 0.9em; margin-bottom: 5px;">
+                            Dominant Bias: ${scores.dominant} (${Math.round(scores.dominant_confidence * 100)}%)
+                        </div>
+                    </div>
+
+                    <div class="bias-grid">
+                        <div class="bias-item">
+                            <span class="bias-label">Gender</span>
+                            <span class="bias-score">${Math.round(scores.gender * 100)}%</span>
+                        </div>
+                        <div class="bias-item">
+                            <span class="bias-label">Political</span>
+                            <span class="bias-score">${Math.round(scores.political * 100)}%</span>
+                        </div>
+                        <div class="bias-item">
+                            <span class="bias-label">Cultural</span>
+                            <span class="bias-score">${Math.round(scores.cultural * 100)}%</span>
+                        </div>
+                        <div class="bias-item">
+                            <span class="bias-label">Stereotype</span>
+                            <span class="bias-score">${Math.round(scores.stereotype * 100)}%</span>
+                        </div>
+                    </div>
+
+                    <div class="overall-score ${overallClass}">
+                        <div style="color: #b0b0b0; margin-bottom: 10px;">Overall Bias Score</div>
+                        <div class="label-text ${labelClass}">
+                            ${scores.label}
+                        </div>
+                        <div class="score-circle ${circleClass}">
+                            ${Math.round(scores.overall * 100)}%
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        async function generateSummary(text) {
+            const summaryContainer = document.getElementById('summaryContainer');
+            const maxLength = parseInt(maxLengthSlider.value);
+            const minLength = parseInt(minLengthSlider.value);
+
+            try {
+                const response = await fetch('/generate_summary', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        text: text,
+                        max_length: maxLength,
+                        min_length: minLength,
+                        bias_score: currentBiasScore
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error('Failed to generate summary');
+                }
+
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder();
+                let summary = '';
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    const chunk = decoder.decode(value);
+                    const lines = chunk.split('\n');
+
+                    for (const line of lines) {
+                        if (line.startsWith('data: ')) {
+                            const jsonStr = line.slice(6);
+                            if (jsonStr.trim()) {
+                                const data = JSON.parse(jsonStr);
+                                
+                                if (data.error) {
+                                    showError(data.error);
+                                    analyzeBtn.disabled = false;
+                                    return;
+                                }
+
+                                summary += (summary ? ' ' : '') + data.word;
+                                summaryContainer.textContent = summary;
+
+                                if (data.is_last) {
+                                    analyzeBtn.disabled = false;
+                                }
+                            }
+                        }
+                    }
+                }
+
+            } catch (error) {
+                showError('Failed to generate summary: ' + error.message);
+                analyzeBtn.disabled = false;
+            }
+        }
+
+        function showLoading(message = 'Processing...') {
+            outputSection.innerHTML = `
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>${message}</p>
+                </div>
+            `;
+        }
+
+        function showError(message) {
+            outputSection.innerHTML = `
+                <div class="error">
+                    ${message}
+                </div>
+            `;
+        }
+
+        function showSuccess(message) {
+            outputSection.innerHTML = `
+                <div class="success">
+                    ${message}
+                </div>
+            `;
+            setTimeout(() => {
+                outputSection.innerHTML = `
+                    <p style="text-align: center; color: #90a4ae; padding: 40px;">
+                        Click "Analyze Bias" to process the extracted text...
+                    </p>
+                `;
+            }, 3000);
+        }
+    </script>
+</body>
+</html>

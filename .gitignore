@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+venv/
+
+# Data
+outputs/
+uploads/
+
+# Logs
+*.log
+
+# Large audio
+*.mp3
+*.wav

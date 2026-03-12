@@ -1,0 +1,769 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>BiasZero - Unbiased Content Analyzer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #1a1a2e 0%, #16213e 100%);
+            color: #e0e0e0;
+            min-height: 100vh;
+            padding: 20px;
+        }
+
+        .container {
+            max-width: 1400px;
+            margin: 0 auto;
+        }
+
+        .header {
+            text-align: center;
+            margin-bottom: 40px;
+            padding: 30px 0;
+        }
+
+        .header h1 {
+            font-size: 2.8em;
+            color: #64b5f6;
+            margin-bottom: 10px;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 15px;
+        }
+
+        .header .icon {
+            font-size: 1.2em;
+        }
+
+        .header p {
+            color: #b0b0b0;
+            font-size: 1.1em;
+        }
+
+        .header .subtitle {
+            color: #90a4ae;
+            font-size: 0.9em;
+            margin-top: 5px;
+        }
+
+        .main-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 30px;
+            margin-bottom: 30px;
+        }
+
+        @media (max-width: 1024px) {
+            .main-grid {
+                grid-template-columns: 1fr;
+            }
+        }
+
+        .card {
+            background: rgba(30, 30, 60, 0.6);
+            border-radius: 15px;
+            padding: 25px;
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.3);
+            border: 1px solid rgba(100, 181, 246, 0.2);
+        }
+
+        .card-header {
+            display: flex;
+            align-items: center;
+            gap: 10px;
+            margin-bottom: 20px;
+            font-size: 1.2em;
+            color: #64b5f6;
+        }
+
+        textarea {
+            width: 100%;
+            min-height: 300px;
+            padding: 15px;
+            background: rgba(20, 20, 40, 0.8);
+            border: 2px solid rgba(100, 181, 246, 0.3);
+            border-radius: 10px;
+            color: #e0e0e0;
+            font-size: 1em;
+            font-family: inherit;
+            resize: vertical;
+            transition: border-color 0.3s;
+        }
+
+        textarea:focus {
+            outline: none;
+            border-color: #64b5f6;
+        }
+
+        .controls {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            margin-top: 15px;
+            gap: 15px;
+            flex-wrap: wrap;
+        }
+
+        .word-count {
+            color: #90a4ae;
+            font-size: 0.95em;
+        }
+
+        .analyze-btn {
+            background: linear-gradient(135deg, #42a5f5 0%, #478ed1 100%);
+            color: white;
+            border: none;
+            padding: 12px 35px;
+            border-radius: 25px;
+            font-size: 1em;
+            font-weight: 600;
+            cursor: pointer;
+            transition: all 0.3s;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .analyze-btn:hover {
+            transform: translateY(-2px);
+            box-shadow: 0 5px 20px rgba(66, 165, 245, 0.4);
+        }
+
+        .analyze-btn:disabled {
+            background: #555;
+            cursor: not-allowed;
+            transform: none;
+        }
+
+        .slider-container {
+            margin: 15px 0;
+        }
+
+        .slider-label {
+            display: flex;
+            justify-content: space-between;
+            margin-bottom: 8px;
+            color: #90a4ae;
+            font-size: 0.9em;
+        }
+
+        input[type="range"] {
+            width: 100%;
+            height: 6px;
+            border-radius: 3px;
+            background: rgba(100, 181, 246, 0.2);
+            outline: none;
+        }
+
+        input[type="range"]::-webkit-slider-thumb {
+            appearance: none;
+            width: 18px;
+            height: 18px;
+            border-radius: 50%;
+            background: #64b5f6;
+            cursor: pointer;
+        }
+
+        .output-section {
+            min-height: 200px;
+        }
+
+        .status-badge {
+            display: inline-block;
+            padding: 5px 12px;
+            border-radius: 15px;
+            font-size: 0.85em;
+            font-weight: 600;
+            margin-bottom: 15px;
+        }
+
+        .status-generated {
+            background: rgba(76, 175, 80, 0.2);
+            color: #81c784;
+        }
+
+        .summary-text {
+            background: rgba(20, 20, 40, 0.6);
+            padding: 20px;
+            border-radius: 10px;
+            border-left: 4px solid #4caf50;
+            line-height: 1.8;
+            font-size: 1.05em;
+            margin-bottom: 20px;
+        }
+
+        .bias-analysis {
+            margin-top: 20px;
+        }
+
+        .bias-header {
+            font-size: 1.1em;
+            color: #ffd54f;
+            margin-bottom: 15px;
+            display: flex;
+            align-items: center;
+            gap: 8px;
+        }
+
+        .bias-note {
+            background: rgba(100, 181, 246, 0.1);
+            border-left: 4px solid #64b5f6;
+            padding: 10px 15px;
+            border-radius: 5px;
+            margin-bottom: 15px;
+            font-size: 0.9em;
+            color: #90caf9;
+        }
+
+        .dominant-bias {
+            background: linear-gradient(135deg, rgba(171, 71, 188, 0.3), rgba(156, 39, 176, 0.3));
+            padding: 15px;
+            border-radius: 10px;
+            text-align: center;
+            margin-bottom: 20px;
+            border: 1px solid rgba(171, 71, 188, 0.5);
+        }
+
+        .bias-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 15px;
+            margin-bottom: 20px;
+        }
+
+        .bias-item {
+            background: rgba(20, 20, 40, 0.6);
+            padding: 15px;
+            border-radius: 10px;
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+        }
+
+        .bias-label {
+            display: flex;
+            align-items: center;
+            gap: 8px;
+            color: #b0b0b0;
+        }
+
+        .bias-score {
+            font-size: 1.3em;
+            font-weight: 700;
+            color: #64b5f6;
+        }
+
+        .overall-score {
+            background: rgba(20, 20, 40, 0.8);
+            border: 2px solid #4caf50;
+            border-radius: 15px;
+            padding: 25px;
+            text-align: center;
+        }
+
+        .overall-score.moderate {
+            border-color: #ff9800;
+        }
+
+        .overall-score.high {
+            border-color: #f44336;
+        }
+
+        .score-circle {
+            width: 150px;
+            height: 150px;
+            margin: 20px auto;
+            border-radius: 50%;
+            border: 8px solid #4caf50;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 3em;
+            font-weight: 700;
+            color: #4caf50;
+        }
+
+        .score-circle.moderate {
+            border-color: #ff9800;
+            color: #ff9800;
+        }
+
+        .score-circle.high {
+            border-color: #f44336;
+            color: #f44336;
+        }
+
+        .label-text {
+            font-size: 1.5em;
+            font-weight: 700;
+            margin-bottom: 5px;
+            color: #4caf50;
+        }
+
+        .label-text.moderate {
+            color: #ff9800;
+        }
+
+        .label-text.high {
+            color: #f44336;
+        }
+
+        .error {
+            background: rgba(244, 67, 54, 0.2);
+            color: #ef5350;
+            padding: 15px;
+            border-radius: 10px;
+            border-left: 4px solid #ef5350;
+            margin-bottom: 15px;
+        }
+
+        .loading {
+            text-align: center;
+            padding: 40px;
+            color: #64b5f6;
+        }
+
+        .spinner {
+            display: inline-block;
+            width: 40px;
+            height: 40px;
+            border: 4px solid rgba(100, 181, 246, 0.3);
+            border-top-color: #64b5f6;
+            border-radius: 50%;
+            animation: spin 1s linear infinite;
+        }
+
+        @keyframes spin {
+            to { transform: rotate(360deg); }
+        }
+
+        .attach-wrapper {
+            position: relative;
+            margin-bottom: 10px;
+        }
+
+        .attach-btn {
+            background: #64b5f6;
+            color: #000;
+            border: none;
+            font-size: 20px;
+            font-weight: bold;
+            width: 32px;
+            height: 32px;
+            border-radius: 50%;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .attach-btn:hover {
+            background: #90caf9;
+        }
+
+        .attach-menu {
+            position: absolute;
+            top: 40px;
+            left: 0;
+            background: rgba(30, 30, 60, 0.95);
+            border: 1px solid rgba(100, 181, 246, 0.3);
+            border-radius: 8px;
+            display: none;
+            flex-direction: column;
+            width: 180px;
+            z-index: 10;
+        }
+
+        .attach-menu div {
+            padding: 10px;
+            color: #e0e0e0;
+            font-size: 0.92em;
+            cursor: pointer;
+            transition: 0.2s;
+        }
+
+        .attach-menu div:hover {
+            background: rgba(100, 181, 246, 0.2);
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <div class="header">
+            <h1>
+                <span class="icon">🛡️</span>
+                BiasZero - UNBIASED CONTENT ANALYZER
+            </h1>
+            <p>Detect and neutralize bias using advanced AI</p>
+            <p class="subtitle">Powered by 4 specialized classifiers | Maximum 800 words</p>
+        </div>
+
+        <div class="main-grid">
+            <div class="card">
+                <div class="card-header">
+                    <span>📄</span>
+                    INPUT: BIAS CONTENT
+                </div>
+                <div class="attach-wrapper">
+                    <button class="attach-btn" onclick="toggleAttachMenu()">+</button>
+
+                    <div id="attachMenu" class="attach-menu">
+                        <div onclick="selectFile('audio')">Upload Audio</div>
+                        <div onclick="selectFile('video')">Upload Video</div>
+                        <div onclick="selectFile('pdf')">Upload PDF</div>
+                    </div>
+
+    <input type="file" id="fileInput" style="display:none">
+</div>
+
+                <textarea id="inputText" placeholder="Enter text to analyze for bias..."></textarea>
+                <div class="controls">
+                    <div class="word-count">
+                        <span>Input Words: <strong id="wordCount">0</strong></span><br>
+                        <span>Characters: <strong id="charCount">0</strong></span>
+                    </div>
+                    <button class="analyze-btn" id="analyzeBtn" onclick="analyzeBias()">
+                        <span>🔍</span>
+                        ANALYZE BIAS
+                    </button>
+                </div>
+
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Max Summary Length</span>
+                        <strong id="maxLengthValue">150 words</strong>
+                    </div>
+                    <input type="range" id="maxLength" min="50" max="300" value="150" step="10">
+                </div>
+
+                <div class="slider-container">
+                    <div class="slider-label">
+                        <span>Min Summary Length</span>
+                        <strong id="minLengthValue">60 words</strong>
+                    </div>
+                    <input type="range" id="minLength" min="30" max="150" value="60" step="10">
+                </div>
+            </div>
+
+            <div class="card">
+                <div class="card-header">
+                    <span>🎯</span>
+                    OUTPUT: UNBIASED SUMMARY & BIAS ANALYSIS
+                </div>
+                <div id="outputSection" class="output-section">
+                    <p style="text-align: center; color: #90a4ae; padding: 40px;">
+                        Results will appear here after analysis...
+                    </p>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script>
+        const inputText = document.getElementById('inputText');
+        const wordCountEl = document.getElementById('wordCount');
+        const charCountEl = document.getElementById('charCount');
+        const maxLengthSlider = document.getElementById('maxLength');
+        const minLengthSlider = document.getElementById('minLength');
+        const maxLengthValue = document.getElementById('maxLengthValue');
+        const minLengthValue = document.getElementById('minLengthValue');
+        const analyzeBtn = document.getElementById('analyzeBtn');
+        const outputSection = document.getElementById('outputSection');
+
+        let currentBiasScore = 0;
+        let currentInputText = '';
+
+        inputText.addEventListener('input', function() {
+            const text = this.value.trim();
+            const words = text ? text.split(/\s+/).length : 0;
+            const chars = text.length;
+            
+            wordCountEl.textContent = words;
+            charCountEl.textContent = chars;
+            
+            if (words > 800) {
+                wordCountEl.style.color = '#ef5350';
+            } else {
+                wordCountEl.style.color = '#64b5f6';
+            }
+        });
+
+        maxLengthSlider.addEventListener('input', function() {
+            maxLengthValue.textContent = this.value + ' words';
+        });
+
+        minLengthSlider.addEventListener('input', function() {
+            minLengthValue.textContent = this.value + ' words';
+        });
+
+        async function analyzeBias() {
+            const text = inputText.value.trim();
+            
+            if (!text) {
+                showError('Please enter some text to analyze');
+                return;
+            }
+
+            const wordCount = text.split(/\s+/).length;
+            if (wordCount > 800) {
+                showError(`Text too long (${wordCount} words). Maximum is 800 words.`);
+                return;
+            }
+
+            analyzeBtn.disabled = true;
+            showLoading();
+            currentInputText = text;
+
+            try {
+                const response = await fetch('/analyze', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({ text })
+                });
+
+                const data = await response.json();
+                
+                if (!response.ok) {
+                    throw new Error(data.error || 'Analysis failed');
+                }
+
+                currentBiasScore = data.bias_scores.overall;
+                displayResults(data);
+                generateSummary(text);
+
+            } catch (error) {
+                showError(error.message);
+                analyzeBtn.disabled = false;
+            }
+        }
+
+        function displayResults(data) {
+            const scores = data.bias_scores;
+            
+            let circleClass = '';
+            let overallClass = '';
+            let labelClass = '';
+            
+            if (scores.overall >= 0.40) {
+                circleClass = 'high';
+                overallClass = 'high';
+                labelClass = 'high';
+            } else if (scores.overall >= 0.15) {
+                circleClass = 'moderate';
+                overallClass = 'moderate';
+                labelClass = 'moderate';
+            }
+            
+            outputSection.innerHTML = `
+                <div class="status-badge status-generated">
+                    ✅ Unbiased Summary Generated
+                </div>
+                
+                <div id="summaryContainer" class="summary-text">
+                    <div class="loading">
+                        <div class="spinner"></div>
+                        <p>Generating unbiased summary...</p>
+                    </div>
+                </div>
+
+                <div class="bias-analysis">
+                    <div class="bias-header">
+                        <span>⚙️</span>
+                        INPUT Bias Analysis
+                    </div>
+
+                    <div class="bias-note">
+                        📊 These scores reflect the bias detected in your <strong>INPUT TEXT</strong> (not the unbiased summary above)
+                    </div>
+
+                    <div class="dominant-bias">
+                        <div style="color: #ce93d8; font-size: 0.9em; margin-bottom: 5px;">
+                            Dominant Bias: ${scores.dominant} (${Math.round(scores.dominant_confidence * 100)}%)
+                        </div>
+                    </div>
+
+                    <div class="bias-grid">
+                        <div class="bias-item">
+                            <span class="bias-label">
+                                <span>👥</span> Gender
+                            </span>
+                            <span class="bias-score">${Math.round(scores.gender * 100)}%</span>
+                        </div>
+                        <div class="bias-item">
+                            <span class="bias-label">
+                                <span>🏛️</span> Political
+                            </span>
+                            <span class="bias-score">${Math.round(scores.political * 100)}%</span>
+                        </div>
+                        <div class="bias-item">
+                            <span class="bias-label">
+                                <span>🌍</span> Cultural
+                            </span>
+                            <span class="bias-score">${Math.round(scores.cultural * 100)}%</span>
+                        </div>
+                        <div class="bias-item">
+                            <span class="bias-label">
+                                <span>⚡</span> Stereotype
+                            </span>
+                            <span class="bias-score">${Math.round(scores.stereotype * 100)}%</span>
+                        </div>
+                    </div>
+
+                    <div class="overall-score ${overallClass}">
+                        <div style="color: #b0b0b0; margin-bottom: 10px;">INPUT Overall Bias Score</div>
+                        <div class="label-text ${labelClass}">
+                            ${scores.label}
+                        </div>
+                        <div class="score-circle ${circleClass}">
+                            ${Math.round(scores.overall * 100)}%
+                        </div>
+                    </div>
+                </div>
+            `;
+        }
+
+        async function generateSummary(text) {
+            const summaryContainer = document.getElementById('summaryContainer');
+            const maxLength = parseInt(maxLengthSlider.value);
+            const minLength = parseInt(minLengthSlider.value);
+
+            try {
+                const response = await fetch('/generate_summary', {
+                    method: 'POST',
+                    headers: { 'Content-Type': 'application/json' },
+                    body: JSON.stringify({
+                        text: text,
+                        max_length: maxLength,
+                        min_length: minLength,
+                        bias_score: currentBiasScore
+                    })
+                });
+
+                if (!response.ok) {
+                    throw new Error('Failed to generate summary');
+                }
+
+                const reader = response.body.getReader();
+                const decoder = new TextDecoder();
+                let summary = '';
+
+                while (true) {
+                    const { done, value } = await reader.read();
+                    if (done) break;
+
+                    const chunk = decoder.decode(value);
+                    const lines = chunk.split('\n');
+
+                    for (const line of lines) {
+                        if (line.startsWith('data: ')) {
+                            const jsonStr = line.slice(6);
+                            if (jsonStr.trim()) {
+                                const data = JSON.parse(jsonStr);
+                                
+                                if (data.error) {
+                                    showError(data.error);
+                                    analyzeBtn.disabled = false;
+                                    return;
+                                }
+
+                                summary += (summary ? ' ' : '') + data.word;
+                                summaryContainer.textContent = summary;
+
+                                if (data.is_last) {
+                                    analyzeBtn.disabled = false;
+                                }
+                            }
+                        }
+                    }
+                }
+
+            } catch (error) {
+                showError('Failed to generate summary: ' + error.message);
+                analyzeBtn.disabled = false;
+            }
+        }
+
+        function showLoading() {
+            outputSection.innerHTML = `
+                <div class="loading">
+                    <div class="spinner"></div>
+                    <p>Analyzing INPUT text for bias patterns...</p>
+                </div>
+            `;
+        }
+
+        function showError(message) {
+            outputSection.innerHTML = `
+                <div class="error">
+                    ❌ ${message}
+                </div>
+            `;
+        }
+        // ---------------------------
+// ATTACH MENU LOGIC
+// ---------------------------
+function toggleAttachMenu() {
+    const menu = document.getElementById("attachMenu");
+    menu.style.display = menu.style.display === "flex" ? "none" : "flex";
+}
+
+function selectFile(type) {
+    const input = document.getElementById("fileInput");
+    
+    if (type === "audio") input.accept = "audio/*";
+    if (type === "video") input.accept = "video/*";
+    if (type === "pdf") input.accept = "application/pdf";
+
+    input.setAttribute("data-type", type);
+    input.click();
+    document.getElementById("attachMenu").style.display = "none";
+}
+
+document.getElementById("fileInput").addEventListener("change", async function () {
+    if (!this.files.length) return;
+
+    const fileType = this.getAttribute("data-type");
+    const file = this.files[0];
+
+    const formData = new FormData();
+    formData.append("file", file);
+    formData.append("type", fileType);
+
+    // Show loading
+    inputText.value = "Extracting text from " + fileType + "... please wait.";
+
+    const res = await fetch("/extract_text", {
+        method: "POST",
+        body: formData
+    });
+
+    const data = await res.json();
+
+    if (data.error) {
+        inputText.value = "";
+        alert("Error: " + data.error);
+        return;
+    }
+
+    // Insert extracted text into textarea
+    inputText.value = data.text;
+    
+    // Trigger word counter update
+    inputText.dispatchEvent(new Event("input"));
+});
+
+    </script>
+</body>
+</html>
+
+
+
+
